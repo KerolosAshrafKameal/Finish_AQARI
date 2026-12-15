@@ -1,0 +1,1928 @@
+{
+  "property_types": {
+    "Apartment": {
+      "ar": "شقة",
+      "synonyms_ar": [
+        "شقة",
+        "شقه",
+        "شقق",
+        "شقق سكنية",
+        "سكن",
+        "وحدة سكنية"
+      ],
+      "synonyms_en": [
+        "apartment",
+        "apartments",
+        "flat",
+        "unit"
+      ]
+    },
+    "Villa": {
+      "ar": "فيلا",
+      "synonyms_ar": [
+        "فيلا",
+        "فيلات",
+        "فلل",
+        "فيلل",
+        "فيلا مستقلة"
+      ],
+      "synonyms_en": [
+        "villa",
+        "villas",
+        "standalone villa"
+      ]
+    },
+    "Chalet": {
+      "ar": "شاليه",
+      "synonyms_ar": [
+        "شاليه",
+        "شاليهات",
+        "مصيف",
+        "وحدة ساحلية"
+      ],
+      "synonyms_en": [
+        "chalet",
+        "chalets",
+        "coastal"
+      ]
+    },
+    "Townhouse": {
+      "ar": "تاون هاوس",
+      "synonyms_ar": [
+        "تاون هاوس",
+        "تاون",
+        "تاونهاوس"
+      ],
+      "synonyms_en": [
+        "townhouse",
+        "town house"
+      ]
+    },
+    "Duplex": {
+      "ar": "دوبلكس",
+      "synonyms_ar": [
+        "دوبلكس",
+        "شقة دوبلكس",
+        "دوبليكس"
+      ],
+      "synonyms_en": [
+        "duplex",
+        "duplex apartment"
+      ]
+    },
+    "Twin House": {
+      "ar": "توين هاوس",
+      "synonyms_ar": [
+        "توين هاوس",
+        "توين",
+        "توينهاوس"
+      ],
+      "synonyms_en": [
+        "twin house",
+        "twinhouse",
+        "semi-detached"
+      ]
+    },
+    "Penthouse": {
+      "ar": "بنتهاوس",
+      "synonyms_ar": [
+        "بنتهاوس",
+        "بنت هاوس",
+        "روف"
+      ],
+      "synonyms_en": [
+        "penthouse",
+        "roof suite"
+      ]
+    },
+    "iVilla": {
+      "ar": "آي فيلا",
+      "synonyms_ar": [
+        "اي فيلا",
+        "آي فيلا",
+        "ايفلا"
+      ],
+      "synonyms_en": [
+        "ivilla",
+        "i-villa"
+      ]
+    },
+    "Hotel Apartment": {
+      "ar": "شقة فندقية",
+      "synonyms_ar": [
+        "شقة فندقية",
+        "شقق فندقية",
+        "فندقي"
+      ],
+      "synonyms_en": [
+        "hotel apartment",
+        "serviced apartment"
+      ]
+    },
+    "Room": {
+      "ar": "غرفة / ستوديو",
+      "synonyms_ar": [
+        "غرفة",
+        "ستوديو",
+        "استوديو"
+      ],
+      "synonyms_en": [
+        "room",
+        "studio"
+      ]
+    },
+    "Other Residential": {
+      "ar": "وحدة سكنية أخرى",
+      "synonyms_ar": [
+        "وحدة سكنية",
+        "عقار سكني"
+      ],
+      "synonyms_en": [
+        "other residential",
+        "residential"
+      ]
+    },
+    "Residential Land": {
+      "ar": "أرض سكنية",
+      "synonyms_ar": [
+        "أرض",
+        "ارض سكنية",
+        "أراضي",
+        "ارض"
+      ],
+      "synonyms_en": [
+        "residential land",
+        "land",
+        "plot"
+      ]
+    },
+    "Cabin": {
+      "ar": "كابينة",
+      "synonyms_ar": [
+        "كابينة",
+        "كابين",
+        "كبينة"
+      ],
+      "synonyms_en": [
+        "cabin",
+        "cabana"
+      ]
+    },
+    "Roof": {
+      "ar": "روف",
+      "synonyms_ar": [
+        "روف",
+        "سطح",
+        "ملحق"
+      ],
+      "synonyms_en": [
+        "roof",
+        "rooftop"
+      ]
+    }
+  },
+  "plan_types": {
+    "Ready": {
+      "ar": "جاهز للاستلام",
+      "synonyms_ar": [
+        "جاهز",
+        "جاهزة",
+        "جاهز للاستلام",
+        "جاهزة للاستلام",
+        "استلام فوري",
+        "فوري"
+      ],
+      "synonyms_en": [
+        "ready",
+        "ready to move",
+        "immediate handover"
+      ]
+    },
+    "Off-Plan": {
+      "ar": "تحت الإنشاء",
+      "synonyms_ar": [
+        "تحت الانشاء",
+        "تحت الإنشاء",
+        "قيد الانشاء",
+        "قيد الإنشاء",
+        "لسه بيتبني",
+        "تقسيط"
+      ],
+      "synonyms_en": [
+        "off-plan",
+        "off plan",
+        "under construction"
+      ]
+    }
+  },
+  "governorates": {
+    "Cairo": {
+      "ar": "القاهرة",
+      "normalized_ar": "القاهره"
+    },
+    "Giza": {
+      "ar": "الجيزة",
+      "normalized_ar": "الجيزه"
+    },
+    "Suez": {
+      "ar": "السويس",
+      "normalized_ar": "السويس"
+    },
+    "Matruh": {
+      "ar": "مطروح",
+      "normalized_ar": "مطروح"
+    },
+    "Red Sea": {
+      "ar": "البحر الأحمر",
+      "normalized_ar": "البحر الاحمر"
+    },
+    "Alexandria": {
+      "ar": "الإسكندرية",
+      "normalized_ar": "الاسكندريه"
+    },
+    "South Sinai": {
+      "ar": "جنوب سيناء",
+      "normalized_ar": "جنوب سيناء"
+    },
+    "Sharqia": {
+      "ar": "الشرقية",
+      "normalized_ar": "الشرقيه"
+    },
+    "Dakahlia": {
+      "ar": "الدقهلية",
+      "normalized_ar": "الدقهليه"
+    },
+    "Sohag": {
+      "ar": "سوهاج",
+      "normalized_ar": "سوهاج"
+    },
+    "Gharbia": {
+      "ar": "الغربية",
+      "normalized_ar": "الغربيه"
+    },
+    "Damietta": {
+      "ar": "دمياط",
+      "normalized_ar": "دمياط"
+    },
+    "Ismailia": {
+      "ar": "الإسماعيلية",
+      "normalized_ar": "الاسماعيليه"
+    },
+    "Port Said": {
+      "ar": "بورسعيد",
+      "normalized_ar": "بورسعيد"
+    },
+    "Asyut": {
+      "ar": "أسيوط",
+      "normalized_ar": "اسيوط"
+    }
+  },
+  "districts": {
+    "10th of Ramadan": {
+      "ar": "العاشر من رمضان",
+      "normalized_ar": "العاشر من رمضان",
+      "synonyms_ar": [
+        "العاشر",
+        "العاشر من رمضان"
+      ]
+    },
+    "6th of October": {
+      "ar": "السادس من أكتوبر",
+      "normalized_ar": "السادس من اكتوبر",
+      "synonyms_ar": [
+        "اكتوبر",
+        "أكتوبر",
+        "6 اكتوبر",
+        "6 أكتوبر",
+        "السادس من اكتوبر"
+      ]
+    },
+    "Abu Qir": {
+      "ar": "أبو قير",
+      "normalized_ar": "ابو قير",
+      "synonyms_ar": [
+        "ابو قير"
+      ]
+    },
+    "Abu Talat": {
+      "ar": "أبو تلات",
+      "normalized_ar": "ابو تلات",
+      "synonyms_ar": [
+        "ابو تلات"
+      ]
+    },
+    "Agami": {
+      "ar": "العجمي",
+      "normalized_ar": "العجمي",
+      "synonyms_ar": [
+        "العجمي",
+        "بيطاش",
+        "هانوفيل"
+      ]
+    },
+    "Agouza": {
+      "ar": "العجوزة",
+      "normalized_ar": "العجوزه",
+      "synonyms_ar": [
+        "العجوزة",
+        "العجوزه"
+      ]
+    },
+    "Ain Sukhna": {
+      "ar": "العين السخنة",
+      "normalized_ar": "العين السخنه",
+      "synonyms_ar": [
+        "السخنة",
+        "السخنه",
+        "العين السخنه"
+      ]
+    },
+    "Al Ibrahimiyyah": {
+      "ar": "الإبراهيمية",
+      "normalized_ar": "الابراهيميه",
+      "synonyms_ar": [
+        "الابراهيمية"
+      ]
+    },
+    "Al Manial": {
+      "ar": "المنيل",
+      "normalized_ar": "المنيل",
+      "synonyms_ar": [
+        "المنيل"
+      ]
+    },
+    "Alamein": {
+      "ar": "العلمين",
+      "normalized_ar": "العلمين",
+      "synonyms_ar": [
+        "العلمين الجديدة",
+        "العلمين"
+      ]
+    },
+    "Almazah": {
+      "ar": "ألماظة",
+      "normalized_ar": "الماظه",
+      "synonyms_ar": [
+        "ألماظه",
+        "الماظه"
+      ]
+    },
+    "Amreya": {
+      "ar": "العامرية",
+      "normalized_ar": "العامريه",
+      "synonyms_ar": [
+        "العامرية"
+      ]
+    },
+    "Asafra": {
+      "ar": "العصافرة",
+      "normalized_ar": "العصافره",
+      "synonyms_ar": [
+        "العصافره"
+      ]
+    },
+    "Azarita": {
+      "ar": "الأزاريطة",
+      "normalized_ar": "الازاريطه",
+      "synonyms_ar": [
+        "الازاريطه"
+      ]
+    },
+    "Badr City": {
+      "ar": "مدينة بدر",
+      "normalized_ar": "مدينه بدر",
+      "synonyms_ar": [
+        "بدر"
+      ]
+    },
+    "Badrasheen": {
+      "ar": "البدرشين",
+      "normalized_ar": "البدرشين",
+      "synonyms_ar": [
+        "البدرشين"
+      ]
+    },
+    "Bahray - Anfoshy": {
+      "ar": "بحري - الأنفوشي",
+      "normalized_ar": "بحري - الانفوشي",
+      "synonyms_ar": [
+        "بحري",
+        "الانفوشي"
+      ]
+    },
+    "Bolkly": {
+      "ar": "بوكلي",
+      "normalized_ar": "بوكلي",
+      "synonyms_ar": [
+        "بوكلي"
+      ]
+    },
+    "Borg al-Arab": {
+      "ar": "برج العرب",
+      "normalized_ar": "برج العرب",
+      "synonyms_ar": [
+        "برج العرب الجديدة"
+      ]
+    },
+    "Camp Caesar": {
+      "ar": "كامب شيزار",
+      "normalized_ar": "كامب شيزار",
+      "synonyms_ar": [
+        "كامب شيزار"
+      ]
+    },
+    "Cleopatra": {
+      "ar": "كليوباترا",
+      "normalized_ar": "كليوباترا",
+      "synonyms_ar": [
+        "كليوباترا"
+      ]
+    },
+    "Dabaa": {
+      "ar": "الضبعة",
+      "normalized_ar": "الضبعه",
+      "synonyms_ar": [
+        "الضبعه"
+      ]
+    },
+    "Dahab": {
+      "ar": "دهب",
+      "normalized_ar": "دهب",
+      "synonyms_ar": [
+        "دهب"
+      ]
+    },
+    "Dar al-Salaam": {
+      "ar": "دار السلام",
+      "normalized_ar": "دار السلام",
+      "synonyms_ar": [
+        "دار السلام"
+      ]
+    },
+    "Dokki": {
+      "ar": "الدقي",
+      "normalized_ar": "الدقي",
+      "synonyms_ar": [
+        "الدقى"
+      ]
+    },
+    "Downtown Cairo": {
+      "ar": "وسط البلد",
+      "normalized_ar": "وسط البلد",
+      "synonyms_ar": [
+        "وسط القاهرة",
+        "التحرير"
+      ]
+    },
+    "El Fostat": {
+      "ar": "الفسطاط",
+      "normalized_ar": "الفسطاط",
+      "synonyms_ar": [
+        "الفسطاط الجديدة"
+      ]
+    },
+    "Faisal": {
+      "ar": "فيصل",
+      "normalized_ar": "فيصل",
+      "synonyms_ar": [
+        "شارع فيصل"
+      ]
+    },
+    "Fayed": {
+      "ar": "فايد",
+      "normalized_ar": "فايد",
+      "synonyms_ar": [
+        "فايد"
+      ]
+    },
+    "Fleming": {
+      "ar": "فلمنج",
+      "normalized_ar": "فلمنج",
+      "synonyms_ar": [
+        "فليمنج"
+      ]
+    },
+    "Garden City": {
+      "ar": "جاردن سيتي",
+      "normalized_ar": "جاردن سيتي",
+      "synonyms_ar": [
+        "جاردن سيتي"
+      ]
+    },
+    "Gesr Al Suez": {
+      "ar": "جسر السويس",
+      "normalized_ar": "جسر السويس",
+      "synonyms_ar": [
+        "جسر السويس"
+      ]
+    },
+    "Gianaclis": {
+      "ar": "جناكليس",
+      "normalized_ar": "جناكليس",
+      "synonyms_ar": [
+        "جناكليس"
+      ]
+    },
+    "Giza District": {
+      "ar": "حي الجيزة",
+      "normalized_ar": "حي الجيزه",
+      "synonyms_ar": [
+        "الجيزة"
+      ]
+    },
+    "Glim": {
+      "ar": "جليم",
+      "normalized_ar": "جليم",
+      "synonyms_ar": [
+        "جليم"
+      ]
+    },
+    "Gouna": {
+      "ar": "الجونة",
+      "normalized_ar": "الجونه",
+      "synonyms_ar": [
+        "الجونه"
+      ]
+    },
+    "Hadayek October": {
+      "ar": "حدائق أكتوبر",
+      "normalized_ar": "حدائق اكتوبر",
+      "synonyms_ar": [
+        "حدائق اكتوبر"
+      ]
+    },
+    "Hadayek al-Ahram": {
+      "ar": "حدائق الأهرام",
+      "normalized_ar": "حدائق الاهرام",
+      "synonyms_ar": [
+        "حدائق الاهرام"
+      ]
+    },
+    "Haram": {
+      "ar": "الهرم",
+      "normalized_ar": "الهرم",
+      "synonyms_ar": [
+        "شارع الهرم"
+      ]
+    },
+    "Heliopolis": {
+      "ar": "مصر الجديدة",
+      "normalized_ar": "مصر الجديده",
+      "synonyms_ar": [
+        "هيليوبوليس",
+        "هليوبوليس",
+        "مصر الجديده"
+      ]
+    },
+    "Helmeyat El Zaytoun": {
+      "ar": "حلمية الزيتون",
+      "normalized_ar": "حلميه الزيتون",
+      "synonyms_ar": [
+        "الزيتون"
+      ]
+    },
+    "Hurghada": {
+      "ar": "الغردقة",
+      "normalized_ar": "الغردقه",
+      "synonyms_ar": [
+        "الغردقه"
+      ]
+    },
+    "Ismailia City": {
+      "ar": "مدينة الإسماعيلية",
+      "normalized_ar": "مدينه الاسماعيليه",
+      "synonyms_ar": [
+        "الاسماعيلية"
+      ]
+    },
+    "Kafr Abdo": {
+      "ar": "كفر عبده",
+      "normalized_ar": "كفر عبده",
+      "synonyms_ar": [
+        "كفر عبده"
+      ]
+    },
+    "Katameya": {
+      "ar": "القطامية",
+      "normalized_ar": "القطاميه",
+      "synonyms_ar": [
+        "القطاميه"
+      ]
+    },
+    "King Mariout": {
+      "ar": "كينج مريوط",
+      "normalized_ar": "كينج مريوط",
+      "synonyms_ar": [
+        "مريوط"
+      ]
+    },
+    "Laurent": {
+      "ar": "لوران",
+      "normalized_ar": "لوران",
+      "synonyms_ar": [
+        "لوران"
+      ]
+    },
+    "Maadi": {
+      "ar": "المعادي",
+      "normalized_ar": "المعادي",
+      "synonyms_ar": [
+        "المعادي الجديده",
+        "دجلة المعادي"
+      ]
+    },
+    "Maamoura": {
+      "ar": "المعمورة",
+      "normalized_ar": "المعموره",
+      "synonyms_ar": [
+        "المعموره"
+      ]
+    },
+    "Madinaty": {
+      "ar": "مدينتي",
+      "normalized_ar": "مدينتي",
+      "synonyms_ar": [
+        "مدينتى"
+      ]
+    },
+    "Makadi Bay": {
+      "ar": "خليج مكادي",
+      "normalized_ar": "خليج مكادي",
+      "synonyms_ar": [
+        "مكادي"
+      ]
+    },
+    "Mandara": {
+      "ar": "المندرة",
+      "normalized_ar": "المندره",
+      "synonyms_ar": [
+        "المندره"
+      ]
+    },
+    "Mansura": {
+      "ar": "المنصورة",
+      "normalized_ar": "المنصوره",
+      "synonyms_ar": [
+        "المنصوره"
+      ]
+    },
+    "Mansuriyya": {
+      "ar": "المنصورية",
+      "normalized_ar": "المنصوريه",
+      "synonyms_ar": [
+        "المنصوريه"
+      ]
+    },
+    "Markaz al-Giza": {
+      "ar": "مركز الجيزة",
+      "normalized_ar": "مركز الجيزه",
+      "synonyms_ar": [
+        "مركز الجيزة"
+      ]
+    },
+    "Marsa Alam": {
+      "ar": "مرسى علم",
+      "normalized_ar": "مرسي علم",
+      "synonyms_ar": [
+        "مرسي علم"
+      ]
+    },
+    "Marsa Matrouh": {
+      "ar": "مرسى مطروح",
+      "normalized_ar": "مرسي مطروح",
+      "synonyms_ar": [
+        "مطروح",
+        "مرسي مطروح"
+      ]
+    },
+    "Maryotaya": {
+      "ar": "المريوطية",
+      "normalized_ar": "المريوطيه",
+      "synonyms_ar": [
+        "المريوطيه"
+      ]
+    },
+    "Masr al-Kadema": {
+      "ar": "مصر القديمة",
+      "normalized_ar": "مصر القديمه",
+      "synonyms_ar": [
+        "مصر القديمه"
+      ]
+    },
+    "Miami": {
+      "ar": "ميامي",
+      "normalized_ar": "ميامي",
+      "synonyms_ar": [
+        "ميامي"
+      ]
+    },
+    "Mohandessin": {
+      "ar": "المهندسين",
+      "normalized_ar": "المهندسين",
+      "synonyms_ar": [
+        "المهندسين"
+      ]
+    },
+    "Moharam Bik": {
+      "ar": "محرم بك",
+      "normalized_ar": "محرم بك",
+      "synonyms_ar": [
+        "محرم بك"
+      ]
+    },
+    "Mokattam": {
+      "ar": "المقطم",
+      "normalized_ar": "المقطم",
+      "synonyms_ar": [
+        "الهضبة الوسطى"
+      ]
+    },
+    "Montazah": {
+      "ar": "المنتزه",
+      "normalized_ar": "المنتزه",
+      "synonyms_ar": [
+        "المنتزه"
+      ]
+    },
+    "Mostakbal City": {
+      "ar": "مدينة المستقبل",
+      "normalized_ar": "مدينه المستقبل",
+      "synonyms_ar": [
+        "المستقبل",
+        "مستقبل سيتي"
+      ]
+    },
+    "Nasr City": {
+      "ar": "مدينة نصر",
+      "normalized_ar": "مدينه نصر",
+      "synonyms_ar": [
+        "مدينة نصر",
+        "مدينه نصر"
+      ]
+    },
+    "New Assiut": {
+      "ar": "أسيوط الجديدة",
+      "normalized_ar": "اسيوط الجديده",
+      "synonyms_ar": [
+        "اسيوط الجديدة"
+      ]
+    },
+    "New Cairo": {
+      "ar": "القاهرة الجديدة",
+      "normalized_ar": "القاهره الجديده",
+      "synonyms_ar": [
+        "التجمع الخامس",
+        "التجمع",
+        "القاهره الجديده",
+        "التجمع الاول"
+      ]
+    },
+    "New Capital City": {
+      "ar": "العاصمة الإدارية الجديدة",
+      "normalized_ar": "العاصمه الاداريه الجديده",
+      "synonyms_ar": [
+        "العاصمة الادارية",
+        "العاصمه الاداريه",
+        "العاصمة"
+      ]
+    },
+    "New Damietta": {
+      "ar": "دمياط الجديدة",
+      "normalized_ar": "دمياط الجديده",
+      "synonyms_ar": [
+        "دمياط الجديده"
+      ]
+    },
+    "New Heliopolis": {
+      "ar": "هليوبوليس الجديدة",
+      "normalized_ar": "هليوبوليس الجديده",
+      "synonyms_ar": [
+        "هليوبوليس"
+      ]
+    },
+    "New Mansoura": {
+      "ar": "المنصورة الجديدة",
+      "normalized_ar": "المنصوره الجديده",
+      "synonyms_ar": [
+        "المنصوره الجديده"
+      ]
+    },
+    "New Nozha": {
+      "ar": "النزهة الجديدة",
+      "normalized_ar": "النزهه الجديده",
+      "synonyms_ar": [
+        "النزهه الجديده"
+      ]
+    },
+    "New Sohag": {
+      "ar": "سوهاج الجديدة",
+      "normalized_ar": "سوهاج الجديده",
+      "synonyms_ar": [
+        "سوهاج الجديده"
+      ]
+    },
+    "North Coast": {
+      "ar": "الساحل الشمالي",
+      "normalized_ar": "الساحل الشمالي",
+      "synonyms_ar": [
+        "الساحل",
+        "الساحل الشمالى",
+        "سيدي عبد الرحمن"
+      ]
+    },
+    "Obour City": {
+      "ar": "مدينة العبور",
+      "normalized_ar": "مدينه العبور",
+      "synonyms_ar": [
+        "العبور"
+      ]
+    },
+    "Qasr al-Nil": {
+      "ar": "قصر النيل",
+      "normalized_ar": "قصر النيل",
+      "synonyms_ar": [
+        "قصر النيل"
+      ]
+    },
+    "Raml Station": {
+      "ar": "محطة الرمل",
+      "normalized_ar": "محطه الرمل",
+      "synonyms_ar": [
+        "الرمل"
+      ]
+    },
+    "Ramses + Ramses Extension": {
+      "ar": "رمسيس وامتداد رمسيس",
+      "normalized_ar": "رمسيس وامتداد رمسيس",
+      "synonyms_ar": [
+        "رمسيس"
+      ]
+    },
+    "Ras Sedr": {
+      "ar": "رأس سدر",
+      "normalized_ar": "راس سدر",
+      "synonyms_ar": [
+        "راس سدر"
+      ]
+    },
+    "Ras Soma": {
+      "ar": "رأس سوما",
+      "normalized_ar": "راس سوما",
+      "synonyms_ar": [
+        "راس سوما"
+      ]
+    },
+    "Ras al-Bar": {
+      "ar": "رأس البر",
+      "normalized_ar": "راس البر",
+      "synonyms_ar": [
+        "راس البر"
+      ]
+    },
+    "Roushdy": {
+      "ar": "رشدي",
+      "normalized_ar": "رشدي",
+      "synonyms_ar": [
+        "رشدي"
+      ]
+    },
+    "Saba Pasha": {
+      "ar": "سابا باشا",
+      "normalized_ar": "سابا باشا",
+      "synonyms_ar": [
+        "سابا باشا"
+      ]
+    },
+    "Sahl Hasheesh": {
+      "ar": "سهل حشيش",
+      "normalized_ar": "سهل حشيش",
+      "synonyms_ar": [
+        "سهل حشيش"
+      ]
+    },
+    "San Stefano": {
+      "ar": "سان ستيفانو",
+      "normalized_ar": "سان ستيفانو",
+      "synonyms_ar": [
+        "سان ستيفانو"
+      ]
+    },
+    "Seyouf": {
+      "ar": "السيوف",
+      "normalized_ar": "السيوف",
+      "synonyms_ar": [
+        "السيوف"
+      ]
+    },
+    "Sharm al-Sheikh": {
+      "ar": "شرم الشيخ",
+      "normalized_ar": "شرم الشيخ",
+      "synonyms_ar": [
+        "شرم"
+      ]
+    },
+    "Shatby": {
+      "ar": "الشاطبي",
+      "normalized_ar": "الشاطبي",
+      "synonyms_ar": [
+        "الشاطبي"
+      ]
+    },
+    "Sheikh Zayed": {
+      "ar": "الشيخ زايد",
+      "normalized_ar": "الشيخ زايد",
+      "synonyms_ar": [
+        "زايد",
+        "زايد الجديدة"
+      ]
+    },
+    "Sheraton": {
+      "ar": "شيراتون",
+      "normalized_ar": "شيراتون",
+      "synonyms_ar": [
+        "مساكن شيراتون"
+      ]
+    },
+    "Shorouk City": {
+      "ar": "مدينة الشروق",
+      "normalized_ar": "مدينه الشروق",
+      "synonyms_ar": [
+        "الشروق"
+      ]
+    },
+    "Shubra": {
+      "ar": "شبرا",
+      "normalized_ar": "شبرا",
+      "synonyms_ar": [
+        "شبرا مصر"
+      ]
+    },
+    "Sidi Beshr": {
+      "ar": "سيدي بشر",
+      "normalized_ar": "سيدي بشر",
+      "synonyms_ar": [
+        "سيدي بشر"
+      ]
+    },
+    "Sidi Gaber": {
+      "ar": "سيدي جابر",
+      "normalized_ar": "سيدي جابر",
+      "synonyms_ar": [
+        "سيدي جابر"
+      ]
+    },
+    "Smoha": {
+      "ar": "سموحة",
+      "normalized_ar": "سموحه",
+      "synonyms_ar": [
+        "سموحه"
+      ]
+    },
+    "Soma Bay": {
+      "ar": "سوما باي",
+      "normalized_ar": "سوما باي",
+      "synonyms_ar": [
+        "سوما باي"
+      ]
+    },
+    "Sporting": {
+      "ar": "سبورتنج",
+      "normalized_ar": "سبورتنج",
+      "synonyms_ar": [
+        "سبورتنج"
+      ]
+    },
+    "Stanley": {
+      "ar": "ستانلي",
+      "normalized_ar": "ستانلي",
+      "synonyms_ar": [
+        "ستانلي"
+      ]
+    },
+    "Tanta": {
+      "ar": "طنطا",
+      "normalized_ar": "طنطا",
+      "synonyms_ar": [
+        "طنطا"
+      ]
+    },
+    "Victoria": {
+      "ar": "فيكتوريا",
+      "normalized_ar": "فيكتوريا",
+      "synonyms_ar": [
+        "فيكتوريا"
+      ]
+    },
+    "Zahraa Al Maadi": {
+      "ar": "زهراء المعادي",
+      "normalized_ar": "زهراء المعادي",
+      "synonyms_ar": [
+        "زهراء المعادي"
+      ]
+    },
+    "Zamalek": {
+      "ar": "الزمالك",
+      "normalized_ar": "الزمالك",
+      "synonyms_ar": [
+        "الزمالك"
+      ]
+    },
+    "Zezenia": {
+      "ar": "زيزينيا",
+      "normalized_ar": "زيزينيا",
+      "synonyms_ar": [
+        "زيزينيا"
+      ]
+    },
+    "Zohour District": {
+      "ar": "حي الزهور",
+      "normalized_ar": "حي الزهور",
+      "synonyms_ar": [
+        "الزهور"
+      ]
+    }
+  },
+  "arabic_number_words": {
+    "0": "استوديو صفر غرف",
+    "1": "غرفة واحدة 1 غرفة ١ غرفة",
+    "2": "غرفتين غرفتان 2 غرف ٢ غرف",
+    "3": "ثلاث غرف 3 غرف ٣ غرف",
+    "4": "أربع غرف 4 غرف ٤ غرف",
+    "5": "خمس غرف 5 غرف ٥ غرف",
+    "6": "ست غرف 6 غرف ٦ غرف"
+  },
+  "arabic_indic_digits": {
+    "0": "٠",
+    "1": "١",
+    "2": "٢",
+    "3": "٣",
+    "4": "٤",
+    "5": "٥",
+    "6": "٦",
+    "7": "٧",
+    "8": "٨",
+    "9": "٩"
+  },
+  "sample_compounds_ar": {
+    "10th District": "العاشر الحي",
+    "11th District": "الحادي عشر الحي",
+    "12th District": "الثاني عشر الحي",
+    "16th District": "16ث الحي",
+    "1st Avenue SouthSide": "الأول أفينيو سوثسيدي",
+    "1st District": "الأول الحي",
+    "1st Settlement": "التجمع الأول",
+    "2nd District": "الثاني الحي",
+    "3rd District": "الثالث الحي",
+    "3rd Settlement": "التجمع الثالث",
+    "4th District": "الرابع الحي",
+    "5th District": "الخامس الحي",
+    "5th Settlement": "التجمع الخامس",
+    "6th District": "السادس الحي",
+    "7th District": "السابع الحي",
+    "8th District": "الثامن الحي",
+    "90 Avenue Compound": "ناينتي أفينيو",
+    "9th District": "التاسع الحي",
+    "ABHA Compound": "كمبوند ابها",
+    "AZAD Compound": "كمبوند ازاد",
+    "Abu Al-Hool": "ابو ال هول",
+    "Acacia Compound": "كمبوند اكاكيا",
+    "Acasa": "اكاسا",
+    "Acasa Mia": "اكاسا ميا",
+    "Ad_Vida Compound": "كمبوند اد_فيدا",
+    "Aeon": "ايون",
+    "Aeon Compound": "كمبوند ايون",
+    "Agora": "اجورا",
+    "Al Andalous": "الأندلس",
+    "Al Burouj": "كمبوند البروج",
+    "Al Defaa Al Watany Compound": "كمبوند ال ديفاا ال واتاني",
+    "Al Diyar Compound": "كمبوند ال دييار",
+    "Al Galala City": "ال جالالا سيتي",
+    "Al Hadaba Al Olya": "ال هادابا ال وليا",
+    "Al Hadaba Al Wosta": "ال هادابا ال ووستا",
+    "Al Hayah": "ال هاياه",
+    "Al Hegaz": "ال هيجاز",
+    "Al Maqsad": "كمبوند المقصد",
+    "Al Maram Landmark Compound": "كمبوند ال مارام لاندمارك",
+    "Al Motamayez District": "ال موتاماييز الحي",
+    "Al Nada": "ال نادا",
+    "Al Narges": "النرجس",
+    "Al Nasayem Compound": "كمبوند ال ناساييم",
+    "Al Rabwa": "ال رابوا",
+    "Al Rabwa Compound": "كمبوند ال رابوا",
+    "Al Shorouk": "ال الشروق",
+    "Al Solaimaneyah Golf City": "ال سولايمانيياه جولف سيتي",
+    "Al Solaimaneyah Golf City Compound": "كمبوند ال سولايمانيياه جولف سيتي",
+    "Al Wahat Road": "ال واهات رواد",
+    "Al Worood Compound": "كمبوند ال وورود",
+    "Al Yasmine": "ال ياسميني",
+    "Al Yasmine Greenland Compound": "كمبوند ال ياسميني جرينلاند",
+    "AlHambra Waterfalls": "الهامبرا واتيرفاللس",
+    "Alaire": "الايري",
+    "Alamein Towers": "الاميين تاورز",
+    "Alca New Cairo Compound": "كمبوند الكا نيو كايرو",
+    "Alex West": "اليكس ويست",
+    "Aliva mostakbal city": "أليفا مدينة المستقبل",
+    "Allegria": "أليجريا",
+    "Allegria Residence": "الليجريا ريزيدنس",
+    "Alma Compound": "كمبوند الما",
+    "Almaza Bay": "المازا باي",
+    "Alura": "الورا",
+    "Amara Residence": "امارا ريزيدنس",
+    "American University Housing": "اميريكان ونيفيرسيتي هوسينج",
+    "Amorada Compound": "أمورادا",
+    "Amwaj": "أمواج",
+    "Anakaji": "اناكاجي",
+    "Ancient Sands Gouna": "انكيينت ساندس الجونة",
+    "Andalus": "اندالوس",
+    "Aqua View": "اكوا فيو",
+    "Arabella Compound": "كمبوند ارابيللا",
+    "Arabella Park": "ارابيللا بارك",
+    "Arabella Park Compound": "كمبوند ارابيللا بارك",
+    "Arabesque": "ارابيسكوي",
+    "Arena Blanca": "ارينا بلانكا",
+    "Aria Compound": "كمبوند اريا",
+    "Arkan Palm 205": "اركان بالم 205",
+    "Armonia": "ارمونيا",
+    "Aroma Residence": "أروما ريزيدنس",
+    "Asala Compound": "كمبوند اسالا",
+    "Ashgar City Compound": "أشجار سيتي",
+    "Ashgar Darna": "اشجار دارنا",
+    "Ashrafeya Compound": "كمبوند اشرافييا",
+    "Aster Compound": "كمبوند استير",
+    "Aswar Compound": "كمبوند اسوار",
+    "At East": "ات إيست",
+    "Atika": "اتيكا",
+    "Atrio Compound": "كمبوند اتريو",
+    "Avelin Compound": "كمبوند افيلين",
+    "Azha": "أزها",
+    "Azzar Compound": "كمبوند اززار",
+    "Azzar Islands": "اززار يسلاندس",
+    "Azzurra Resort": "اززوررا ريسورت",
+    "BOHO": "بوهو",
+    "Badr": "بدر",
+    "Badya Palm Hills Compound": "كمبوند بادية بالم هيلز",
+    "Bait Al Watan Al Takmely Compound": "كمبوند بايت ال واتان ال تاكميلي",
+    "Bali El Gouna": "بالي ال الجونة",
+    "Bamboo Palm Hills": "بامبو بالم هيلز",
+    "Bamboo Palm Hills Compound": "كمبوند بامبو بالم هيلز",
+    "Banafsag Omarat": "بانافساج ومارات",
+    "Baron City": "بارون سيتي",
+    "Bavaria Town": "بافاريا توون",
+    "Bay West": "باي ويست",
+    "Baymount": "باي ماونت",
+    "Begonia Residence": "بيجونيا ريزيدنس",
+    "Beit Al Watan": "بيت الوطن",
+    "Bel Air - Sodic Compound": "كمبوند بيل اير سوديك",
+    "Bella Romance": "بيللا رومانكي",
+    "Bella Vento": "بيللا فينتو",
+    "Bellagio": "بيللاجيو",
+    "Bellagio Compound": "كمبوند بيللاجيو",
+    "Belle Vie Compound": "بيل في",
+    "Belle Ville": "بيللي فيللي",
+    "Belva": "بيلفا",
+    "Beta Greens": "بيتا جرينز",
+    "Beverly Hills Compound": "كمبوند بيفيرلي هيلز",
+    "Blanca": "بلانكا",
+    "Bliss Gate": "بليسس جيت",
+    "Bloomfields": "بلومفيلدز",
+    "Blue Bay Asia": "بلو باي اسيا",
+    "Blue Blue": "بلو بلو",
+    "Blue Tree Compound": "كمبوند بلو تري",
+    "Blue Valley": "بلو فالي",
+    "Blue Vert": "بلو فيرت",
+    "Blumar North Coast": "بلومار نورث كواست",
+    "Blumar Sokhna": "بلومار السخنة",
+    "Bo Island North Coast": "بو يسلاند نورث كواست",
+    "Boutique Village Compound": "كمبوند بوتيكوي فيلدج",
+    "Brix Compound": "كمبوند بريكس",
+    "Bungalows": "بونجالووس",
+    "Caesar Bay": "كايسار باي",
+    "Caesar Island": "كايسار يسلاند",
+    "Cairo Alexandria Desert Road": "كايرو اليكساندريا ديسيرت رواد",
+    "Cairo Festival City": "كايرو فيستيفال سيتي",
+    "Cairo Festival City Compound": "كمبوند كايرو فيستيفال سيتي",
+    "Cairo Gate": "كايرو جيت",
+    "Cairo Gate Compound": "كمبوند كايرو جيت",
+    "Cali Coast": "كالي كوست",
+    "Cape- Makadi Heights": "كابي ماكادي هايتس",
+    "Capital Gardens": "كابيتال جاردنز",
+    "Capital Heights 2": "كابيتال هايتس 2",
+    "Carnelia": "كارنيليا",
+    "Carthage": "كارثاجي",
+    "Casa Compound": "كمبوند كاسا",
+    "Cattleya - Arabco Compound": "كمبوند كاتتلييا ارابكو",
+    "Cecilia Lagoons": "كيكيليا لاجونس",
+    "Celia": "كيليا",
+    "Century City Compound": "كمبوند كينتوري سيتي",
+    "City Gate Compound": "كمبوند سيتي جيت",
+    "City Oval": "سيتي وفال",
+    "City View Compound": "كمبوند سيتي فيو",
+    "Citystars AlSahel": "كيتيستارس الساهيل",
+    "Cleo East Compound": "كمبوند كليو إيست",
+    "Cleopatra Palace": "كليوباترا بالاكي",
+    "Cleopatra Square Compound": "كمبوند كليوباترا سكوير",
+    "Club Hills Residence": "كلوب هيلز ريزيدنس",
+    "Coast Heights": "كواست هايتس",
+    "Compound Greya Compound": "كمبوند جرييا",
+    "Concord Gardens Compound": "كمبوند كونكورد جاردنز",
+    "Continental Gardens Compound": "كمبوند كونتينينتال جاردنز",
+    "Continental Residence Compound": "كمبوند كونتينينتال ريزيدنس",
+    "Coral Hills": "كورال هيلز",
+    "Coronado": "كورونادو",
+    "Coronado Marina": "كورونادو مارينا",
+    "Creek Gouna": "كريك الجونة",
+    "Creek Park Compound": "كمبوند كريك بارك",
+    "Creek Town Compound": "كريك تاون",
+    "Crystal Lagoon": "كريستال لاجون",
+    "Crystal Plaza": "كريستال بلازا",
+    "Cyan Gouna": "كيان الجونة",
+    "D-Bay": "د باي",
+    "Dar Misr": "دار ميسر",
+    "Dar Misr Compound": "كمبوند دار ميسر",
+    "Dara Gardens Compound": "كمبوند دارا جاردنز",
+    "De Joya": "دي جويا",
+    "De Joya Compound": "دي جويا",
+    "Degla": "ديجلا",
+    "Degla Landmark Compound": "كمبوند ديجلا لاندمارك",
+    "Degla Palms Compound": "كمبوند ديجلا بالمز",
+    "Degla Towers Compound": "كمبوند ديجلا تاورز",
+    "Degla View": "ديجلا فيو",
+    "Diamond Beach": "دايموند بياتش",
+    "Diamond Resort": "دايموند ريسورت",
+    "Diplo Mountain View": "ديبلو ماونتن فيو",
+    "Diplomatic Village North Coast": "ديبلوماتيك فيلدج نورث كواست",
+    "Diplomats Compound": "كمبوند ديبلوماتس",
+    "Direction White": "ديريكتيون وهيتي",
+    "District 5 Compound Compound": "كمبوند ديستريكت 5",
+    "Divina Gardens": "ديفينا جاردنز",
+    "Dose": "دوسي",
+    "Downtown": "دوونتوون",
+    "Dreamland Compound": "كمبوند درياملاند",
+    "Dyar Compound": "كمبوند ديار",
+    "EKO": "يكو",
+    "EL Patio 2": "ال باتيو 2",
+    "EL Patio 3": "ال باتيو 3",
+    "EL Patio 4": "ال باتيو 4",
+    "EL Patio 5": "ال باتيو 5",
+    "EL Patio 6 Compound": "كمبوند ال باتيو 6",
+    "EL Patio 7": "ال باتيو 7",
+    "EL Patio Casa": "الباتيو كازا",
+    "EL Patio ORO Compound": "الباتيو أورو",
+    "EL Patio Prime": "الباتيو برايم",
+    "EL Shouyfat": "ال شويفات",
+    "East Cairo Compound": "كمبوند إيست كايرو",
+    "East of Academy": "إيست وف اكاديمي",
+    "Eastown Compound": "كمبوند إيست تاون",
+    "Eastshire Compound": "كمبوند ياستشيري",
+    "Eco West": "يكو ويست",
+    "Eelaf Residence Compound": "كمبوند يلاف ريزيدنس",
+    "Efid": "يفيد",
+    "Ein Bay": "يين باي",
+    "El Ashgar District Compound": "كمبوند ال اشجار الحي",
+    "El Banafseg 1": "ال بانافسيج 1",
+    "El Banafseg 10": "ال بانافسيج 10",
+    "El Banafseg 11": "ال بانافسيج 11",
+    "El Banafseg 12": "ال بانافسيج 12",
+    "El Banafseg 2": "ال بانافسيج 2",
+    "El Banafseg 3": "ال بانافسيج 3",
+    "El Banafseg 4": "ال بانافسيج 4",
+    "El Banafseg 5": "ال بانافسيج 5",
+    "El Banafseg 6": "ال بانافسيج 6",
+    "El Banafseg 7": "ال بانافسيج 7",
+    "El Banafseg 8": "ال بانافسيج 8",
+    "El Banafseg 9": "ال بانافسيج 9",
+    "El Fardous Compound": "كمبوند ال فاردوس",
+    "El Karma 3 Compound": "كمبوند ال كارما 3",
+    "El Karma 4 Compound": "كمبوند ال كارما 4",
+    "El Karma Compound": "كمبوند ال كارما",
+    "El Karnak Compound": "كمبوند ال كارناك",
+    "El Khamayel Compound": "كمبوند ال خاماييل",
+    "El Koronfel": "ال كورونفيل",
+    "El Lotus": "اللوتس",
+    "El Maadi": "المعادي",
+    "El Masrawia Compound": "كمبوند ال ماسراويا",
+    "El Masyaf": "ال ماسياف",
+    "El Mearag City": "ال مياراج سيتي",
+    "El Patio Compound": "كمبوند ال باتيو",
+    "El Patio Sola": "الباتيو سولا",
+    "El Patio Vera Compound": "كمبوند ال باتيو فيرا",
+    "El Patio Zahraa Compound": "كمبوند ال باتيو زاهراا",
+    "El Reef El Orouby Compound": "كمبوند ال ريف ال وروبي",
+    "El Shorouk 2000": "ال الشروق 2000",
+    "El Shorouk Springs": "ال الشروق سبرينجس",
+    "El Yasmeen 1": "ال ياسمين 1",
+    "El Yasmeen 2": "ال ياسمين 2",
+    "El Yasmeen 3": "ال ياسمين 3",
+    "El Yasmeen 4": "ال ياسمين 4",
+    "El Yasmeen 5": "ال ياسمين 5",
+    "El Yasmeen 6": "ال ياسمين 6",
+    "El Yasmeen 7": "ال ياسمين 7",
+    "El Yasmeen 8": "ال ياسمين 8",
+    "Elite Ras Sedr": "إيليت راس سيدر",
+    "Elora Compound": "كمبوند يلورا",
+    "Elysium": "يليسيوم",
+    "Emerald Park Compound": "كمبوند يميرالد بارك",
+    "Emirates Heights": "يميراتيس هايتس",
+    "Empire": "يمبيري",
+    "Entrada": "ينترادا",
+    "Etapa Compound": "إيتابا",
+    "Etoile de Ville Compound": "كمبوند يتويلي دي فيللي",
+    "Ever Compound": "كمبوند يفير",
+    "Ever west Compound": "كمبوند يفير ويست",
+    "Evergreen": "يفيرجرين",
+    "Family City Compound": "كمبوند فاميلي سيتي",
+    "Fanadir Bay": "فانادير باي",
+    "Fifth Square Compound": "كمبوند فيفث سكوير",
+    "Fleur De Ville Compound": "كمبوند فليور دي فيللي",
+    "Flowers Park Compound": "كمبوند فلوويرس بارك",
+    "Forty West - Sodic Compound": "كمبوند فورتي ويست سوديك",
+    "Fouka Bay": "فوكا باي",
+    "Fountain Park Compound": "كمبوند فونتاين بارك",
+    "G Cribs": "ج كريبس",
+    "GCR Golf City": "جكر جولف سيتي",
+    "Gaia": "جايا",
+    "Galleria Compound": "كمبوند جالليريا",
+    "Galleria Moon Valley Compound": "كمبوند جاليريا مون فالي",
+    "Gamaet El Dewal El Arabeya": "جامايت ال ديوال ال ارابييا",
+    "Gamal Abd Al-Nasser Axis": "جامال ابد ال ناسسير اكسيس",
+    "Garden Heights": "جاردن هايتس",
+    "Garden Hills Compound": "كمبوند جاردن هيلز",
+    "Garden Lakes": "جاردن ليكس",
+    "Gardenia Compound": "كمبوند جاردينيا",
+    "Gardenia Heights": "جاردينيا هايتس",
+    "Gardenia Park 2": "جاردينيا بارك 2",
+    "Gardenia Springs Compound": "كمبوند جاردينيا سبرينجس",
+    "Garnet Compound": "كمبوند جارنيت",
+    "Gems Compound": "كمبوند جيمس",
+    "Genista Compound": "كمبوند جينيستا",
+    "Gharb Golf": "غارب جولف",
+    "Gharb Golf & Extension Compound": "كمبوند غارب جولف & يكستينسيون",
+    "Gharb Golf Compound": "كمبوند غارب جولف",
+    "Ghazala Bay": "غازالا باي",
+    "Glee": "جلي",
+    "Go Heliopolis Compound": "كمبوند جو هليوبوليس",
+    "Golden Beach Ras Sedr": "جولدن بياتش راس سيدر",
+    "Golden Heights 2 Compound": "كمبوند جولدن هايتس 2",
+    "Golden Heights Compound": "كمبوند جولدن هايتس",
+    "Golden Park": "جولدن بارك",
+    "Golden Square": "جولدن سكوير",
+    "Golf Porto Marina": "جولف بورتو مارينا",
+    "Grand Gate": "جراند جيت",
+    "Grand Heights Compound": "جراند هايتس",
+    "Grand Residence Compound": "كمبوند جراند ريزيدنس",
+    "Granda Alshorouk": "جراندا الشوروك",
+    "Granda Life": "جراندا ليفي",
+    "Green 3 Compound": "كمبوند جرين 3",
+    "Green 4 Compound": "كمبوند جرين 4",
+    "Green 5 Compound": "كمبوند جرين 5",
+    "Green 6": "جرين 6",
+    "Green Belt": "جرين بيلت",
+    "Green Oasis": "جرين أواسيس",
+    "Green Revolution Compound": "جرين ريفوليوشن",
+    "Green Square": "جرين سكوير",
+    "Greens Compound": "كمبوند جرينس",
+    "Guezira Green Park Compound": "كمبوند جويزيرا جرين بارك",
+    "Hacienda Bay": "هاسيندا باي",
+    "Hacienda Heneish": "هاكييندا هينييش",
+    "Hacienda Red": "هاكييندا ريد",
+    "Hacienda Waters": "هاكييندا واتيرس",
+    "Hacienda West": "هاسيندا ويست",
+    "Hacienda White": "هاكييندا وهيتي",
+    "Hadaba Compound": "كمبوند هادابا",
+    "Hadayek 6th of October": "حدائق السادس من أكتوبر",
+    "Hadayek Al Mohandessin Compound": "كمبوند هاداييك ال موهانديسسين",
+    "Hadayek El Maadi": "هاداييك ال المعادي",
+    "Haptown": "هاب تاون",
+    "Hayah Residence": "هاياه ريزيدنس",
+    "Hayat Heights Compound": "كمبوند هايات هايتس",
+    "Hayati Residence Compound": "كمبوند هاياتي ريزيدنس",
+    "Heaven Beach": "هيافين بياتش",
+    "Heaven Gardens": "هيافين جاردنز",
+    "Heliopolis Residence": "هليوبوليس ريزيدنس",
+    "High City": "هيغ سيتي",
+    "Highland Park Compound": "كمبوند هيغلاند بارك",
+    "Hills of one Compound": "كمبوند هيلز أوف وان",
+    "Hyde Park Compound": "كمبوند هيدي بارك",
+    "Hyde Park New Cairo Compound": "كمبوند هايد بارك القاهرة الجديدة",
+    "I-Sheraton": "ي شيراتون",
+    "IL Bosco": "إل بوسكو",
+    "IL Bosco City": "إل بوسكو سيتي",
+    "IL Monte Galala": "المونت جلالة",
+    "IRA": "يرا",
+    "Il Bayou": "يل بايو",
+    "Il Mondo": "يل موندو",
+    "Ion Compound": "كمبوند يون",
+    "Isola Villas": "يسولا فيللاس",
+    "Italian Square": "يتاليان سكوير",
+    "Ivoire Compound": "إيفوار",
+    "Ivoire East Compound": "كمبوند يفويري إيست",
+    "Ivory Hill Compound": "كمبوند يفوري هيل",
+    "Ivy Residence": "يفي ريزيدنس",
+    "Jada Compound": "كمبوند جادا",
+    "Janna 1": "جاننا 1",
+    "Jayd Compound": "كمبوند جايد",
+    "Jaz Little Venice": "جاز ليتتلي فينيكي",
+    "Jazebeya": "جازيبييا",
+    "Jebal": "جيبال",
+    "Jedar Compound": "كمبوند جيدار",
+    "Jeera Compound": "كمبوند جيرا",
+    "Jefaira": "جيفايرا",
+    "Jewar Compound": "كمبوند جيوار",
+    "Jodran": "جودران",
+    "Joubal": "جوبال",
+    "Joulz Compound": "جولز",
+    "Joya Compound": "كمبوند جويا",
+    "June Sodic": "جوني سوديك",
+    "Kai": "كاي",
+    "Kanarya Compound": "كمبوند كاناريا",
+    "Kardia": "كارديا",
+    "Karma Gates Compound": "كمبوند كارما جاتيس",
+    "Karma Kay Compound": "كمبوند كارما كاي",
+    "Karma Residence Compound": "كمبوند كارما ريزيدنس",
+    "Karmell Compound": "كارميل",
+    "Katameya Coast": "قطامية كواست",
+    "Katameya Creeks": "قطامية كريكس",
+    "Katameya Dunes Compound": "كمبوند قطامية دونيس",
+    "Katameya Heights Compound": "كمبوند قطامية هايتس",
+    "Katameya Hills Compound": "كمبوند قطامية هيلز",
+    "Katameya Plaza Compound": "كمبوند قطامية بلازا",
+    "Kattameya Gardens Compound": "كمبوند قطامية جاردنز",
+    "Kattameya Gate": "قطامية جيت",
+    "Kattameya Palms Compound": "كمبوند قطامية بالمز",
+    "Kattameya Residence Compound": "كمبوند قطامية ريزيدنس",
+    "Kayan": "كيان",
+    "Keeva Compound": "كمبوند كيفا",
+    "Kenz": "كينز",
+    "Kings range Compound": "كمبوند كينجس رانجي",
+    "Kingsway": "كينجز واي",
+    "Kite Residence": "كيتي ريزيدنس",
+    "Knights": "كنيغتس",
+    "Koronfel Heights Compound": "كمبوند كورونفيل هايتس",
+    "Koun": "كون",
+    "Kukun": "كوكون",
+    "La Capital": "لا كابيتال",
+    "La Colina": "لا كولينا",
+    "La Fontaine Province Compound": "كمبوند لا فونتايني بروفينكي",
+    "La Hacienda Ras Sedr": "لا هاكييندا راس سيدر",
+    "La Jolie": "لا جوليي",
+    "La Jolie Marina": "لا جوليي مارينا",
+    "La Luna Beach": "لا لونا بياتش",
+    "La Maison Compound": "كمبوند لا مايسون",
+    "La Mirada": "لا ميرادا",
+    "La Mirada Compound": "كمبوند لا ميرادا",
+    "La Nouva Vista Compound": "كمبوند لا نوفا فيستا",
+    "La Playa": "لا بلايا",
+    "La Rosa": "لا روسا",
+    "La Rose Compound": "كمبوند لا روسي",
+    "La Siesta": "لا سييستا",
+    "La Sirena Ras Sedr": "لا سيرينا راس سيدر",
+    "La Terra Compound": "كمبوند لا تيررا",
+    "La Vento": "لا فينتو",
+    "La Verde": "لا فيردي",
+    "La Vida": "لا فيدا",
+    "La Vie": "لا فيي",
+    "La Vista 1": "لا فيستا 1",
+    "La Vista 2": "لا فيستا 2",
+    "La Vista 3": "لا فيستا 3",
+    "La Vista 4": "لا فيستا 4",
+    "La Vista 5": "لا فيستا 5",
+    "La Vista 6": "لافيستا 6",
+    "La Vista 7": "لا فيستا 7",
+    "La Vista Bay East": "لا فيستا باي إيست",
+    "La Vista Bay North Coast": "لا فيستا باي نورث كواست",
+    "La Vista Cascada": "لا فيستا كاسكادا",
+    "La Vista City": "لا فيستا سيتي",
+    "La Vista Gardens": "لافيستا جاردنز",
+    "La Vista Ras El Hikma": "لا فيستا راس ال هيكما",
+    "La Vista Ray": "لا فيستا راي",
+    "La Vista Topaz of Ain Sokhna": "لافيستا توباز العين السخنة",
+    "Lac Ville Compound": "كمبوند لاك فيللي",
+    "Laguna bay": "لاجونا باي",
+    "Lake View Compound": "كمبوند ليك فيو",
+    "Lake View Residence 2": "ليك فيو ريزيدنس 2",
+    "Lake West Compound": "كمبوند ليك ويست",
+    "Lake view Residence Compound": "ليك فيو ريزيدنس",
+    "Lakefront": "لاكيفرونت",
+    "Lasirena Bay": "لاسيرينا باي",
+    "Lasirena North Coast": "لاسيرينا نورث كواست",
+    "Lasirena Sokhna": "لاسيرينا السخنة",
+    "Latin District": "الحي اللاتيني",
+    "Leaves Compound": "كمبوند ليافيس",
+    "Leena Springs Compound": "كمبوند لينا سبرينجس",
+    "Leila Compound": "كمبوند لييلا",
+    "Les Rois Compound": "كمبوند ليس رويس",
+    "Levels By Dunes Compound": "ليفلز باي ديونز",
+    "Life View": "ليفي فيو",
+    "Light City": "ليغت سيتي",
+    "London North Coast": "لوندون نورث كواست",
+    "Lugar": "لوجار",
+    "Lumia Residence": "لوميا ريزيدنس",
+    "Lyv": "ليف",
+    "L’Avenir": "ل’افينير",
+    "MOON HILLS 4 Compound": "كمبوند مون هيلز 4",
+    "MORAYA NEW CAPITAL": "مورايا نيو كابيتال",
+    "Maadi Gardens": "المعادي جاردنز",
+    "Maadi Grand City": "المعادي جراند سيتي",
+    "Maadi V": "المعادي ف",
+    "Maadi View": "المعادي فيو",
+    "Majada": "ماجادا",
+    "Makadi Heights": "مكادي هايتس",
+    "Makany": "ماكاني",
+    "Malibu": "ماليبو",
+    "Mangroovy": "مانجروفي",
+    "Mar Bay": "مار باي",
+    "Mar Ville New Zayed": "مار فيللي نيو زايد",
+    "MarVille New Zayed": "مارفيللي نيو زايد",
+    "Maraqia": "ماراكيا",
+    "Marassi": "مراسي",
+    "Marina 1": "مارينا 1",
+    "Marina 2": "مارينا 2",
+    "Marina 4": "مارينا 4",
+    "Marina 5": "مارينا 5",
+    "Marina 6": "مارينا 6",
+    "Marina 7": "مارينا 7",
+    "Marina 8": "مارينا 8",
+    "Marina City Compound": "كمبوند مارينا سيتي",
+    "Marina Gardens": "مارينا جاردنز",
+    "Marina Hills": "مارينا هيلز",
+    "Marina Soma Bay": "مارينا سوما باي",
+    "Marina Valley": "مارينا فالي",
+    "Marina Wadi Degla": "مارينا وادي ديجلا",
+    "Marina Wadi El Dome": "مارينا وادي ال دومي",
+    "Marriott Residence": "ماريوت ريزيدنس",
+    "Marsa Baghush": "مارسا باغوش",
+    "Marseilia Beach 1": "مارسييليا بياتش 1",
+    "Marseilia Beach 2": "مارسييليا بياتش 2",
+    "Marseilia Beach 3": "مارسييليا بياتش 3",
+    "Marseilia Beach 4": "مارسييليا بياتش 4",
+    "Marseilia Beach 5": "مارسييليا بياتش 5",
+    "Marseilia Land": "مارسييليا لاند",
+    "Marvel City Compound": "كمبوند مارفيل سيتي",
+    "Masaya": "ماسايا",
+    "Matarma Beach": "ماتارما بياتش",
+    "Maxim Country Club Compound": "كمبوند ماكسيم كونتري كلوب",
+    "May Fair": "ماي فاير",
+    "Mazarine": "مازارين",
+    "Meadows Park Compound": "كمبوند ميادووس بارك",
+    "Mena": "مينا",
+    "Mena Garden City Compound": "كمبوند مينا جاردن سيتي",
+    "Mena Residence Compound": "كمبوند مينا ريزيدنس",
+    "Menorca": "مينوركا",
+    "Mesca": "ميسكا",
+    "Midgard Residence Compound": "كمبوند ميدجارد ريزيدنس",
+    "Midtown Compound": "كمبوند ميدتوون",
+    "Midtown Condo": "ميدتوون كوندو",
+    "Midtown Sky": "ميدتوون سكاي",
+    "Midtown Solo": "ميدتوون سولو",
+    "Mirage City Compound": "كمبوند ميراجي سيتي",
+    "Mivida Compound": "كمبوند ميفيدا",
+    "Mohamed Bin Zayed North Axis": "موهاميد بين زايد نورث اكسيس",
+    "Mohamed Bin Zayed South Axis": "موهاميد بين زايد ساوث اكسيس",
+    "Mohammed Naguib Axis": "موهامميد ناجويب اكسيس",
+    "Mohandesin": "موهانديسين",
+    "Monark Residence": "مونارك ريزيدنس",
+    "Montania Compound Compound": "كمبوند مونتانيا",
+    "Monte Napoleon": "مونتي نابوليون",
+    "Moon Hillls Compound": "كمبوند مون هيلللس",
+    "Moon Land Compound": "كمبوند مون لاند",
+    "Moon Valley 2": "مون فالي 2",
+    "Moon Valley Compound": "كمبوند مون فالي",
+    "Moray": "موراي",
+    "Mostashareen": "موستاشارين",
+    "Mountain View - Giza Plateau Compound": "كمبوند ماونتن فيو جيزا بلاتياو",
+    "Mountain View - October Park Compound": "ماونتن فيو أكتوبر بارك",
+    "Mountain View 1 Compound": "كمبوند ماونتن فيو 1",
+    "Mountain View 1.1": "ماونتن فيو 1.1",
+    "Mountain View 2 Compound": "كمبوند ماونتن فيو 2",
+    "Mountain View 3 Compound": "كمبوند ماونتن فيو 3",
+    "Mountain View Chillout Park Compound": "ماونتن فيو تشيل أوت بارك",
+    "Mountain View Executive Compound": "كمبوند ماونتن فيو يكسيكوتيفي",
+    "Mountain View Hyde Park Compound": "كمبوند ماونتن فيو هايد بارك",
+    "Mountain View LVLS": "ماونتن فيو لفلس",
+    "Mountain View North Coast": "ماونتن فيو نورث كواست",
+    "Mountain View Ras Al Hekma": "ماونتن فيو رأس الحكمة",
+    "Mountain View Sokhna": "ماونتن فيو السخنة",
+    "Mountain View iCity Compound": "كمبوند ماونتن فيو آي سيتي",
+    "Mousa Coast": "موسا كواست",
+    "Murano Ain Sokhna": "مورانو اين السخنة",
+    "Murooj": "موروج",
+    "Murooj Compound": "كمبوند موروج",
+    "Naia Bay": "نايا باي",
+    "Naia West Compound": "كمبوند نايا ويست",
+    "Nakheel Compound": "كمبوند ناخيل",
+    "Nakheel Residence": "ناخيل ريزيدنس",
+    "Neo Gardens": "نيو جاردنز",
+    "Neopolis": "نيوبوليس",
+    "Nest Cairo Compound": "كمبوند نيست كايرو",
+    "New Andalous": "نيو اندالوس",
+    "New Garden City": "نيو جاردن سيتي",
+    "New Giza Compound": "كمبوند نيو جيزة",
+    "New Maadi": "نيو المعادي",
+    "New Narges": "نيو نارجيس",
+    "New Obour City": "نيو العبور سيتي",
+    "New October": "نيو أكتوبر",
+    "New Zayed Compound": "زايد الجديدة",
+    "Next Point": "نيكست بوينت",
+    "Nice": "نيكي",
+    "Nile Boulevard Compound": "كمبوند نيل بوليفارد",
+    "Nmq": "نمك",
+    "Noi": "نوي",
+    "Noor City": "نور سيتي",
+    "North 90 Street": "نورث 90 ستريت",
+    "North Edge Towers": "نورث يدجي تاورز",
+    "North House Compound": "كمبوند نورث هوسي",
+    "North Investors": "نورث ينفيستورس",
+    "North Rehab": "نورث الرحاب",
+    "Northern Expansions": "نورثيرن يكسبانسيونس",
+    "Notion Compound": "كمبوند نوتيون",
+    "Nyoum Mostakbal City": "نيوم موستاكبال سيتي",
+    "Nyoum October Compound": "نيوم أكتوبر",
+    "Nyoum Pyramids": "نيوم بيراميدس",
+    "O West Compound": "كمبوند أو ويست",
+    "OIA": "ويا",
+    "ONe33": "وني33",
+    "ORO": "ورو",
+    "October Hills 2 Compound": "كمبوند أكتوبر هيلز 2",
+    "October Plaza Sodic Compound": "كمبوند أكتوبر بلازا سوديك",
+    "Odyssia": "وديسسيا",
+    "Ogami": "وجامي",
+    "Ondixa": "ونديكسا",
+    "One 16 Compound": "كمبوند وني 16",
+    "One Kattameya": "وان قطامية",
+    "One Ninety Compound": "كمبوند وني نينيتي",
+    "Opera City Compound": "كمبوند وبيرا سيتي",
+    "Orla Residence - I Capital Compound": "كمبوند ورلا ريزيدنس ي كابيتال",
+    "Orla Residence Compound": "كمبوند ورلا ريزيدنس",
+    "Orlando": "ورلاندو",
+    "Orouba Skyline": "وروبا سكيليني",
+    "PX Palm Hills": "بي إكس بالم هيلز",
+    "Palm": "بالم",
+    "Palm Beach": "بالم بياتش",
+    "Palm Capital": "بالم كابيتال",
+    "Palm Hills Alexandria": "بالم هيلز اليكساندريا",
+    "Palm Hills Katameya Compound": "كمبوند بالم هيلز قطامية",
+    "Palm Hills Katameya Extension Compound": "كمبوند بالم هيلز قطامية يكستينسيون",
+    "Palm Hills New Alamein": "بالم هيلز نيو الاميين",
+    "Palm Hills New Cairo Compound": "كمبوند بالم هيلز القاهرة الجديدة",
+    "Palm Island": "بالم يسلاند",
+    "Palm Parks Compound": "بالم باركس",
+    "Palm Springs Compound": "كمبوند بالم سبرينجس",
+    "Palm Valley Compound": "كمبوند بالم فالي",
+    "Palm View": "بالم فيو",
+    "Palm hills golf extension Compound": "كمبوند بالم هيلز جولف يكستينسيون",
+    "Palm hills golf views Compound": "كمبوند بالم هيلز جولف فيوز",
+    "Paradise": "باراديسي",
+    "Park Central": "بارك سنترال",
+    "Park Lane": "بارك لاني",
+    "Park Side": "بارك سيدي",
+    "Park Valley Compound": "كمبوند بارك فالي",
+    "Park View Compound": "كمبوند بارك فيو",
+    "Parkdale New Zayed Compound": "كمبوند باركدالي نيو زايد",
+    "Patio Town Compound": "كمبوند باتيو توون",
+    "Peerage Residence Compound": "كمبوند بيراجي ريزيدنس",
+    "Piacera": "بياكيرا",
+    "Plage": "بلاجي",
+    "Playa": "بلايا",
+    "Porto Cairo Compound": "كمبوند بورتو كايرو",
+    "Porto Golf Marina": "بورتو جولف مارينا",
+    "Porto Marina": "بورتو مارينا",
+    "Porto Matrouh": "بورتو ماتروه",
+    "Porto New Cairo - Nyoum Compound": "كمبوند بورتو نيو كايرو نيوم",
+    "Porto October Compound": "كمبوند بورتو أكتوبر",
+    "Porto Said": "بورتو سايد",
+    "Porto Sokhna": "بورتو السخنة",
+    "Porto South Beach": "بورتو ساوث بياتش",
+    "Princess Compound": "كمبوند برينكيسس",
+    "Privado": "بريفادو",
+    "Promenade New Cairo Compound": "كمبوند برومينادي نيو كايرو",
+    "Promenade Residence Compound": "كمبوند برومينادي ريزيدنس",
+    "Pukka": "بوككا",
+    "Pyramids Heights Compound": "كمبوند بيراميدس هايتس",
+    "Pyramids Hills Compound": "بيراميدز هيلز",
+    "Pyramids Wales Compound": "كمبوند بيراميدس واليس",
+    "Pyramids Walk": "بيراميدس ووك",
+    "Pyramids Walk Compound": "كمبوند بيراميدس ووك",
+    "Q Hills": "ك هيلز",
+    "Q North": "ك نورث",
+    "Qamari": "كاماري",
+    "R3": "ر3",
+    "R5": "ر5",
+    "R7": "ر7",
+    "R8": "ر8",
+    "Ramla": "راملا",
+    "Rare": "راري",
+    "Ras Al Hekma": "راس ال هيكما",
+    "Ray Residence": "راي ريزيدنس",
+    "Rayhanah Avenue": "رايهاناه أفينيو",
+    "Rayos Compound": "كمبوند رايوس",
+    "Red": "ريد",
+    "Reef Town": "ريف توون",
+    "Reem Residence Compound": "كمبوند ريم ريزيدنس",
+    "Regents Park Compound": "كمبوند ريجينتس بارك",
+    "Rehab City Compound": "كمبوند مدينة الرحاب",
+    "Rehab Mall 1": "الرحاب مالل 1",
+    "Remas": "ريماس",
+    "Retal View": "ريتال فيو",
+    "Retan Heights": "ريتان هايتس",
+    "Reve du nil": "ريف دو نيل",
+    "Rhodes": "رهوديس",
+    "Rich Mont Compound": "كمبوند ريتش مونت",
+    "Ritage Compound": "كمبوند ريتاجي",
+    "Rivali Compound": "كمبوند ريفالي",
+    "Rivan": "ريفان",
+    "River Park Compound": "كمبوند ريفر بارك",
+    "River Walk Compound": "كمبوند ريفر ووك",
+    "Rivera Beach Ras Sedr": "ريفيرا بياتش راس سيدر",
+    "Rivers Compound": "كمبوند ريفيرس",
+    "Riviera Heights Compound": "كمبوند ريفييرا هايتس",
+    "Rock Eden": "روكك يدين",
+    "Rock Vera Compound": "كمبوند روكك فيرا",
+    "Rock Ville": "روكك فيللي",
+    "Rock White": "روكك وهيتي",
+    "Rock Yard": "روكك يارد",
+    "Rosail City": "روسايل سيتي",
+    "Rovan": "روفان",
+    "Royal City Compound": "كمبوند رويال سيتي",
+    "Royal Meadows Compound": "كمبوند رويال ميادووس",
+    "Royal Valley": "رويال فالي",
+    "S Bay": "س باي",
+    "SOLARE": "سولاري",
+    "Saada Compound": "كمبوند ساادا",
+    "Safia": "سافيا",
+    "Salt": "سالت",
+    "Sama": "ساما",
+    "Sand Beach": "ساند بياتش",
+    "Santa Claus": "سانتا كلاوس",
+    "Santorini": "سانتوريني",
+    "Sarai": "كمبوند سراي",
+    "Sarayat El Maadi": "سارايات ال المعادي",
+    "Sawari": "ساواري",
+    "Scarab Club": "سكاراب كلوب",
+    "Scenario": "سكيناريو",
+    "Scene 7": "سكيني 7",
+    "Sea View": "سيا فيو",
+    "Seashell": "سياشيلل",
+    "Seashore": "سيشور",
+    "Seasons Compound": "كمبوند سياسونس",
+    "Seazen": "سيازين",
+    "Sephora Heights": "سيفورا هايتس",
+    "Shamasy": "شاماسي",
+    "Sheraton Residence": "شيراتون ريزيدنس",
+    "Sia Lagoon": "سيا لاجون",
+    "Siela Resort": "سييلا ريسورت",
+    "Silva Compound": "كمبوند سيلفا",
+    "Silver Sands": "سيلفر ساندز",
+    "Six West Compound": "كمبوند سيكس ويست",
+    "Sky City": "سكاي سيتي",
+    "Sky Condos Sodic Compound": "كمبوند سكاي كوندوس سوديك",
+    "Sky Ramp": "سكاي رامب",
+    "Skyline": "سكيليني",
+    "Sodic East": "سوديك إيست",
+    "Sodic Westown Compound": "كمبوند سوديك ويستوون",
+    "Solana": "كمبوند سولانا",
+    "Solana east": "سولانا إيست",
+    "Solay": "سولاي",
+    "Soleya Compound": "كمبوند سولييا",
+    "Solimar Green 3": "سوليمار جرين 3",
+    "Soma Breeze": "سوما بريزي",
+    "Somow": "سوموو",
+    "Soul": "سول",
+    "South 90 Street": "ساوث 90 ستريت",
+    "South Investors": "ساوث ينفيستورس",
+    "South Med": "ساوث ميد",
+    "South of Academy": "ساوث وف اكاديمي",
+    "Stei8ht Compound": "كمبوند ستيي8هت",
+    "Stella Compounds": "ستيللا كومبوندس",
+    "Stella Di Mare": "ستيلا دي ماري",
+    "Stella Di Mare Sea View": "ستيللا دي ماري سيا فيو",
+    "Stella Heights": "ستيللا هايتس",
+    "Stella Marina": "ستيللا مارينا",
+    "Stella New Cairo Compound": "كمبوند ستيللا نيو كايرو",
+    "Stella Sidi abd elrahman": "ستيللا سيدي ابد يلراهمان",
+    "Stone Park Compound": "ستون بارك",
+    "Stone Residence Compound": "ستون ريزيدنس",
+    "Summer": "سوممير",
+    "Sun Capital": "صن كابيتال",
+    "Swan Lake": "سوان ليك",
+    "Swan Lake Gouna": "سوان ليك الجونة",
+    "Swan Lake Katameya Compound": "كمبوند سوان ليك قطامية",
+    "Swan Lake Residences": "سوان ليك ريزيدنسز",
+    "Swan Lake West": "سوان ليك ويست",
+    "THE 8 Compound": "كمبوند ذا 8",
+    "TRUE Gate Compound": "كمبوند تروي جيت",
+    "Tabarak": "تاباراك",
+    "Tag Sultan": "تاج سلطان",
+    "Tag Sultan Compound": "تاج سلطان",
+    "Taj City Compound": "كمبوند تاج سيتي",
+    "Tala Compound": "كمبوند تالا",
+    "Talah": "تالاه",
+    "Talda Mostakbal City": "تالدا موستاكبال سيتي",
+    "Tamr Henna Compound": "كمبوند تامر هيننا",
+    "Tara": "تارا",
+    "Tawaya": "تاوايا",
+    "Tawila": "تاويلا",
+    "Tawny Compound": "كمبوند تاوني",
+    "Teba": "تيبا",
+    "Telal East": "تلال إيست",
+    "Telal North Coast": "تيلال نورث كواست",
+    "Telal Sokhna": "تلال السخنة",
+    "Terrace": "تيراس",
+    "Terrace Smouha": "تيراس سموها",
+    "The 101": "ذا 101",
+    "The Address": "ذا اددريسس",
+    "The Address East Compound": "كمبوند ذا أدرس إيست",
+    "The Ark Compound": "كمبوند ذا ارك",
+    "The Axis Compound": "كمبوند ذا اكسيس",
+    "The Brooks": "ذا بروكس",
+    "The Brooks Compound": "كمبوند ذا بروكس",
+    "The Butterfly": "ذا باترفلاي",
+    "The Capital Way": "ذا كابيتال واي",
+    "The City": "ذا سيتي",
+    "The City Valley": "ذا سيتي فالي",
+    "The Courtyard": "ذا كورتيارد",
+    "The Courtyards Compound": "كمبوند ذا كورتياردس",
+    "The Crest Compound": "ذا كريست",
+    "The Crown Compound": "كمبوند ذا كراون",
+    "The Estates Compound": "ذا إستيتس",
+    "The Gate": "ذا جيت",
+    "The Groove": "ذا جروفي",
+    "The Icon Residence Compound": "ذا أيكون ريزيدنس",
+    "The Islands": "ذا يسلاندس",
+    "The Loft": "ذا لوفت",
+    "The MarQ Compound": "كمبوند ذا مارك",
+    "The Med": "ذا ميد",
+    "The Median Compound": "كمبوند ذا ميديان",
+    "The Ridge": "ذا ريدجي",
+    "The Square Compound": "كمبوند ذا سكوير",
+    "The View Compound": "كمبوند ذا فيو",
+    "The Villa": "ذا فيللا",
+    "The Village Compound": "كمبوند ذا فيلدج",
+    "The Water Marq Compound": "كمبوند ذا ووتر مارك",
+    "The Waterway": "ذا واتيرواي",
+    "The Waterway Compound": "كمبوند ذا واتيرواي",
+    "The Wonder MarQ": "ذا وندر مارك",
+    "Tiara Residence Compound": "كمبوند تيارا ريزيدنس",
+    "Tiba Gardens Compound": "كمبوند تيبا جاردنز",
+    "Tiba Rose": "تيبا روسي",
+    "Tijan": "تيجان",
+    "Topio - Makadi Heights": "توبيو ماكادي هايتس",
+    "Town Gate New Capital Compound": "كمبوند توون جيت نيو كابيتال",
+    "Toya": "تويا",
+    "Trio Gardens Compound": "تريو جاردنز",
+    "Trio Villa Compound": "كمبوند تريو فيللا",
+    "Trivium Zayed": "تريفيوم زايد",
+    "Tulip Residence": "توليب ريزيدنس",
+    "Upove": "وبوفي",
+    "Uptown Cairo": "أبتاون كايرو",
+    "Upville Compound": "كمبوند وبفيللي",
+    "VGK Compound": "كمبوند فجك",
+    "VIVENS": "فيفينس",
+    "VYE Sodic Compound": "كمبوند فاي سوديك",
+    "Vaha New Zayed Compound": "كمبوند فاها نيو زايد",
+    "Valencia Valley Compound": "فالنسيا فالي",
+    "Valore Antoniades": "فالوري انتونياديس",
+    "Valore Sheraton": "فالور شيراتون",
+    "Veranda Resort": "فيراندا ريسورت",
+    "Village Gardens Katameya Compound": "كمبوند فيلدج جاردنز قطامية",
+    "Village Gate Compound": "كمبوند فيلدج جيت",
+    "Village Sia": "فيلدج سيا",
+    "Village West Compound": "كمبوند فيلدج ويست",
+    "Villagio": "فيللاجيو",
+    "Villar Residence Compound": "كمبوند فيللار ريزيدنس",
+    "Villette Compound": "كمبوند فيليت",
+    "Villino Compound": "كمبوند فيللينو",
+    "Vinci": "فينكي",
+    "Vista Marina": "فيستا مارينا",
+    "Viva Sokhna": "فيفا السخنة",
+    "Wadi EL-Nakhil Compound": "كمبوند وادي ال ناخيل",
+    "Wadi Jebal": "وادي جيبال",
+    "Wahet El Nasr": "واهيت ال ناسر",
+    "Wahet El Ryhan": "واهيت ال ريهان",
+    "Waslet Dahshur": "واسليت داهشور",
+    "Waterfront Porto Sokhna": "واتيرفرونت بورتو السخنة",
+    "Wesal": "ويسال",
+    "West Arabella Compound": "كمبوند ويست ارابيللا",
+    "West Dunes Compound": "كمبوند ويست دونيس",
+    "West Golf Gouna": "ويست جولف الجونة",
+    "West Somid Compound": "كمبوند ويست سوميد",
+    "White residence Compound": "كمبوند وهيتي ريزيدنس",
+    "Woodville Compound": "كمبوند وودفيللي",
+    "Yaru": "يارو",
+    "Yellow residence Compound": "كمبوند ييللوو ريزيدنس",
+    "ZED West Compound": "كمبوند زيد ويست",
+    "Zahra": "زاهرا",
+    "Zahraa Madinat Nasr": "زاهراا مادينات ناسر",
+    "Zahwa Compound": "كمبوند زاهوا",
+    "Zahya": "زاهيا",
+    "Zayard Compound": "كمبوند زايارد",
+    "Zayed 2000 Compound": "كمبوند زايد 2000",
+    "Zayed Dunes Compound": "كمبوند زايد دونيس",
+    "Zayed Greens Compound": "كمبوند زايد جرينس",
+    "Zayed Regency Compound": "كمبوند زايد ريجينكي",
+    "Zed East Compound": "كمبوند زيد إيست",
+    "Zizinia El Mostakbal": "زيزينيا ال موستاكبال",
+    "Zizinia Gardens Compound": "كمبوند زيزينيا جاردنز",
+    "Zoya Ghazala Bay": "زويا غازالا باي",
+    "layan Compound": "كمبوند لايان"
+  }
+}
