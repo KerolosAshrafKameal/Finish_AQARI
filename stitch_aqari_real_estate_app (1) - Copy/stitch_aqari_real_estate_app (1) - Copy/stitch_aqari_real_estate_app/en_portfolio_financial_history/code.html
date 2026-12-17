@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="investor_stack_en" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#78603e", "on-tertiary-fixed-variant": "#005236", "surface-container-highest": "#e4e2de", "on-secondary-fixed": "#281800", "inverse-on-surface": "#f2f0ed", "on-secondary": "#ffffff", "surface-container": "#efeeea", "on-primary-fixed-variant": "#384762", "primary-fixed": "#d6e3ff", "on-tertiary-container": "#009a6a", "tertiary": "#000904", "on-primary-container": "#7887a5", "primary-container": "#0f1f38", "outline-variant": "#c5c6ce", "secondary-fixed": "#fedeb2", "on-primary": "#ffffff", "surface-container-high": "#eae8e4", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#002113", "on-secondary-fixed-variant": "#584323", "outline": "#75777e", "on-surface-variant": "#44474d", "surface-variant": "#e4e2de", "tertiary-fixed-dim": "#4edea3", "secondary": "#725b38", "background": "#fbf9f5", "error": "#ba1a1a", "tertiary-fixed": "#6ffbbe", "on-surface": "#1b1c1a", "secondary-fixed-dim": "#e0c298", "on-primary-fixed": "#0b1b34", "surface": "#fbf9f5", "error-container": "#ffdad6", "surface-dim": "#dbdad6", "on-error": "#ffffff", "tertiary-container": "#002516", "surface-tint": "#505f7b", "primary-fixed-dim": "#b8c7e7", "secondary-container": "#fedeb2", "surface-container-lowest": "#ffffff", "inverse-primary": "#b8c7e7", "surface-container-low": "#f5f3ef", "on-background": "#1b1c1a", "primary": "#000616", "inverse-surface": "#30312e", "surface-bright": "#fbf9f5", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "space-xl": "2rem", "margin": "1.25rem" }, "fontFamily": { "headline-lg": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "label-lg": ["Inter"] }, "fontSize": { "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0"><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Asset Details</h1></div><div class="flex items-center gap-space-xs shrink-0"><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">share</span></button><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">more_vert</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-secondary/20" src="https://lh3.googleusercontent.com/aida/ALJJyrCt20lKqKvo1TSpc98NhyPZ1VhHVaac9t5HtsO9Xow15MRCPYU4E7gjM15IjqippI0YVnWfxPj4kIx_hu6eG9C9lLUqQe1ZzIw2u58oaFgdzSrc7ICeCBlGdD9xJWtj8vvK1JkNW0jcJSouZm_Tne7rAbQK6QtAj_G-whMTcfvpJU8S-ZVDwpMRQsg1S92CxLNSATUJm8nhbjiLaGAD5T6SClZ_l1CqMIMR_8GLHPhHDVg4dej9iiCb3MR7"/></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full pb-safe">
+<!-- Brand Showcase & Institutional Ledger Hero -->
+<section class="px-margin pt-space-md pb-space-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<img alt="AQARI Private Wealth" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDOcnmk2lmQpUNGoxwkyril5ELos4FCIZkrpAREIBSzRwgDCTIi-fClLlpPmqRY54UIAN3TIDZ4MQjPFhDzHjjpS3dnd2eqcuRNWQryMBzvI0yC71OyhnM4IIM19iPCNTo1pNCPYbMgZeOHngW1sgfPtdCtdX6VpJ_ydm3SBY56130tL2pT10K4qrkO-QnUkm41FqJDpwitpWkrAJQfz7pZZs3Fc_mAyk4aSuTgVHz6q-wnuCdwYgxIQ"/>
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded-full">Institutional Vault</span>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors text-label-md font-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]">ios_share</span>
+<span>Export</span>
+</button>
+</div>
+<!-- Audited Disclaimer Banner -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="text-label-md font-label-md text-on-surface">Portfolio Treasury Ledger</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-snug">
+          Aggregates recorded escrow purchases, monthly rental deposits, operating expenses, capital renovations, and periodic valuation updates across all portfolio assets.
+        </p>
+</div>
+</div>
+</section>
+<!-- Aggregate Financial Summary Ribbon -->
+<section class="px-margin py-space-xs">
+<div class="bg-primary-container text-on-primary rounded-xl p-space-lg shadow-md flex flex-col gap-space-md relative overflow-hidden">
+<!-- Ambient subtle glow -->
+<div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-secondary-fixed/10 blur-2xl pointer-events-none"></div>
+<div class="flex justify-between items-baseline min-w-0 relative z-10">
+<div>
+<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary-fixed-dim">Net Cashflow Realized</span>
+<div class="text-headline-lg font-headline-lg tracking-tight mt-0.5 text-on-primary">
+            +5,260,000 <span class="text-label-md font-label-md font-normal text-primary-fixed-dim">EGP</span>
+</div>
+</div>
+<div class="text-right">
+<span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary-fixed">Valuation Gain</span>
+<div class="text-headline-sm font-headline-sm text-secondary-fixed mt-0.5">
+            +9.75M <span class="text-label-sm font-label-sm font-normal text-secondary-fixed/80">EGP</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs relative z-10">
+<div class="bg-on-primary-fixed-variant/40 rounded-lg p-2.5">
+<div class="flex items-center gap-1 text-tertiary-fixed text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[15px]">arrow_downward_alt</span>
+<span>Total Inflows</span>
+</div>
+<p class="text-label-lg font-label-lg text-on-primary mt-1">+6,240,000 <span class="text-label-sm font-normal text-primary-fixed-dim">EGP</span></p>
+<span class="text-[10px] text-surface-variant/80">Rents & Dividends</span>
+</div>
+<div class="bg-on-primary-fixed-variant/40 rounded-lg p-2.5">
+<div class="flex items-center gap-1 text-secondary-fixed text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[15px]">arrow_upward_alt</span>
+<span>Total Outflows</span>
+</div>
+<p class="text-label-lg font-label-lg text-on-primary mt-1">-980,000 <span class="text-label-sm font-normal text-primary-fixed-dim">EGP</span></p>
+<span class="text-[10px] text-surface-variant/80">OPEX, HOA & Tax</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Filter Controls -->
+<section class="py-space-md flex flex-col gap-space-sm">
+<!-- Property Dropdown & Period -->
+<div class="px-margin flex items-center justify-between gap-space-sm">
+<button class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-surface-container text-on-surface text-label-md font-label-md shadow-sm min-w-0">
+<span class="material-symbols-outlined text-[18px] text-secondary">apartment</span>
+<span class="truncate">All Properties (3)</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container text-on-surface text-label-md font-label-md shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_today</span>
+<span>2024 YTD</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+<!-- Category Pill Carousel -->
+<div class="flex items-center gap-2 overflow-x-auto px-margin no-scrollbar">
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary text-label-md font-label-md whitespace-nowrap shadow-sm">
+        All Categories
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface text-label-md font-label-md whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+        Rental Income
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface text-label-md font-label-md whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+        Expenses
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface text-label-md font-label-md whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+        Valuation
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface text-label-md font-label-md whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+        Acquisition
+      </button>
+</div>
+</section>
+<!-- Chronological Financial Ledger Entries -->
+<section class="px-margin flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Audit Trail & Ledger</h2>
+<span class="text-body-sm font-body-sm text-on-surface-variant">7 Transactions</span>
+</div>
+<!-- Entry 1: Rental Income -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/10 text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">Monthly Corporate Rent — Cairo Gate P802</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Dec 01, 2024 • Rental Inflow</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-on-tertiary-container">+140,000</span>
+<span class="block text-[11px] font-label-sm text-on-tertiary-container">EGP</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="text-label-sm font-label-sm text-on-surface">Verified Bank Deposit</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant font-mono text-[11px]">(CIB #TRX-99412)</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Month 23 of corporate expat lease. 100% on-time payment.</p>
+</div>
+</div>
+<!-- Entry 2: Rental Income -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/10 text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">Monthly Residential Rent — Swan Lake V14</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Nov 28, 2024 • Rental Inflow</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-on-tertiary-container">+115,000</span>
+<span class="block text-[11px] font-label-sm text-on-tertiary-container">EGP</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="text-label-sm font-label-sm text-on-surface">Verified Bank Deposit</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Tenant direct transfer. Zero arrears.</p>
+</div>
+</div>
+<!-- Entry 3: Valuation Re-Appraisal -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed/50 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">Annual Algorithm Re-Valuation</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Nov 15, 2024 • Cairo Gate P802</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-secondary">+1,150,000</span>
+<span class="block text-[11px] font-label-sm text-secondary">+6.3% Accrued</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-secondary">insights</span>
+<span class="text-label-sm font-label-sm text-on-surface">Algorithmic Index Comps</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Updated from 18.25M to 19.40M EGP based on Q4 2024 Sheikh Zayed registry comps.</p>
+</div>
+</div>
+<!-- Entry 4: Operating Expense -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-error-container/40 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">Annual HOA & Security Maintenance</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Oct 20, 2024 • Swan Lake V14</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-error">-45,000</span>
+<span class="block text-[11px] font-label-sm text-error">EGP</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-error">receipt_long</span>
+<span class="text-label-sm font-label-sm text-on-surface">Paid & Receipt Attached</span>
+</div>
+<button class="text-label-sm font-label-sm text-secondary hover:underline flex items-center gap-0.5">
+<span>View</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Annual compound community maintenance dues for FY2024.</p>
+</div>
+</div>
+<!-- Entry 5: Operating Expense -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-error-container/40 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">hvac</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">HVAC Servicing & Filter Replacement</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Sep 12, 2024 • Cairo Gate P802</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-error">-18,500</span>
+<span class="block text-[11px] font-label-sm text-error">EGP</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">check_circle</span>
+<span class="text-label-sm font-label-sm text-on-surface">Paid via Property Manager</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Semi-annual carrier smart VRV air-conditioning service.</p>
+</div>
+</div>
+<!-- Entry 6: Acquisition Outflow -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">foundation</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">Milestone Installment 4/8</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Aug 15, 2024 • Mivida Twin House</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-headline-sm font-headline-sm text-on-surface">-1,250,000</span>
+<span class="block text-[11px] font-label-sm text-on-surface-variant">EGP</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="text-label-sm font-label-sm text-on-surface">Verified Escrow Receipt</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant font-mono text-[11px]">(#ES-88219)</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Milestone payment (60% construction reached). Emaar Misr receipt confirmed.</p>
+</div>
+</div>
+<!-- Entry 7: Investment Calculation Snapshot -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container-highest text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-label-lg font-label-lg text-on-surface truncate">5-Year Feasibility & Exit Simulation</h3>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Jul 04, 2024 • Portfolio Model</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="text-label-lg font-label-lg text-secondary font-bold">67.18% ROI</span>
+<span class="block text-[11px] font-label-sm text-on-surface-variant">13.44% Ann.</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">bookmark</span>
+<span class="text-label-sm font-label-sm text-on-surface">Stored Calculation</span>
+</div>
+<button class="text-label-sm font-label-sm text-primary flex items-center gap-0.5 hover:text-secondary transition-colors font-medium">
+<span>Open Saved Simulation</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Manual vs Verified Verification Distinction -->
+<section class="px-margin pt-space-lg">
+<div class="bg-surface-container rounded-xl p-space-md flex items-center gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[22px] text-on-tertiary-container shrink-0">verified</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+        Entries marked with <span class="font-label-sm text-on-tertiary-container font-semibold">green badge</span> are backed by verified bank statements or AQARI escrow receipts. Manually recorded entries are indicated with an audit tag.
+      </p>
+</div>
+</section>
+<!-- Ledger Primary Actions -->
+<section class="px-margin py-space-xl flex flex-col gap-space-sm">
+<button class="w-full h-[52px] bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-primary transition-colors active:scale-[0.99]">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Log Financial Entry</span>
+</button>
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="h-11 px-3 bg-surface-container-high text-on-surface rounded-xl font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary">download</span>
+<span>Export Statement</span>
+</button>
+<button class="h-11 px-3 bg-surface-container text-on-surface-variant rounded-xl font-label-md text-label-md flex items-center justify-center gap-1.5 opacity-80 cursor-not-allowed">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+<span>Bank Feed (Soon)</span>
+</button>
+</div>
+</section>
+</div></main></body></html>

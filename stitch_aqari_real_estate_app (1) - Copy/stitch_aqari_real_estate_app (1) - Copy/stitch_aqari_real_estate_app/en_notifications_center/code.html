@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#ffdad6", "on-tertiary-container": "#009a6a", "on-tertiary-fixed-variant": "#005236", "on-primary-container": "#7887a5", "background": "#fbf9f5", "surface-tint": "#505f7b", "secondary-fixed": "#fedeb2", "surface-bright": "#fbf9f5", "on-background": "#1b1c1a", "tertiary-fixed-dim": "#4edea3", "primary-fixed-dim": "#b8c7e7", "surface-container-highest": "#e4e2de", "primary": "#000616", "on-tertiary": "#ffffff", "on-error-container": "#93000a", "surface-container-low": "#f5f3ef", "on-surface-variant": "#44474d", "secondary-fixed-dim": "#e0c298", "tertiary": "#000904", "error": "#ba1a1a", "inverse-primary": "#b8c7e7", "inverse-surface": "#30312e", "surface-container-high": "#eae8e4", "tertiary-fixed": "#6ffbbe", "on-tertiary-fixed": "#002113", "on-primary-fixed": "#0b1b34", "surface": "#fbf9f5", "outline-variant": "#c5c6ce", "on-error": "#ffffff", "on-primary-fixed-variant": "#384762", "surface-dim": "#dbdad6", "surface-variant": "#e4e2de", "tertiary-container": "#002516", "secondary": "#725b38", "on-surface": "#1b1c1a", "on-secondary-fixed-variant": "#584323", "on-secondary-container": "#78603e", "on-secondary-fixed": "#281800", "surface-container-lowest": "#ffffff", "secondary-container": "#fedeb2", "primary-fixed": "#d6e3ff", "inverse-on-surface": "#f2f0ed", "surface-container": "#efeeea", "outline": "#75777e", "on-secondary": "#ffffff", "primary-container": "#0f1f38", "on-primary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter": "1rem", "space-md": "1rem", "space-xl": "2rem", "margin": "1.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-lg": ["Inter"], "headline-md": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "headline-sm": ["Inter"], "body-sm": ["Inter"], "label-lg": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>@layer base { html, body { width: 100vw; margin: 0; padding: 0; } body { overscroll-behavior-y: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Notifications</span></div><div class="flex items-center gap-space-xs"><button aria-label="Notification Settings" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">settings</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(15,31,56,0.12)] ring-1 ring-surface-variant" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-8">
+<!-- Brand & Overview Bar -->
+<div class="px-margin pt-2 pb-4 flex flex-col gap-space-sm bg-surface">
+<div class="flex items-center justify-between">
+<div class="w-28 h-8 flex items-center">
+<img alt="AQARI Luxury Real Estate" class="h-full w-auto object-contain object-left" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcWE01do3RXsQkrx1A9EYcgcXHwyC7uDFjNOHXVIaEOYiQmn6rgeCTr7yq7h7OJvRNip8EdggueK_PxJzcwxQl6onvbCLWkPQcM6EaEQAm0Tkjv8DsJ-kwR2RaFdReo9yQPq7I1WsUV80Edb3rUFi1mP1_fO3HJRsMz3K1Fed_DdO2ZaDFf4B_u9UJhmfZNzmWysCVLq2GP-AQiioy8hsActmJ2IAI09yKeofrXrdiHfX04B9LDaSiyA"/>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface text-label-md font-label-md hover:bg-secondary-fixed transition-colors active:scale-95 shadow-sm" id="markAllReadBtn" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">done_all</span>
+<span>Mark All as Read</span>
+</button>
+</div>
+<div class="flex flex-col gap-0.5">
+<h1 class="text-headline-md font-headline-md text-on-surface tracking-tight">Notifications</h1>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Stay updated with your AQARI real estate portfolio &amp; appointments.</p>
+</div>
+<!-- Quick Status Pill Filter -->
+<div class="flex items-center gap-2 pt-1" id="statusFilterGroup">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-1.5" data-status="all" type="button">
+<span>All</span>
+<span class="bg-primary/40 px-1.5 py-0.2 rounded-full text-label-sm font-label-sm">8</span>
+</button>
+<button class="px-3.5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all flex items-center gap-1.5" data-status="unread" type="button">
+<span>Unread</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-label-sm font-label-sm font-bold text-on-surface">3</span>
+</button>
+<button class="px-3.5 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all" data-status="read" type="button">
+<span>Read (5)</span>
+</button>
+</div>
+</div>
+<!-- Horizontal Scroll Category Chips -->
+<div class="w-full overflow-x-auto no-scrollbar px-margin py-2 flex items-center gap-2 bg-surface-container-lowest/60">
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md transition-transform active:scale-95 shadow-sm" type="button">
+      All Categories
+    </button>
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+      Purchase Updates
+    </button>
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+      Viewing Requests
+    </button>
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+      Property Updates
+    </button>
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+      Account &amp; Security
+    </button>
+</div>
+<!-- Notifications Stream -->
+<div class="px-margin flex flex-col gap-space-lg pt-4" id="notificationsStream">
+<!-- SECTION 1: TODAY -->
+<div class="flex flex-col gap-space-sm" id="sectionToday">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-wider">Today</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed">3 New</span>
+</div>
+<!-- Item 1: Purchase Update (Unread) -->
+<article class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm" data-card="unread">
+<div class="absolute top-3 right-3 flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shadow-sm animate-pulse"></span>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center shrink-0 text-on-secondary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<div class="flex-1 min-w-0 pr-4">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Purchase Update</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">11:20 AM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Payment Verified by AQARI Officer</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              Your transfer of <span class="font-semibold text-on-surface">16,912,500 EGP</span> for <span class="text-secondary font-medium">#PR-89241</span> has been verified by Central Treasury. Contract preparation has commenced.
+            </p>
+</div>
+</div>
+<!-- Property Mini-Preview Card -->
+<div class="flex items-center gap-3 p-2 rounded-lg bg-surface-container-low mt-1">
+<img class="w-16 h-12 rounded object-cover shrink-0 shadow-sm" data-alt="Modern luxury villa with infinity pool and palm trees in Egypt Sheikh Zayed at golden hour with warm limestone exterior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX_76xlXEo1JPIoKw1psBh-GBV1irKRZNma0coW-jk4wEQjombqXUQjlrT0TW7AdV8Mw7WYOY4aGSwV-N41Q2T19pVhTLkgAkMShEtZr_HV7U5P1Op1Q3rULWKJsO4rxnT_sxK5WBIrH4Yie6jNi310zAQQXoYvtZJIb52ZgjDnbmXjaqSgK4SLGsjevKTD2cgHNgSmwLSoGv2NE-slIK4Nsh_FB53lnJEwPUAlV3V"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Modern Lakeview Townhouse</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Zayed Dunes • Unit PR-89241</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">chevron_right</span>
+</div>
+<!-- Action Row -->
+<div class="flex items-center justify-between pt-1">
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-transform" type="button">
+            View Transaction
+          </button>
+<button aria-label="Mark read" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface active:scale-90 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">done</span>
+</button>
+</div>
+</article>
+<!-- Item 2: Viewing Request (Unread) -->
+<article class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm" data-card="unread">
+<div class="absolute top-3 right-3 flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shadow-sm animate-pulse"></span>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">calendar_clock</span>
+</div>
+<div class="flex-1 min-w-0 pr-4">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Viewing Request</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">09:15 AM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Viewing Appointment Confirmed</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              Your private tour for <strong class="text-on-surface">Swan Lake Villa Unit 42-B</strong> has been confirmed for <span class="font-medium text-secondary">Oct 30, 2024 at 02:00 PM</span> with Eng. Karim El-Sayed.
+            </p>
+</div>
+</div>
+<!-- Action Row -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md text-center active:scale-95 transition-transform shadow-sm" type="button">
+            View Details
+          </button>
+<button class="flex-1 py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">calendar_add_on</span>
+<span>Add to Calendar</span>
+</button>
+</div>
+</article>
+<!-- Item 3: Account / Security (Unread) -->
+<article class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm" data-card="unread">
+<div class="absolute top-3 right-3 flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shadow-sm animate-pulse"></span>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-error-container flex items-center justify-center shrink-0 text-on-error-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lock_reset</span>
+</div>
+<div class="flex-1 min-w-0 pr-4">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Account Security</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">08:30 AM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Security Alert: New Sign-in</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              A new session was authenticated from <strong class="text-on-surface">Cairo, Egypt</strong> on <span class="font-medium text-on-surface">iPhone 15 Pro</span>. If this wasn't you, protect your assets immediately.
+            </p>
+</div>
+</div>
+<!-- Action Row -->
+<div class="flex items-center justify-start pt-1">
+<button class="px-4 py-2 rounded-lg bg-error text-on-error font-label-md text-label-md shadow-sm active:scale-95 transition-transform" type="button">
+            Review Security
+          </button>
+</div>
+</article>
+</div>
+<!-- SECTION 2: EARLIER THIS WEEK -->
+<div class="flex flex-col gap-space-sm pt-2" id="sectionEarlier">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider">Earlier this week</span>
+</div>
+<!-- Item 4: Property Update (Read) -->
+<article class="relative bg-surface-container-low/80 rounded-xl p-space-md shadow-sm transition-all hover:bg-surface-container-lowest flex flex-col gap-space-sm" data-card="read">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">villa</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">Property Updates</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oct 26 • 04:10 PM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Price Adjustment on Saved Property</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              El Gouna Waterfront Villa has updated its listing details. Review the latest verified valuation report.
+            </p>
+</div>
+</div>
+<!-- Property Thumbnail -->
+<div class="flex items-center gap-3 p-2 rounded-lg bg-surface-container-lowest shadow-sm mt-1">
+<img class="w-16 h-12 rounded object-cover shrink-0 shadow-sm" data-alt="Luxurious coastal Mediterranean villa in El Gouna with private lagoon jetty yacht dock turquoise water Egyptian Red Sea architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMKEpLtc4bFg5V19poxbevs8oHqKdvSIOrf1NJ9EI7mgXOm1KzLVTxFR4K20SjObXZv19FEPX8aR9Dq-IztLKz7L5QBNGh2hUPwKlx074XXkVZPJUTPCWe7PTqnqLS6kKffhxli2zajZtX9S88J440WanATf5vUw43qn2cO3crq0b0zyeuwqvCoWa-zw2NljL3bTC-V0W2So4arOKZDRgit-3cscvVNr1MCLJBEeM1"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">El Gouna Lagoon Estate</p>
+<p class="font-body-sm text-body-sm text-secondary font-medium truncate">Reduced to 42,000,000 ج.م</p>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm" type="button">View</button>
+</div>
+</article>
+<!-- Item 5: Purchase Update (Read) -->
+<article class="relative bg-surface-container-low/80 rounded-xl p-space-md shadow-sm transition-all hover:bg-surface-container-lowest flex flex-col gap-space-sm" data-card="read">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-on-surface-variant shadow-sm">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">Purchase Update</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oct 25 • 03:00 PM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Draft Purchase Contract Available</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              Bilingual tripartite representation agreement (<span class="font-medium text-on-surface">PC-89241-EG</span>) draft is now ready for pre-meeting review.
+            </p>
+</div>
+</div>
+</article>
+<!-- Item 6: Viewing Request (Read) -->
+<article class="relative bg-surface-container-low/80 rounded-xl p-space-md shadow-sm transition-all hover:bg-surface-container-lowest flex flex-col gap-space-sm" data-card="read">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-on-surface-variant shadow-sm">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">Viewing Request</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oct 24 • 02:45 PM</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-snug">Viewing Request Submitted</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+              Your request to tour Lakeview Townhouse #PR-89241 has been received and routed to your listing consultant.
+            </p>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State / Delight Component -->
+<div class="mt-4 p-6 rounded-2xl bg-surface-container-low flex flex-col items-center text-center gap-3 shadow-sm">
+<div class="w-14 h-14 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">You're All Caught Up</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mt-1">
+          Every critical deed, transaction alert, and viewing itinerary is organized and verified.
+        </p>
+</div>
+<button class="mt-1 px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-secondary-fixed transition-colors" type="button">
+        Notification Preferences
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive filter toggle for status pills
+  const filterButtons = document.querySelectorAll('#statusFilterGroup button');
+  const cards = document.querySelectorAll('#notificationsStream article');
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => {
+        b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        b.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+      });
+      btn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+      btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+
+      const filter = btn.getAttribute('data-status');
+      cards.forEach(card => {
+        const isUnread = card.getAttribute('data-card') === 'unread';
+        if (filter === 'all') {
+          card.style.display = 'flex';
+        } else if (filter === 'unread') {
+          card.style.display = isUnread ? 'flex' : 'none';
+        } else if (filter === 'read') {
+          card.style.display = !isUnread ? 'flex' : 'none';
+        }
+      });
+    });
+  });
+
+  // Mark all as read micro-interaction
+  const markReadBtn = document.getElementById('markAllReadBtn');
+  if (markReadBtn) {
+    markReadBtn.addEventListener('click', () => {
+      document.querySelectorAll('[data-card="unread"]').forEach(el => {
+        el.setAttribute('data-card', 'read');
+        el.classList.remove('bg-surface-container-lowest');
+        el.classList.add('bg-surface-container-low/80');
+        const dot = el.querySelector('.bg-secondary.animate-pulse');
+        if (dot) dot.remove();
+      });
+      markReadBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">check_circle</span><span>All Read</span>';
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(15,31,56,0.06)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="explore" href="#"><span class="material-symbols-outlined text-[22px]">explore</span><span class="font-label-sm text-label-sm">Explore</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="favorites" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="font-label-sm text-label-sm">Favorites</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-properties" href="#"><span class="material-symbols-outlined text-[22px]">apartment</span><span class="font-label-sm text-label-sm">My Properties</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 gap-0.5 transition-colors text-primary-container font-semibold" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>

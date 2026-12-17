@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+
+<html class="bg-surface" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-primary": "#b8c7e7", "on-tertiary-container": "#009a6a", "inverse-surface": "#30312e", "tertiary": "#000904", "inverse-on-surface": "#f2f0ed", "secondary-container": "#fedeb2", "on-primary": "#ffffff", "on-primary-container": "#7887a5", "primary-fixed-dim": "#b8c7e7", "on-secondary-fixed": "#281800", "surface-container-low": "#f5f3ef", "tertiary-container": "#002516", "surface-container-high": "#eae8e4", "on-surface": "#1b1c1a", "error-container": "#ffdad6", "on-tertiary-fixed": "#002113", "primary": "#000616", "on-primary-fixed": "#0b1b34", "surface-dim": "#dbdad6", "on-secondary-fixed-variant": "#584323", "secondary-fixed": "#fedeb2", "surface-tint": "#505f7b", "primary-fixed": "#d6e3ff", "secondary": "#725b38", "surface-bright": "#fbf9f5", "secondary-fixed-dim": "#e0c298", "outline": "#75777e", "on-error-container": "#93000a", "on-secondary": "#ffffff", "on-background": "#1b1c1a", "on-primary-fixed-variant": "#384762", "on-surface-variant": "#44474d", "on-secondary-container": "#78603e", "outline-variant": "#c5c6ce", "surface-container-lowest": "#ffffff", "on-tertiary-fixed-variant": "#005236", "tertiary-fixed-dim": "#4edea3", "surface-container-highest": "#e4e2de", "surface": "#fbf9f5", "error": "#ba1a1a", "tertiary-fixed": "#6ffbbe", "on-error": "#ffffff", "primary-container": "#0f1f38", "on-tertiary": "#ffffff", "surface-container": "#efeeea", "background": "#fbf9f5", "surface-variant": "#e4e2de" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "margin": "1.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter": "1rem", "space-md": "1rem" }, fontFamily: { "headline-sm": ["Inter"], "body-sm": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-lg": ["Inter"], "label-lg": ["Inter"], "body-md": ["Inter"] }, fontSize: { "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(15,31,56,0.03)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="h-9 w-9 rounded-full bg-primary-container/5 flex items-center justify-center"><span class="material-symbols-outlined text-secondary text-xl">diamond</span></div><div class="flex flex-col"><span class="font-label-sm text-secondary tracking-widest uppercase">AQARI LUXURY</span><h1 class="font-headline-sm text-on-surface leading-none tracking-tight">En Explore</h1></div></div><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-2xl">notifications_none</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-secondary/20" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Header Title & Switcher Area -->
+<div class="px-margin pt-space-sm pb-space-xs flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-secondary uppercase tracking-wider">Curated Portfolio</span>
+</div>
+<h2 class="font-headline-lg text-primary-container tracking-tight mt-0.5">Explore Properties</h2>
+<p class="font-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Premier residential and high-yield investments across Egypt</p>
+</div>
+<!-- Map / List Interactive Toggle -->
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-full bg-primary-container text-on-primary shadow-sm active:scale-95 transition-all shrink-0" id="view-mode-toggle">
+<span class="material-symbols-outlined text-[18px]" id="view-mode-icon">map</span>
+<span class="font-label-md" id="view-mode-label">Map View</span>
+</button>
+</div>
+<!-- Search & Filter Controls -->
+<div class="px-margin py-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="relative flex-1 flex items-center bg-surface-container-lowest rounded-xl shadow-[0_2px_12px_rgba(15,31,56,0.04)] px-3 py-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">search</span>
+<input class="w-full bg-transparent text-on-surface placeholder:text-outline font-body-md focus:outline-none min-w-0" id="property-search-input" placeholder="Compound, developer, district (e.g. New Cairo)..." type="text"/>
+<button class="hidden text-outline hover:text-on-surface p-1 mr-1" id="search-clear-btn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+<button class="text-secondary hover:text-on-secondary-fixed-variant p-1" id="voice-search-btn">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+</button>
+</div>
+<button class="relative flex items-center justify-center h-11 px-3.5 bg-surface-container-high text-primary-container rounded-xl active:bg-surface-container-highest transition-colors shrink-0" id="filter-btn">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+<span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary font-label-sm flex items-center justify-center">2</span>
+</button>
+</div>
+</div>
+<!-- Category Pills (Horizontal rail) -->
+<div class="w-full overflow-x-auto no-scrollbar py-space-xs pl-margin">
+<div class="flex items-center gap-2 pr-margin" id="category-pills">
+<button class="cat-pill active flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">apartment</span>
+<span>All</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">villa</span>
+<span>Villas</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">balcony</span>
+<span>Penthouses</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">hotel_class</span>
+<span>Branded Residences</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">holiday_village</span>
+<span>Townhouses</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Commercial</span>
+</button>
+<button class="cat-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md shadow-sm transition-all shrink-0">
+<span class="material-symbols-outlined text-[16px]">domain</span>
+<span>Administrative</span>
+</button>
+</div>
+</div>
+<!-- Interactive Map Canvas Container (Toggleable) -->
+<div class="hidden px-margin py-space-sm" id="map-view-container">
+<div class="relative w-full h-[420px] rounded-xl overflow-hidden bg-surface-container shadow-md">
+<!-- Stylized Egyptian Map Base -->
+<div class="w-full h-full bg-cover bg-center" data-location="New Cairo, Egypt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB1J1k9CTNUs3_2OYhw-wc7ThHGmlFV-2BPtOxqu6mg3o6DS2UVf8jlgTXFx1YgYQvj4ncFCXASk3XvQslbdwZ4kTSWZX_-wAgxzEUUVUfZCYemtRybKnHxynwmepOreaUg3eZXlBWfZudiZ4X2DF5mi_0x7jfQis_434W5SZSgceIhTlGsVWFWd-70THE0E7-6yR_PIYGOLvNEFDbevi9XW3P9mC9Nguzo81SLprL4')"></div>
+<!-- Warm Scrim Overlay for Luxury Aesthetics -->
+<div class="absolute inset-0 bg-primary-container/20 pointer-events-none"></div>
+<!-- Clickable Floating Luxury Price Markers -->
+<div class="absolute top-12 left-10 z-10">
+<button class="group flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-on-primary shadow-lg hover:scale-105 active:scale-95 transition-transform" onclick="selectMapPin('Mivida Signature Estate', '28.5M EGP', 'New Cairo')">
+<span class="material-symbols-outlined text-secondary text-[14px]">diamond</span>
+<span class="font-label-sm">28.5M EGP</span>
+</button>
+</div>
+<div class="absolute top-28 right-8 z-10">
+<button class="group flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary text-on-secondary shadow-lg hover:scale-105 active:scale-95 transition-transform" onclick="selectMapPin('Allegria Golf Villa', '32.0M EGP', 'Sheikh Zayed')">
+<span class="material-symbols-outlined text-surface-container-lowest text-[14px]">flag</span>
+<span class="font-label-sm">32.0M EGP</span>
+</button>
+</div>
+<div class="absolute bottom-24 left-1/3 z-10">
+<button class="group flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary-container shadow-lg hover:scale-105 active:scale-95 transition-transform" onclick="selectMapPin('Celestial District Tower', '16.2M EGP', 'New Capital')">
+<span class="material-symbols-outlined text-secondary text-[14px]">domain</span>
+<span class="font-label-sm">16.2M EGP</span>
+</button>
+</div>
+<!-- Quick Selected Property Card Over Map -->
+<div class="absolute bottom-3 left-3 right-3 p-3 bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-xl flex items-center gap-3" id="map-property-preview">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-end modern Egyptian villa with clean sandstone lines, glass walls, reflection swimming pool and manicured palm trees in Sheikh Zayed Cairo under sunset sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC5S-418QctjymwKXE2vNRFI3EgeLIpAkl2glVQmWDlZJlf1Tv8k27ySsZTwHtBuEq8z88F7K1kujnwnWtsLvSa6Iu_QBjx5-KiovvPt_hsQ068nqJvKS-8Tdx_drfZ9NxObGu8E7W0KdDLdiXX2aQG2mIUWFSV1HaAXm_wqJbqhqSIOhXfxi6BUrrLp0gvwrwExs8A1fumkh423LmlWopnYJNxYl6RpJeIXdcwFUT"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-secondary uppercase tracking-wider" id="map-preview-tag">Sheikh Zayed</span>
+<span class="font-headline-sm text-primary-container" id="map-preview-price">32.0M EGP</span>
+</div>
+<h4 class="font-label-lg text-on-surface truncate" id="map-preview-title">Allegria Signature Golf Mansion</h4>
+<p class="font-body-sm text-on-surface-variant">5 Beds • 6 Baths • 520 m²</p>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Dynamic Content Container (Controlled by State Switcher) -->
+<div class="flex flex-col w-full" id="dynamic-content-slot">
+<!-- DEFAULT STATE: Normal Explore Feed -->
+<div class="flex flex-col w-full" id="state-default-view">
+<!-- Popular Egyptian Locations Rail -->
+<div class="pt-space-md pb-space-xs">
+<div class="px-margin flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-headline-sm text-primary-container">Prime Destinations</h3>
+<p class="font-body-sm text-on-surface-variant">Select high-liquidity real estate hubs</p>
+</div>
+<button class="font-label-md text-secondary flex items-center gap-0.5">
+<span>View All</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<div class="w-full overflow-x-auto no-scrollbar pl-margin">
+<div class="flex gap-3 pr-margin">
+<!-- Location 1 -->
+<div class="relative w-44 h-56 rounded-xl overflow-hidden shrink-0 group shadow-[0_2px_10px_rgba(15,31,56,0.06)]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Panoramic sunset view of Golden Square New Cairo modern luxury villa compounds with illuminated infinity pools and lush Mediterranean gardens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4WeNqFHrs0gv-ox0pt2RFQfQD65-FxBjHs9xYUhgumZO1zYlA84hg7HkgVreKfvADaFmyiKoEAr7_bk29zeEwf4YBlvxc66mh7_SJBkmZlXFROOJWNC2ER0bH_W0zYKlLF1d7Q3EQQ1rkcgnSTb3-dMBHagT3kngASbMxaFK6uBBlpwfglRX9pPNMYqap_YUQhYr40tbYaB-RCc7c7gMIZkkN2hdpO-f1-EAnpxo3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm text-primary-container font-label-sm">
+                Top Pick
+              </div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<h4 class="font-headline-sm text-on-primary leading-tight">New Cairo</h4>
+<p class="font-label-sm text-secondary-container mt-0.5">Golden Square</p>
+<div class="flex items-center gap-1 mt-1 text-on-primary/80 font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">real_estate_agent</span>
+<span>1,420+ listings</span>
+</div>
+</div>
+</div>
+<!-- Location 2 -->
+<div class="relative w-44 h-56 rounded-xl overflow-hidden shrink-0 group shadow-[0_2px_10px_rgba(15,31,56,0.06)]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sheikh Zayed luxury residential boulevard featuring high end signature architectural residences, manicured golf greenery and palms under twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6ZieVZAZ_-eaYTafWkRz0oe491tF0S2TaCbt3YVWBXIrwyYp078y-LTpGafW4UqEnXcjuVePUYn3V2rsFVHob_0VAtRvoDQuHi9wQV8vyyl4wocbISpgPBEJHF0jBkKGAQEyoYHVX8N4FRFWK5tOPORtJ89JkzPXUbheGySmvkhmbcwEtv72vdoxYr_mknUZ9WhM7gk0vsh2NsbZ8XUyMRz7VJitTUe81ZNq4Vz8Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<h4 class="font-headline-sm text-on-primary leading-tight">Sheikh Zayed</h4>
+<p class="font-label-sm text-secondary-container mt-0.5">West Cairo</p>
+<div class="flex items-center gap-1 mt-1 text-on-primary/80 font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">real_estate_agent</span>
+<span>980+ listings</span>
+</div>
+</div>
+</div>
+<!-- Location 3 -->
+<div class="relative w-44 h-56 rounded-xl overflow-hidden shrink-0 group shadow-[0_2px_10px_rgba(15,31,56,0.06)]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="New Administrative Capital Cairo Iconic Tower business district futuristic skyscrapers glowing golden at sunset with pristine water promenade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHywiqA5y6yqy3Dzzz_pyq9BVmBwDZ1wsxbzexEVoxUZPvKj0uJ4VcLNcxrWqltw49W7rGo_aIHU21iuMFZnXG2utzBhCxr15BcdB_Biokj74WqHjYd0Vebi55SjLdi1YxXJS1T0dOvByu0JMBH1plYvXII1f46SPzQVVI3rDDZfMYEQX9cInUbqTnParcbpmdhyrYTDwm6c2ScpwxMPmnpiNR5QktPEvqxQI_k5Rq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<h4 class="font-headline-sm text-on-primary leading-tight">New Capital</h4>
+<p class="font-label-sm text-secondary-container mt-0.5">CBD &amp; Diplomatic</p>
+<div class="flex items-center gap-1 mt-1 text-on-primary/80 font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">real_estate_agent</span>
+<span>810+ listings</span>
+</div>
+</div>
+</div>
+<!-- Location 4 -->
+<div class="relative w-44 h-56 rounded-xl overflow-hidden shrink-0 group shadow-[0_2px_10px_rgba(15,31,56,0.06)]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="North Coast Egypt Sahel luxury beachfront white villas with turquoise Mediterranean sea and fine white sand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl8ha3LSe3ujr1IaMNH1NgyRy1inh_yUNur6ZQxH3mS7zcczIuzwZfV3LIqxIX4tpDbe9A5xVmke2i4geS21D8l71YNLb-IjxsgCF0MjD3mFWjwE8X3MGgQLozFVv_CAz9caW9fSR3uEgXs0r1TVojqgOYgKRIik8cTdsF2N4Y-5SuYsVcP17oUmQ2zbjskYiD0LsuCEcS93LX8lm5pAQlx_B8_tgmkjHB_CkvzkJF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<h4 class="font-headline-sm text-on-primary leading-tight">North Coast</h4>
+<p class="font-label-sm text-secondary-container mt-0.5">Ras El Hekma &amp; Sidi Heneish</p>
+<div class="flex items-center gap-1 mt-1 text-on-primary/80 font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">real_estate_agent</span>
+<span>450+ listings</span>
+</div>
+</div>
+</div>
+<!-- Location 5 -->
+<div class="relative w-44 h-56 rounded-xl overflow-hidden shrink-0 group shadow-[0_2px_10px_rgba(15,31,56,0.06)]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="El Gouna Red Sea Egypt luxury lagoon villa with private wooden dock, boat, and desert mountains in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWp8P9guI2aJyIYsFDIUHVO17WtddBYiLqlajhb5D-gTXRWcAa1VJpnT4QdAi1vcjCsKm7XG0oXWjJKkLLpV_qoL2dNzOiKZZW1aYl9J8Utc8rEbJX0SIyC8c-mxUyE1q4gJCfgYJ5feWpla8crMtsip_gwOw_w0Ex01pHemdaWYg9jwy2sCbC-YoqkoN5wCwlUNAA8o9em-M8TQpUqiwb0W-q5zOrhVtHYu-DPxJt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 text-on-primary">
+<h4 class="font-headline-sm text-on-primary leading-tight">El Gouna</h4>
+<p class="font-label-sm text-secondary-container mt-0.5">Lagoon &amp; Red Sea</p>
+<div class="flex items-center gap-1 mt-1 text-on-primary/80 font-body-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">real_estate_agent</span>
+<span>320+ listings</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Developments Showcase (Bento Cards) -->
+<div class="px-margin pt-space-lg pb-space-xs">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-headline-sm text-primary-container">Featured Compounds</h3>
+<p class="font-body-sm text-on-surface-variant">Signature masterplans with prime delivery records</p>
+</div>
+<span class="material-symbols-outlined text-secondary">verified</span>
+</div>
+<div class="space-y-3">
+<!-- Featured Compound 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-[0_2px_12px_rgba(15,31,56,0.04)] flex flex-col gap-3">
+<div class="relative h-44 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Luxury modern Egyptian villa with limestone accents, expansive double height glass, private swimming pool, sunken fire pit patio and tropical date palms under warm Egyptian sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb1d9_in0b5eAQNnxBduZ4LLIl9wEJ8CoqyrjYcdiekcZNxOM8VeVpvT2dvOu-PYV10NpQAd46RMyYlXzClk6uOBAljhTghIkqkm4eDCSVUJVhvNpEeO2eMGvoN2W3-Hrnc4f0INFaj_9TmTiA8bfjvsCGgTTK05pPPGSm7sYOuClEm1s_k5jRlqNCoTI4SQ8l86RZEfqasOcjVn1_HKXlioWSTZP-I_R_5qRmNiN8"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container/90 text-on-primary backdrop-blur-md font-label-sm">
+<span class="material-symbols-outlined text-secondary text-[14px]">stars</span>
+<span>Emaar Misr</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur-md text-primary-container font-label-sm">
+                Handover 2025
+              </div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline justify-between">
+<h4 class="font-headline-sm text-primary-container">Mivida Exclusive Park Villa</h4>
+<span class="font-headline-sm text-secondary">28,500,000 ج.م</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Golden Square, New Cairo • Gated Master Community</p>
+<!-- Metrics & Amenities Strip -->
+<div class="flex items-center gap-4 mt-2.5 pt-2 bg-surface-container-low p-2 rounded-lg text-on-surface-variant font-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">bed</span>
+<span>4 Beds</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">bathtub</span>
+<span>5 Baths</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>
+<span>420 m²</span>
+</div>
+<div class="ml-auto font-label-sm text-tertiary-container bg-secondary-container/40 px-2 py-0.5 rounded">
+                  8 Yrs Installments
+                </div>
+</div>
+</div>
+</div>
+<!-- Featured Compound 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-[0_2px_12px_rgba(15,31,56,0.04)] flex flex-col gap-3">
+<div class="relative h-44 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-end penthouse living room interior with double height ceiling, floor to ceiling glass windows overlooking lush green golf course at dusk in Sheikh Zayed Cairo with warm ambient architectural lighting and designer furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd_TOvu_apwoXBOaXGFZdVIPa3tFUEawoL6_Y84KrBBOsauZn91LmFp-RGnOp4xA4gds7OWGAzgDtexqCR_hULzZQEcuuFA2yykNgNpexxRIYkcKt-jhFerVgkLkwH12Q5KtpS08r5AtibnNDGIpFvbe86NTsuGHdVmXeeZtEEh_lNPfKA4ViNkWpf3Zpv3S77VeCprKfdsGG82E2ymtyh_kFWbfwz0DeUnQ3jF05b"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container/90 text-on-primary backdrop-blur-md font-label-sm">
+<span class="material-symbols-outlined text-secondary text-[14px]">stars</span>
+<span>SODIC West</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur-md text-primary-container font-label-sm">
+                Ready to Move
+              </div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline justify-between">
+<h4 class="font-headline-sm text-primary-container">Allegria Signature Golf Duplex</h4>
+<span class="font-headline-sm text-secondary">22,800,000 ج.م</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Sheikh Zayed, Giza • Greg Norman Golf Course Frontage</p>
+<div class="flex items-center gap-4 mt-2.5 pt-2 bg-surface-container-low p-2 rounded-lg text-on-surface-variant font-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">bed</span>
+<span>3 Beds</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">bathtub</span>
+<span>4 Baths</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>
+<span>340 m²</span>
+</div>
+<div class="ml-auto font-label-sm text-on-tertiary-container bg-tertiary-fixed/30 px-2 py-0.5 rounded">
+                  Cash Discount 18%
+                </div>
+</div>
+</div>
+</div>
+<!-- Featured Compound 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-[0_2px_12px_rgba(15,31,56,0.04)] flex flex-col gap-3">
+<div class="relative h-44 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Futuristic mixed use commercial and administrative towers complex in New Capital Cairo with illuminated promenade, fountains, glass bridges, and high end retail at golden hour sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdiLEhpCZFglo_Ij5WgRP8NhIqx30Qa7FkMjtGSDkVhWTQ8V2TPmx9m4V_92j6YwF_HqM_0ZcKgrCPdEgq_767G5yeb9jHGFjsAkNdIGIhORqbo1L5qvO0bt4exi9zAOKq_EH-TKNY8-KnKo_SmxuZBoTGv_fyDpyFrW_0X9GEFSkwb1PY2pFXk1DbyF4Op7ZuOHFXgb9Art9m9USoF7vMfHTQAF7xQoCAuKjrQELH"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container/90 text-on-primary backdrop-blur-md font-label-sm">
+<span class="material-symbols-outlined text-secondary text-[14px]">verified</span>
+<span>Financial District</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur-md text-primary-container font-label-sm">
+                14% Guaranteed ROI
+              </div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline justify-between">
+<h4 class="font-headline-sm text-primary-container">Celestial Corporate Plaza</h4>
+<span class="font-headline-sm text-secondary">12,400,000 ج.م</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Central Business District, New Administrative Capital</p>
+<div class="flex items-center gap-4 mt-2.5 pt-2 bg-surface-container-low p-2 rounded-lg text-on-surface-variant font-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">business</span>
+<span>Office Suite</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>
+<span>145 m²</span>
+</div>
+<div class="ml-auto font-label-sm text-primary-container bg-secondary-fixed/40 px-2 py-0.5 rounded">
+                  Triple-Net Lease
+                </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recommended Property Listings Feed -->
+<div class="px-margin pt-space-lg pb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-headline-sm text-primary-container">Recommended for You</h3>
+<p class="font-body-sm text-on-surface-variant">Matched to your investment criteria</p>
+</div>
+<span class="font-label-md text-secondary">Sort: Yield</span>
+</div>
+<div class="space-y-4">
+<!-- Listing Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_10px_rgba(15,31,56,0.04)]">
+<div class="relative h-48 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-end modern Egyptian architecture villa courtyard with palm trees, limestone cladding, pool, sunbeds, and outdoor luxury lounge under twilight sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-2otQk2YsDf9HKKCxAgH5BS2fK_q4OeaDGpvzMUC84j8GeRZcOCdp4xjlM5uEku6v4ajlmppJPcZW2WlJX-ExTvM7NywdyAHrCuzj_OgyQQGYAY2RCicLwHcgLLYV3ugYBe1pCB8hu8GQqyMMLREkOeM2ZGPSPYs_vGsN6Mj8ChzW1EQRjVxojAvpU9JS4LVW2UsrKpn7BHr_TYTLqNdlIuSqVPwK6c6DtxKNgXdP"/>
+<!-- Badges Container -->
+<div class="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5 max-w-[80%]">
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm">New Launch</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm">10% Down</span>
+</div>
+<!-- Interactive Favorite Toggle -->
+<button class="fav-toggle-btn absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" onclick="toggleFav(this)">
+<span class="material-symbols-outlined text-[18px]">favorite_border</span>
+</button>
+<!-- Price Floating Strip -->
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between px-3 py-1.5 rounded-lg bg-primary-container/90 text-on-primary backdrop-blur-md">
+<div>
+<span class="font-headline-sm text-on-primary">32,000,000 EGP</span>
+<span class="font-body-sm text-on-primary/70 text-[11px] block">Down Payment: 3,200,000 EGP</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-tertiary-fixed-dim block">+12% Yield</span>
+<span class="font-body-sm text-on-primary/70 text-[10px]">AI Valuation: Fair</span>
+</div>
+</div>
+</div>
+<div class="p-3">
+<h4 class="font-headline-sm text-primary-container">Marassi Marina Residences</h4>
+<p class="font-body-sm text-on-surface-variant">Sidi Abdel Rahman, North Coast • Direct Lagoon &amp; Yacht Mooring</p>
+<div class="flex items-center gap-3 mt-3 pt-2 text-on-surface-variant font-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">bed</span>4 Beds</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">bathtub</span>5 Baths</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>380 m²</span>
+<button class="ml-auto px-3 py-1.5 rounded-lg bg-surface-container-high text-primary-container font-label-sm hover:bg-surface-container-highest transition-colors">
+                  Inquire
+                </button>
+</div>
+</div>
+</div>
+<!-- Listing Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_10px_rgba(15,31,56,0.04)]">
+<div class="relative h-48 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Ultra-luxury Cairo penthouse terrace overlooking Nile river and city lights at blue hour with contemporary fire bowl and infinity jacuzzi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtNjUW3jW4QD9oCbi0QEPSQJXa3evnMDzlfdqwPeXOdApE20TgkEtbf4uLmkX46J0BwIbNhN3xkeMo_d3qGhUBMa3DzzrR2W2ioIwC2czbHRGSLCQGtQKe-MoaKY_y7Uy33ISHlUVwEMwBNEUi0SdofptwnY0m3K0JvM42VohvUpDHGKCgMAzr29cfwzIfrfLKxSHR3urXA1ZWk-WiLkJmPChZK1LkZc29kniEXldh"/>
+<div class="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5 max-w-[80%]">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/90 text-primary-container font-label-sm backdrop-blur-sm">Zamalek View</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed/40 text-on-tertiary-fixed-variant font-label-sm">Furnished</span>
+</div>
+<button class="fav-toggle-btn absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" onclick="toggleFav(this)">
+<span class="material-symbols-outlined text-[18px]">favorite_border</span>
+</button>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between px-3 py-1.5 rounded-lg bg-primary-container/90 text-on-primary backdrop-blur-md">
+<div>
+<span class="font-headline-sm text-on-primary">45,000,000 EGP</span>
+<span class="font-body-sm text-on-primary/70 text-[11px] block">Full Cash Offer</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-secondary-container block">Prime Nilefront</span>
+<span class="font-body-sm text-on-primary/70 text-[10px]">Trophy Asset</span>
+</div>
+</div>
+</div>
+<div class="p-3">
+<h4 class="font-headline-sm text-primary-container">Nile Crest Sky Duplex</h4>
+<p class="font-body-sm text-on-surface-variant">Zamalek, Cairo • Private Helipad Access &amp; Concierge</p>
+<div class="flex items-center gap-3 mt-3 pt-2 text-on-surface-variant font-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">bed</span>5 Beds</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">bathtub</span>6 Baths</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">square_foot</span>550 m²</span>
+<button class="ml-auto px-3 py-1.5 rounded-lg bg-surface-container-high text-primary-container font-label-sm hover:bg-surface-container-highest transition-colors">
+                  Inquire
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- LOADING STATE VIEW (Hidden by default) -->
+<div class="hidden flex-col w-full px-margin py-space-xl items-center justify-center" id="state-loading-view">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center animate-spin mb-space-md">
+<span class="material-symbols-outlined text-secondary text-2xl">cyclone</span>
+</div>
+<h3 class="font-headline-sm text-primary-container">Searching Luxury Registry...</h3>
+<p class="font-body-sm text-on-surface-variant text-center mt-1 max-w-[260px]">Aggregating verified compounds across New Cairo, Sheikh Zayed, and coastal destinations.</p>
+<!-- Skeleton Shimmer Cards -->
+<div class="w-full space-y-3 mt-space-lg">
+<div class="h-40 w-full rounded-xl bg-surface-container animate-pulse"></div>
+<div class="h-40 w-full rounded-xl bg-surface-container animate-pulse"></div>
+</div>
+</div>
+<!-- NO RESULTS STATE VIEW (Hidden by default) -->
+<div class="hidden flex-col w-full px-margin py-space-xl items-center justify-center text-center" id="state-no-results-view">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-space-sm text-secondary">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+</div>
+<h3 class="font-headline-sm text-primary-container">No Matching Residences Found</h3>
+<p class="font-body-sm text-on-surface-variant max-w-[280px] mt-1">We couldn't find properties matching these specific filters. Try expanding your search district or budget parameters.</p>
+<button class="mt-space-md px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-label-lg shadow-sm" onclick="setTestState('default')">
+        Reset Search Filters
+      </button>
+</div>
+<!-- NETWORK ERROR STATE VIEW (Hidden by default) -->
+<div class="hidden flex-col w-full px-margin py-space-xl items-center justify-center text-center" id="state-network-error-view">
+<div class="w-16 h-16 rounded-full bg-error-container text-on-error-container flex items-center justify-center mb-space-sm">
+<span class="material-symbols-outlined text-3xl">wifi_off</span>
+</div>
+<h3 class="font-headline-sm text-error">Unable to Connect</h3>
+<p class="font-body-sm text-on-surface-variant max-w-[280px] mt-1">Could not synchronize real-time compound pricing. Please check your network connection and retry.</p>
+<button class="mt-space-md px-5 py-2.5 rounded-xl bg-secondary text-on-secondary font-label-lg shadow-sm flex items-center gap-1.5" onclick="setTestState('default')">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+<span>Retry Sync</span>
+</button>
+</div>
+</div>
+<!-- UX Interactive State Switcher Tool Bar (For Evaluation) -->
+<div class="px-margin pt-space-xs pb-space-lg mt-space-md">
+<div class="p-2 rounded-xl bg-surface-container-high/80 backdrop-blur-sm flex flex-col gap-1.5">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-wider text-[9px]">UX Evaluator: Prototype States</span>
+<span class="font-label-sm text-secondary text-[9px]">• Active Preview</span>
+</div>
+<div class="grid grid-cols-4 gap-1">
+<button class="state-chip active py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-[11px] transition-colors" id="btn-state-default" onclick="setTestState('default')">Default</button>
+<button class="state-chip py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-[11px] transition-colors" id="btn-state-loading" onclick="setTestState('loading')">Loading</button>
+<button class="state-chip py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-[11px] transition-colors" id="btn-state-no-results" onclick="setTestState('no-results')">Empty</button>
+<button class="state-chip py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-[11px] transition-colors" id="btn-state-network-error" onclick="setTestState('network-error')">Error</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-side Micro-interactions -->
+<script>
+  // Map / List Toggle
+  const viewToggleBtn = document.getElementById('view-mode-toggle');
+  const viewToggleLabel = document.getElementById('view-mode-label');
+  const viewToggleIcon = document.getElementById('view-mode-icon');
+  const mapView = document.getElementById('map-view-container');
+  const dynamicContent = document.getElementById('dynamic-content-slot');
+
+  let isMapView = false;
+
+  viewToggleBtn.addEventListener('click', () => {
+    isMapView = !isMapView;
+    if (isMapView) {
+      mapView.classList.remove('hidden');
+      dynamicContent.classList.add('hidden');
+      viewToggleLabel.textContent = 'List View';
+      viewToggleIcon.textContent = 'format_list_bulleted';
+    } else {
+      mapView.classList.add('hidden');
+      dynamicContent.classList.remove('hidden');
+      viewToggleLabel.textContent = 'Map View';
+      viewToggleIcon.textContent = 'map';
+    }
+  });
+
+  // Map pin quick select
+  function selectMapPin(title, price, tag) {
+    document.getElementById('map-preview-title').textContent = title;
+    document.getElementById('map-preview-price').textContent = price;
+    document.getElementById('map-preview-tag').textContent = tag;
+  }
+
+  // Favorite Button Toggle
+  function toggleFav(btn) {
+    const icon = btn.querySelector('.material-symbols-outlined');
+    if (icon.textContent === 'favorite_border') {
+      icon.textContent = 'favorite';
+      icon.style.fontVariationSettings = "'FILL' 1";
+      btn.classList.add('text-error');
+      btn.classList.remove('text-on-surface-variant');
+    } else {
+      icon.textContent = 'favorite_border';
+      icon.style.fontVariationSettings = "'FILL' 0";
+      btn.classList.remove('text-error');
+      btn.classList.add('text-on-surface-variant');
+    }
+  }
+
+  // Category Pill Activation
+  const pills = document.querySelectorAll('.cat-pill');
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      pills.forEach(p => {
+        p.classList.remove('bg-primary-container', 'text-on-primary');
+        p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+      pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+      pill.classList.add('bg-primary-container', 'text-on-primary');
+    });
+  });
+
+  // Search input clear trigger
+  const searchInput = document.getElementById('property-search-input');
+  const clearBtn = document.getElementById('search-clear-btn');
+
+  searchInput.addEventListener('input', (e) => {
+    if (e.target.value.length > 0) {
+      clearBtn.classList.remove('hidden');
+    } else {
+      clearBtn.classList.add('hidden');
+    }
+  });
+
+  clearBtn.addEventListener('click', () => {
+    searchInput.value = '';
+    clearBtn.classList.add('hidden');
+  });
+
+  // UX State Switcher Demo
+  function setTestState(state) {
+    const states = ['default', 'loading', 'no-results', 'network-error'];
+    states.forEach(s => {
+      document.getElementById(`state-${s}-view`).classList.add('hidden');
+      const chip = document.getElementById(`btn-state-${s}`);
+      chip.classList.remove('bg-primary-container', 'text-on-primary');
+      chip.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+
+    document.getElementById(`state-${state}-view`).classList.remove('hidden');
+    const activeChip = document.getElementById(`btn-state-${state}`);
+    activeChip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    activeChip.classList.add('bg-primary-container', 'text-on-primary');
+
+    // Reset to list view if in map view
+    if (isMapView && state !== 'default') {
+      viewToggleBtn.click();
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_24px_rgba(15,31,56,0.06)]" data-active-classes="text-primary-container font-bold [&amp;&gt;span.material-symbols-outlined]:scale-110"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 w-16 h-full text-on-surface-variant hover:text-on-surface transition-all duration-200 group" data-path="home" href="#"><span class="material-symbols-outlined text-[22px] transition-transform duration-200">roofing</span><span class="font-label-sm text-[10px] tracking-tight">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-full transition-all duration-200 group text-primary-container font-bold [&amp;&gt;span.material-symbols-outlined]:scale-110" data-path="en-explore" href="#"><span class="material-symbols-outlined text-[22px] transition-transform duration-200">explore</span><span class="font-label-sm text-[10px] tracking-tight">Explore</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-full text-on-surface-variant hover:text-on-surface transition-all duration-200 group" data-path="saved-properties" href="#"><span class="material-symbols-outlined text-[22px] transition-transform duration-200">bookmark_border</span><span class="font-label-sm text-[10px] tracking-tight">Saved</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-full text-on-surface-variant hover:text-on-surface transition-all duration-200 group" data-path="ai-concierge" href="#"><span class="material-symbols-outlined text-[22px] transition-transform duration-200 text-secondary">magic_button</span><span class="font-label-sm text-[10px] tracking-tight">Concierge</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-full text-on-surface-variant hover:text-on-surface transition-all duration-200 group" data-path="client-profile" href="#"><span class="material-symbols-outlined text-[22px] transition-transform duration-200">person_outline</span><span class="font-label-sm text-[10px] tracking-tight">Profile</span></a></div></nav></body></html>

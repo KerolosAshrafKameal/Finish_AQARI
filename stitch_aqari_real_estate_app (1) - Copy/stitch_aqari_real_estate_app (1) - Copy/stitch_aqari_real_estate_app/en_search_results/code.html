@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+
+<html class="bg-surface" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-primary": "#b8c7e7", "on-tertiary-container": "#009a6a", "inverse-surface": "#30312e", "tertiary": "#000904", "inverse-on-surface": "#f2f0ed", "secondary-container": "#fedeb2", "on-primary": "#ffffff", "on-primary-container": "#7887a5", "primary-fixed-dim": "#b8c7e7", "on-secondary-fixed": "#281800", "surface-container-low": "#f5f3ef", "tertiary-container": "#002516", "surface-container-high": "#eae8e4", "on-surface": "#1b1c1a", "error-container": "#ffdad6", "on-tertiary-fixed": "#002113", "primary": "#000616", "on-primary-fixed": "#0b1b34", "surface-dim": "#dbdad6", "on-secondary-fixed-variant": "#584323", "secondary-fixed": "#fedeb2", "surface-tint": "#505f7b", "primary-fixed": "#d6e3ff", "secondary": "#725b38", "surface-bright": "#fbf9f5", "secondary-fixed-dim": "#e0c298", "outline": "#75777e", "on-error-container": "#93000a", "on-secondary": "#ffffff", "on-background": "#1b1c1a", "on-primary-fixed-variant": "#384762", "on-surface-variant": "#44474d", "on-secondary-container": "#78603e", "outline-variant": "#c5c6ce", "surface-container-lowest": "#ffffff", "on-tertiary-fixed-variant": "#005236", "tertiary-fixed-dim": "#4edea3", "surface-container-highest": "#e4e2de", "surface": "#fbf9f5", "error": "#ba1a1a", "tertiary-fixed": "#6ffbbe", "on-error": "#ffffff", "primary-container": "#0f1f38", "on-tertiary": "#ffffff", "surface-container": "#efeeea", "background": "#fbf9f5", "surface-variant": "#e4e2de" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "margin": "1.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter": "1rem", "space-md": "1rem" }, fontFamily: { "headline-sm": ["Inter"], "body-sm": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-lg": ["Inter"], "label-lg": ["Inter"], "body-md": ["Inter"] }, fontSize: { "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(15,31,56,0.03)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go Back" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span></button><h1 class="font-headline-sm text-on-surface tracking-tight truncate max-w-[210px]">En Search Results</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Share" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-xl">share</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-secondary/20" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Interactive View State Controller script target container -->
+<div class="px-margin pt-space-sm flex flex-col gap-space-sm">
+<!-- 1. Search Input & Query Bar -->
+<div class="relative w-full">
+<div class="h-[52px] bg-surface-container-lowest rounded-xl shadow-sm px-space-md flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm flex-1 min-w-0">
+<span class="material-symbols-outlined text-outline text-xl flex-shrink-0">search</span>
+<input class="w-full bg-transparent font-body-lg text-on-surface placeholder:text-outline focus:outline-none truncate" id="searchInput" placeholder="Search compounds, regions, or developers..." type="text" value="New Cairo Villas"/>
+</div>
+<div class="flex items-center gap-space-xs flex-shrink-0">
+<button aria-label="Clear query" class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors" id="clearSearchBtn">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div class="w-px h-5 bg-outline-variant/50"></div>
+<button aria-label="Voice Search" class="w-8 h-8 rounded-full flex items-center justify-center text-secondary hover:text-on-secondary-fixed-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-xl">mic</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Breadcrumb & Scope Header -->
+<div class="flex flex-col pt-space-xs">
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar font-label-sm text-outline uppercase tracking-wider py-0.5">
+<span>Egypt</span>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span>Cairo</span>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-secondary font-semibold">New Cairo</span>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-on-surface font-semibold">Villas</span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<p class="font-headline-sm text-on-surface flex items-center gap-2">
+<span>128 Luxury Properties</span>
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span>
+</p>
+<span class="font-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-medium">Verified Exclusive</span>
+</div>
+</div>
+<!-- 2. Control Bar (Filters, Sort, View Toggle) -->
+<div class="flex items-center justify-between gap-space-xs pt-space-xs pb-space-sm border-b-0">
+<!-- Filter Trigger -->
+<button class="h-10 px-3.5 rounded-full bg-primary text-on-primary flex items-center gap-2 shadow-sm active:scale-95 transition-transform" id="filterToggleBtn">
+<span class="material-symbols-outlined text-lg">tune</span>
+<span class="font-label-md">Filters</span>
+<span class="w-5 h-5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm flex items-center justify-center">3</span>
+</button>
+<!-- Sort Dropdown Trigger -->
+<div class="relative flex-1 max-w-[170px]">
+<button class="w-full h-10 px-3 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-between text-on-surface hover:bg-surface-container-low transition-colors" id="sortDropdownBtn">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="material-symbols-outlined text-outline text-base">swap_vert</span>
+<span class="font-label-md truncate" id="selectedSortLabel">Recommended</span>
+</div>
+<span class="material-symbols-outlined text-outline text-base ml-1">expand_more</span>
+</button>
+<!-- Sort Menu Sheet / Overlay -->
+<div class="hidden absolute top-12 left-0 right-0 z-40 bg-surface-container-lowest rounded-xl shadow-xl py-2 flex-col gap-0.5 min-w-[210px] transform origin-top transition-all" id="sortMenu">
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface bg-surface-container-low" data-sort="Recommended">
+<span>Recommended</span>
+<span class="material-symbols-outlined text-secondary text-base">check</span>
+</button>
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface hover:bg-surface-container-low" data-sort="Newest">
+<span>Newest Additions</span>
+</button>
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface hover:bg-surface-container-low" data-sort="Lowest Price">
+<span>Lowest Price</span>
+</button>
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface hover:bg-surface-container-low" data-sort="Highest Price">
+<span>Highest Price</span>
+</button>
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface hover:bg-surface-container-low" data-sort="Largest Area">
+<span>Largest Area</span>
+</button>
+<button class="sort-option w-full px-4 py-2 text-left font-label-md flex items-center justify-between text-on-surface hover:bg-surface-container-low" data-sort="Lowest EGP/m²">
+<span>Lowest Price / m²</span>
+</button>
+</div>
+</div>
+<!-- View Switcher (List vs Grid) -->
+<div class="flex items-center bg-surface-container rounded-full p-0.5 shadow-inner">
+<button aria-label="List View" class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-lowest text-on-surface shadow-sm transition-all" id="viewListBtn">
+<span class="material-symbols-outlined text-lg">view_agenda</span>
+</button>
+<button aria-label="Grid View" class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-on-surface transition-all" id="viewGridBtn">
+<span class="material-symbols-outlined text-lg">grid_view</span>
+</button>
+</div>
+</div>
+<!-- Active Filter Chips Carousel -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar pb-1 -mt-1">
+<div class="flex items-center gap-1.5 pl-3 pr-2 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm whitespace-nowrap">
+<span>15M – 40M EGP</span>
+<button class="w-4 h-4 flex items-center justify-center rounded-full hover:bg-secondary-container"><span class="material-symbols-outlined text-[13px]">close</span></button>
+</div>
+<div class="flex items-center gap-1.5 pl-3 pr-2 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm whitespace-nowrap">
+<span>4+ Bedrooms</span>
+<button class="w-4 h-4 flex items-center justify-center rounded-full hover:bg-secondary-container"><span class="material-symbols-outlined text-[13px]">close</span></button>
+</div>
+<div class="flex items-center gap-1.5 pl-3 pr-2 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm whitespace-nowrap">
+<span>Ready to Move</span>
+<button class="w-4 h-4 flex items-center justify-center rounded-full hover:bg-secondary-container"><span class="material-symbols-outlined text-[13px]">close</span></button>
+</div>
+<button class="font-label-sm text-secondary font-semibold hover:underline px-2 whitespace-nowrap">Reset All</button>
+</div>
+</div>
+<!-- Content State Containers -->
+<!-- STATE 1: ACTIVE RESULTS (Default View) -->
+<div class="px-margin pt-space-sm flex flex-col gap-space-lg pb-space-xl" id="resultsState">
+<!-- CARD 1 -->
+<article class="property-card bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col transition-all hover:shadow-lg">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img alt="The Palm Sanctuary Signature Villa" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCga3ijQos26dmrVgPOn6imoAUAcBZt2oFdDVI9_JJCkvNoJ7sf5hY_xW8Sw_j6r0eb2IuuL383Jz_c23LvnFnyuOjwmGSS8SLIo6AaZqMntHPYAUVIPed1Eyu7TVzM15blW5kX7loMVoj24g2_bw5NxpZ0GsoGMEQlExOEDFTnuSaU4NQqyfSI1wIf1N4VJgZHAk6MDzmm2sYUgn9Vc8lfLuzOJO9kken_7Cb6P9iw"/>
+<!-- Top Floating Overlay Chips -->
+<div class="absolute top-3 left-3 right-3 flex items-start justify-between pointer-events-none">
+<div class="flex flex-col gap-1.5 pointer-events-auto">
+<span class="px-2.5 py-1 rounded-full bg-primary-container/85 backdrop-blur-md text-on-primary font-label-sm tracking-wide">
+              Mivida • New Cairo
+            </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-tertiary-container font-label-sm flex items-center gap-1 w-fit">
+<span class="material-symbols-outlined text-[14px]">verified</span> AI Score 9.6 • Fair Market
+            </span>
+</div>
+<button aria-label="Save Property" class="fav-btn pointer-events-auto w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-error transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<!-- Handover Badge -->
+<div class="absolute bottom-3 left-3">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm font-semibold tracking-wider uppercase">
+            Off-Plan • Ready 2026
+          </span>
+</div>
+</div>
+<!-- Card Details Body -->
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-baseline justify-between gap-2">
+<div>
+<span class="font-label-sm uppercase text-outline">Emaar Misr</span>
+<h2 class="font-headline-sm text-on-surface line-clamp-1">The Palm Sanctuary Signature Villa</h2>
+</div>
+</div>
+<!-- Pricing Block -->
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-primary font-bold">34,500,000</span>
+<span class="font-label-md text-secondary font-semibold">EGP</span>
+<span class="font-body-sm text-outline ml-auto">5.75M Down Payment</span>
+</div>
+<!-- Architectural Specs Matrix -->
+<div class="grid grid-cols-4 gap-1 py-2 my-1 rounded-lg bg-surface-container-low text-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Beds</span>
+<span class="font-label-md text-on-surface">5</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Baths</span>
+<span class="font-label-md text-on-surface">6</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Built-Up</span>
+<span class="font-label-md text-on-surface">620 m²</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Rate/m²</span>
+<span class="font-label-md text-on-surface">55.6K</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 h-11 rounded-lg bg-primary text-on-primary font-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-base">calendar_month</span>
+<span>Book Private Tour</span>
+</button>
+<a aria-label="WhatsApp Inquiry" class="w-11 h-11 rounded-lg bg-surface-container-high hover:bg-secondary-container flex items-center justify-center text-on-surface transition-colors" href="https://wa.me/">
+<span class="material-symbols-outlined text-xl text-on-tertiary-container">chat</span>
+</a>
+</div>
+</div>
+</article>
+<!-- CARD 2 -->
+<article class="property-card bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col transition-all hover:shadow-lg">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img alt="Skyline Duplex Penthouse with Golf Views" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCYV5m5A_WtvzqetgL8IjcxIT8ZOPTQyBfIcPoZVmtitKG9h1BkyIkhz9fJ61EoX5YpMv6fb3z76p0xv91R-YWIoC88uCKhS9Ku0_TzS13tKQyupxWMSfW-TooaIJGubiZR1L-FbWzFVB_9cT4h_IGzDTAeZeXPEyqUUi9YlA-jOzRFcqG9nri0x7quv3_jPIKdpwkgsUc0av6EmP-1qh2eWnMsl8Ehifqgxl_YGXSl7Q"/>
+<div class="absolute top-3 left-3 right-3 flex items-start justify-between pointer-events-none">
+<div class="flex flex-col gap-1.5 pointer-events-auto">
+<span class="px-2.5 py-1 rounded-full bg-primary-container/85 backdrop-blur-md text-on-primary font-label-sm tracking-wide">
+              Allegria • Sheikh Zayed
+            </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-tertiary-container font-label-sm flex items-center gap-1 w-fit">
+<span class="material-symbols-outlined text-[14px]">trending_down</span> Undervalued by 4.8%
+            </span>
+</div>
+<button aria-label="Save Property" class="fav-btn pointer-events-auto w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-error transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="px-2.5 py-1 rounded-md bg-on-tertiary-container text-on-tertiary font-label-sm font-semibold tracking-wider uppercase">
+            Immediate Delivery
+          </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-baseline justify-between gap-2">
+<div>
+<span class="font-label-sm uppercase text-outline">SODIC Prestige</span>
+<h2 class="font-headline-sm text-on-surface line-clamp-1">Skyline Duplex Penthouse with Golf Views</h2>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-primary font-bold">22,800,000</span>
+<span class="font-label-md text-secondary font-semibold">EGP</span>
+<span class="font-body-sm text-secondary font-medium ml-auto">Cash Discount Available</span>
+</div>
+<div class="grid grid-cols-4 gap-1 py-2 my-1 rounded-lg bg-surface-container-low text-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Beds</span>
+<span class="font-label-md text-on-surface">4</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Baths</span>
+<span class="font-label-md text-on-surface">4</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Built-Up</span>
+<span class="font-label-md text-on-surface">410 m²</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Rate/m²</span>
+<span class="font-label-md text-on-surface">55.6K</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 h-11 rounded-lg bg-primary text-on-primary font-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-base">support_agent</span>
+<span>Inquire Directly</span>
+</button>
+<button aria-label="Schedule call" class="w-11 h-11 rounded-lg bg-surface-container-high hover:bg-secondary-container flex items-center justify-center text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">phone_in_talk</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 3 -->
+<article class="property-card bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col transition-all hover:shadow-lg">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img alt="Verona Heights Luxury Residence" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrB2_7RYCleMF29Fr1vS2CQZnKo5C5Ul44wQp_Og1-v0_r9Dz_NMXSwAg0Ig7eb9Zj0tt-nQvfJniWcK5guNaaNVvGf2PTivu_UMsJoOduZbjXip6J2xjs8dmODBiOd90QzuGdPJjaErdRyo-pynZuWskQFkFic27iDH_Pve_hZ3caBKKZmrxkqw8IDVeuRpltEeMkWxEM8fnLhMyopoN1wwE-gARgQ5cr1ZrwwsJEaKjA"/>
+<div class="absolute top-3 left-3 right-3 flex items-start justify-between pointer-events-none">
+<div class="flex flex-col gap-1.5 pointer-events-auto">
+<span class="px-2.5 py-1 rounded-full bg-primary-container/85 backdrop-blur-md text-on-primary font-label-sm tracking-wide">
+              R7 Diplomatic • New Capital
+            </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm flex items-center gap-1 w-fit">
+<span class="material-symbols-outlined text-[14px]">pie_chart</span> High Yield 9.8%
+            </span>
+</div>
+<button aria-label="Save Property" class="fav-btn pointer-events-auto w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-error transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="px-2.5 py-1 rounded-md bg-secondary-container text-on-secondary-container font-label-sm font-semibold tracking-wider uppercase">
+            8-Year Payment Plan
+          </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-baseline justify-between gap-2">
+<div>
+<span class="font-label-sm uppercase text-outline">Misr Italia Properties</span>
+<h2 class="font-headline-sm text-on-surface line-clamp-1">Verona Heights Luxury Residence</h2>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-primary font-bold">16,200,000</span>
+<span class="font-label-md text-secondary font-semibold">EGP</span>
+<span class="font-body-sm text-outline ml-auto">168,750 EGP / mo</span>
+</div>
+<div class="grid grid-cols-4 gap-1 py-2 my-1 rounded-lg bg-surface-container-low text-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Beds</span>
+<span class="font-label-md text-on-surface">3</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Baths</span>
+<span class="font-label-md text-on-surface">3</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Built-Up</span>
+<span class="font-label-md text-on-surface">245 m²</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline">Rate/m²</span>
+<span class="font-label-md text-on-surface">66.1K</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 h-11 rounded-lg bg-primary text-on-primary font-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-base">support_agent</span>
+<span>Request Brochure &amp; Plan</span>
+</button>
+<a aria-label="WhatsApp Inquiry" class="w-11 h-11 rounded-lg bg-surface-container-high hover:bg-secondary-container flex items-center justify-center text-on-surface transition-colors" href="https://wa.me/">
+<span class="material-symbols-outlined text-xl text-on-tertiary-container">chat</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Compound Highlight Banner with Logo -->
+<div class="p-space-md rounded-xl bg-primary-container text-on-primary flex items-center justify-between gap-space-md shadow-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-secondary-fixed uppercase tracking-widest">Featured Compound</span>
+<h3 class="font-headline-sm text-on-primary">Need bespoke advisory?</h3>
+<p class="font-body-sm text-on-primary-container">Our Cairo private portfolio directors can curate unlisted estates.</p>
+</div>
+<img alt="AQARI Emblem" class="w-14 h-14 object-contain opacity-90 filter drop-shadow-md flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOEY6B4QzL0zoqELWy8pDxOp1kskj9kSK20CyCYegMcaBr23myB-q1EX8Jzg3MliI-zEOW9c2aq3bO5Fy9BYZ-feRMJHT82HowEJzyY6Y44c98gJUSyEmeVnwHX8TvtC8jKm_AomQP-2lySUGEC4MHkrds2yFV2SeMZwp-wwPS5xarv2_XBjHTIICuv9nr2kaLC43VskbQko8aukhm62bwm8uEE3PVE7NxQRoCrFPqR0GQ5EhQ-6_vYg"/>
+</div>
+</div>
+<!-- STATE 2: LOADING SKELETONS (Hidden by default) -->
+<div class="hidden px-margin pt-space-sm flex flex-col gap-space-lg pb-space-xl" id="loadingState">
+<div class="h-6 w-48 bg-surface-container-high rounded-full animate-pulse mb-2"></div>
+<!-- Skeleton Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col animate-pulse">
+<div class="w-full aspect-[16/10] bg-surface-container-high"></div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="h-4 w-28 bg-surface-container-high rounded"></div>
+<div class="h-6 w-3/4 bg-surface-container-high rounded"></div>
+<div class="h-8 w-1/2 bg-surface-container-high rounded"></div>
+<div class="h-12 w-full bg-surface-container-low rounded-lg"></div>
+<div class="h-11 w-full bg-surface-container-high rounded-lg mt-2"></div>
+</div>
+</div>
+<!-- Skeleton Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col animate-pulse">
+<div class="w-full aspect-[16/10] bg-surface-container-high"></div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="h-4 w-32 bg-surface-container-high rounded"></div>
+<div class="h-6 w-2/3 bg-surface-container-high rounded"></div>
+<div class="h-8 w-1/3 bg-surface-container-high rounded"></div>
+<div class="h-12 w-full bg-surface-container-low rounded-lg"></div>
+<div class="h-11 w-full bg-surface-container-high rounded-lg mt-2"></div>
+</div>
+</div>
+</div>
+<!-- STATE 3: NO RESULTS (Hidden by default) -->
+<div class="hidden px-margin py-space-xl flex flex-col items-center text-center pb-space-xl" id="noResultsState">
+<div class="w-20 h-20 rounded-full bg-surface-container-high flex items-center justify-center text-secondary mb-space-md">
+<span class="material-symbols-outlined text-4xl">travel_explore</span>
+</div>
+<h2 class="font-headline-md text-on-surface mb-space-xs">No Properties Found</h2>
+<p class="font-body-md text-outline max-w-[280px] mb-space-lg">
+      No properties matched your criteria. Try adjusting filters, lowering price limits, or broadening your search radius.
+    </p>
+<div class="flex flex-col gap-space-sm w-full max-w-[260px]">
+<button class="h-12 rounded-lg bg-primary text-on-primary font-label-lg flex items-center justify-center shadow-sm" id="resetFiltersStateBtn">
+        Clear All Filters
+      </button>
+<button class="h-12 rounded-lg bg-surface-container-low text-on-surface font-label-lg flex items-center justify-center">
+        Explore Sheikh Zayed Instead
+      </button>
+</div>
+</div>
+<!-- STATE 4: NETWORK ERROR (Hidden by default) -->
+<div class="hidden px-margin py-space-xl flex flex-col items-center text-center pb-space-xl" id="errorState">
+<div class="w-20 h-20 rounded-full bg-error-container text-error flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-4xl">wifi_off</span>
+</div>
+<h2 class="font-headline-md text-on-surface mb-space-xs">Connection Interrupted</h2>
+<p class="font-body-md text-outline max-w-[280px] mb-space-lg">
+      Unable to reach server. Please check your network connection and reload your search query.
+    </p>
+<button class="h-12 px-space-xl rounded-lg bg-primary text-on-primary font-label-lg flex items-center justify-center gap-2 shadow-sm" id="retryBtn">
+<span class="material-symbols-outlined text-lg">refresh</span>
+<span>Retry Search</span>
+</button>
+</div>
+<!-- 4. Interactive UX State Switcher Bar (Mobile Ergonomic Dock) -->
+<div class="sticky bottom-0 z-30 w-full bg-surface-container-lowest/95 backdrop-blur-md px-margin py-2.5 shadow-xl">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-outline uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">tune</span> UX State Simulator
+        </span>
+<span class="font-label-sm text-secondary font-semibold">Dev Preview</span>
+</div>
+<div class="grid grid-cols-4 gap-1 p-1 bg-surface-container rounded-lg">
+<button class="state-pill py-1.5 text-center font-label-sm rounded-md bg-surface-container-lowest text-on-surface font-semibold shadow-sm transition-all" data-switch="results">Results</button>
+<button class="state-pill py-1.5 text-center font-label-sm rounded-md text-outline hover:text-on-surface transition-all" data-switch="loading">Loading</button>
+<button class="state-pill py-1.5 text-center font-label-sm rounded-md text-outline hover:text-on-surface transition-all" data-switch="noResults">Empty</button>
+<button class="state-pill py-1.5 text-center font-label-sm rounded-md text-outline hover:text-on-surface transition-all" data-switch="error">Error</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Filter Dropdown and State Interactivity
+  const sortBtn = document.getElementById('sortDropdownBtn');
+  const sortMenu = document.getElementById('sortMenu');
+  const sortOptions = document.querySelectorAll('.sort-option');
+  const selectedSortLabel = document.getElementById('selectedSortLabel');
+  const clearBtn = document.getElementById('clearSearchBtn');
+  const searchInput = document.getElementById('searchInput');
+
+  // Toggle Sort dropdown
+  sortBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    sortMenu?.classList.toggle('hidden');
+    sortMenu?.classList.toggle('flex');
+  });
+
+  // Handle Sort Item Click
+  sortOptions.forEach(opt => {
+    opt.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const val = opt.getAttribute('data-sort');
+      if (selectedSortLabel && val) {
+        selectedSortLabel.textContent = val;
+      }
+      sortOptions.forEach(el => {
+        el.classList.remove('bg-surface-container-low');
+        const icon = el.querySelector('.material-symbols-outlined');
+        if (icon) icon.remove();
+      });
+      opt.classList.add('bg-surface-container-low');
+      const checkSpan = document.createElement('span');
+      checkSpan.className = 'material-symbols-outlined text-secondary text-base';
+      checkSpan.textContent = 'check';
+      opt.appendChild(checkSpan);
+      sortMenu?.classList.add('hidden');
+      sortMenu?.classList.remove('flex');
+    });
+  });
+
+  document.addEventListener('click', () => {
+    sortMenu?.classList.add('hidden');
+    sortMenu?.classList.remove('flex');
+  });
+
+  // Clear query button
+  clearBtn?.addEventListener('click', () => {
+    if (searchInput) {
+      searchInput.value = '';
+      searchInput.focus();
+    }
+  });
+
+  // View Switcher (List vs Grid)
+  const viewListBtn = document.getElementById('viewListBtn');
+  const viewGridBtn = document.getElementById('viewGridBtn');
+  const resultsContainer = document.getElementById('resultsState');
+
+  viewGridBtn?.addEventListener('click', () => {
+    viewGridBtn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+    viewGridBtn.classList.remove('text-outline');
+    viewListBtn?.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+    viewListBtn?.classList.add('text-outline');
+
+    if (resultsContainer) {
+      resultsContainer.classList.remove('flex-col', 'gap-space-lg');
+      resultsContainer.classList.add('grid', 'grid-cols-2', 'gap-space-sm');
+      document.querySelectorAll('.property-card').forEach(c => {
+        c.classList.add('text-xs');
+      });
+    }
+  });
+
+  viewListBtn?.addEventListener('click', () => {
+    viewListBtn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+    viewListBtn.classList.remove('text-outline');
+    viewGridBtn?.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+    viewGridBtn?.classList.add('text-outline');
+
+    if (resultsContainer) {
+      resultsContainer.classList.add('flex-col', 'gap-space-lg');
+      resultsContainer.classList.remove('grid', 'grid-cols-2', 'gap-space-sm');
+      document.querySelectorAll('.property-card').forEach(c => {
+        c.classList.remove('text-xs');
+      });
+    }
+  });
+
+  // Favorite Heart Toggle
+  document.querySelectorAll('.fav-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (icon) {
+        if (icon.style.fontVariationSettings?.includes("'FILL' 1")) {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          icon.classList.remove('text-error');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          icon.classList.add('text-error');
+        }
+      }
+    });
+  });
+
+  // UX State Switcher Simulator
+  const states = {
+    results: document.getElementById('resultsState'),
+    loading: document.getElementById('loadingState'),
+    noResults: document.getElementById('noResultsState'),
+    error: document.getElementById('errorState')
+  };
+
+  const statePills = document.querySelectorAll('.state-pill');
+  statePills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      const targetState = pill.getAttribute('data-switch');
+      
+      // Update Pills styling
+      statePills.forEach(p => {
+        p.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'font-semibold', 'shadow-sm');
+        p.classList.add('text-outline');
+      });
+      pill.classList.add('bg-surface-container-lowest', 'text-on-surface', 'font-semibold', 'shadow-sm');
+      pill.classList.remove('text-outline');
+
+      // Toggle Display
+      Object.keys(states).forEach(key => {
+        if (states[key]) {
+          if (key === targetState) {
+            states[key].classList.remove('hidden');
+          } else {
+            states[key].classList.add('hidden');
+          }
+        }
+      });
+    });
+  });
+
+  // Retry and Reset Handlers
+  document.getElementById('retryBtn')?.addEventListener('click', () => {
+    document.querySelector('[data-switch="results"]')?.click();
+  });
+  document.getElementById('resetFiltersStateBtn')?.addEventListener('click', () => {
+    document.querySelector('[data-switch="results"]')?.click();
+  });
+</script></main></body></html>

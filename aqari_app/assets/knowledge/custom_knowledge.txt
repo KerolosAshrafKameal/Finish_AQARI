@@ -1,0 +1,12 @@
+# AQARI Custom Knowledge File
+# You can add any additional FAQ answers, project launch offers, legal documents,
+# developer policies, or custom unit details below and they will automatically be
+# loaded into the AQARI AI Chatbot context.
+
+[AQARI Support & Contact Policy]
+- In-app support, viewing scheduling, and AI Assistant inquiries are handled strictly inside the AQARI application (no external WhatsApp contact links).
+- Viewing requests require choosing an available time slot and unit from the verified AQARI catalog.
+
+[FAQ - Installments & Down Payments]
+- Installments start from 10% down payment over up to 8 years on eligible New Cairo and New Capital residences (for example, Verona Heights at 168,750 EGP/month).
+- Full-cash buyers qualify for direct developer cash discounts on ready-to-move units such as Skyline Duplex Penthouse in Allegria.

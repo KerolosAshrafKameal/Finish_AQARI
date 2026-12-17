@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#584323", "background": "#fbf9f5", "error": "#ba1a1a", "surface-variant": "#e4e2de", "surface-container-high": "#eae8e4", "on-tertiary-container": "#009a6a", "tertiary-fixed": "#6ffbbe", "on-primary-fixed": "#0b1b34", "on-tertiary-fixed-variant": "#005236", "surface-bright": "#fbf9f5", "primary-fixed-dim": "#b8c7e7", "secondary-fixed": "#fedeb2", "on-secondary-container": "#78603e", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#4edea3", "on-tertiary-fixed": "#002113", "tertiary-container": "#002516", "outline": "#75777e", "inverse-surface": "#30312e", "primary": "#000616", "on-error": "#ffffff", "inverse-primary": "#b8c7e7", "secondary-container": "#fedeb2", "error-container": "#ffdad6", "surface-container-highest": "#e4e2de", "tertiary": "#000904", "secondary": "#725b38", "on-error-container": "#93000a", "surface-container": "#efeeea", "on-secondary-fixed": "#281800", "surface-tint": "#505f7b", "on-background": "#1b1c1a", "surface": "#fbf9f5", "outline-variant": "#c5c6ce", "on-primary-container": "#7887a5", "primary-container": "#0f1f38", "on-surface-variant": "#44474d", "surface-dim": "#dbdad6", "on-primary-fixed-variant": "#384762", "inverse-on-surface": "#f2f0ed", "secondary-fixed-dim": "#e0c298", "surface-container-low": "#f5f3ef", "on-surface": "#1b1c1a", "on-secondary": "#ffffff", "primary-fixed": "#d6e3ff", "on-tertiary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-xl": "2rem", "margin": "1.25rem", "gutter": "1rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "body-lg": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "headline-xl": ["Inter"], "label-lg": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "headline-md": ["Inter"], "label-sm": ["Inter"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } }</script></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] w-11 h-11 flex items-center justify-center rounded-full text-primary hover:bg-surface-container-high transition-colors -ml-space-sm" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span></button><h1 class="font-headline-sm text-headline-sm text-primary tracking-tight text-center flex-1 truncate px-space-sm">Role Selection</h1><div class="min-w-[44px] min-h-[44px] flex items-center justify-end"><img alt="AQARI Monogram" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full pb-32">
+<!-- Top Ambient Accent Line -->
+<div class="w-full h-1 bg-gradient-to-r from-secondary/20 via-secondary-container to-secondary/20"></div>
+<!-- Hero Header & Eyebrow -->
+<section class="px-margin pt-space-lg pb-space-md flex flex-col items-start">
+<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">hub</span>
+<span>AQARI Multi-Role Architecture • Unified Account</span>
+</div>
+<div class="flex items-center justify-between w-full mb-space-xs">
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+        Tailor Your AQARI Experience
+      </h2>
+<img alt="AQARI Luxury Emblem" class="w-14 h-auto object-contain shrink-0 ml-space-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB93YgUZtD4qrFOucS9sOCoA0YvPjP8tPprVUgeEKOsAgJxtAtGKLp0N9OjhNVlLUQhNM_6HCjBom9EG5Xt1lEBrxt6HSLUHxY0-d7HviGB6ZSgaozI9bLUhaWWMRjIICZ0RevCBjjEDFH6IBMvKy0j2ME3qg7TSO3bfQoq6e8VJx8uhc4CobS4TrqFSJwe3AwkQ_vwPaNTnALxLZZ4ut2AWOeQCRDvo972f3e-q5LYCGDS-XzORQZqMw"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+      Select one or more roles that fit your real estate journey. You can activate multiple roles and switch instantly anytime without logging out.
+    </p>
+<!-- Visual Progress Indicator of Setup -->
+<div class="mt-space-md w-full bg-surface-container-high rounded-full h-1.5 overflow-hidden flex">
+<div class="bg-primary w-2/3 h-full rounded-full transition-all duration-500"></div>
+<div class="bg-secondary w-1/3 h-full rounded-full opacity-60"></div>
+</div>
+<div class="flex justify-between w-full mt-1.5 text-label-sm font-label-sm text-outline">
+<span>2 of 3 Roles Configured</span>
+<span class="text-secondary font-semibold">Tri-Role Synced</span>
+</div>
+</section>
+<!-- Multi-Role Interactive Selection Cards -->
+<section class="px-margin flex flex-col gap-space-md" id="role-selection-group">
+<!-- CARD A: BUYER (PRIMARY & ACTIVE) -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-lowest shadow-md transition-all duration-300 transform active:scale-[0.99] cursor-pointer" onclick="toggleRole('buyer')">
+<div class="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm tracking-wide shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span>PRIMARY ROLE</span>
+</div>
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">villa</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary flex items-center gap-1.5">
+              Property Buyer
+              <span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</h3>
+<p class="font-label-md text-label-md text-secondary">Acquisition &amp; Curated Living</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm" id="check-buyer">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-sm mb-space-sm">
+        Find, inspect &amp; acquire luxury Egyptian properties with CBE escrow security.
+      </p>
+<!-- Key Capabilities Bullet Badges -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5 mb-space-md">
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>Discover curated developments &amp; resale listings</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>Side-by-side comparison &amp; AI automated valuation</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>1-tap VIP private viewing booking &amp; snagging</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>CBE tripartite escrow purchase &amp; milestone tracking</span>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-on-tertiary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-wider font-bold">Default Mode</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1">
+          Active • Continue as Buyer
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+</div>
+</div>
+<!-- CARD B: INVESTOR (SECONDARY & ACTIVE) -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-lowest shadow-md transition-all duration-300 transform active:scale-[0.99] cursor-pointer" onclick="toggleRole('investor')">
+<div class="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm tracking-wide shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<span>HIGH-YIELD PORTFOLIO</span>
+</div>
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary flex items-center gap-1.5">
+              Property Investor
+            </h3>
+<p class="font-label-md text-label-md text-secondary">Yield, ROI &amp; Off-Plan Allocations</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm" id="check-investor">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-sm mb-space-sm">
+        Data-driven analytics, ROI calculations, off-plan launches &amp; rental yield tracking.
+      </p>
+<!-- Key Capabilities Bullet Badges -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5 mb-space-md">
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>AI price forecasting &amp; market appreciation charts</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>Automated ROI, net yield &amp; capital gains calculator</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>Exclusive off-plan developer allocations &amp; VIP launches</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span>Unified asset ledger &amp; quarterly rental yield statements</span>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">lock_open</span>
+<span>Activated on Account</span>
+</span>
+<button class="font-label-md text-label-md text-secondary font-semibold flex items-center gap-1 hover:underline" type="button">
+          Switch to Investor View
+          <span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+<!-- CARD C: SELLER / OWNER (UNSELECTED / READY TO ACTIVATE) -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-lowest shadow-sm opacity-90 transition-all duration-300 transform active:scale-[0.99] cursor-pointer" id="card-seller" onclick="toggleRole('seller')">
+<div class="absolute -top-2.5 right-4 px-2.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm tracking-wide shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">storefront</span>
+<span>DIRECT LISTING</span>
+</div>
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-outline shadow-sm">
+<span class="material-symbols-outlined text-[28px]">real_estate_agent</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Seller &amp; Owner
+            </h3>
+<p class="font-label-md text-label-md text-outline">Direct Sale &amp; Verified Escrow</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center text-outline" id="check-seller">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-sm mb-space-sm">
+        List, price &amp; close transactions directly with qualified Egyptian &amp; Gulf buyers.
+      </p>
+<!-- Key Capabilities Bullet Badges -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5 mb-space-md">
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant shrink-0"></span>
+<span>Direct 5-step property listing with AI pricing guidance</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant shrink-0"></span>
+<span>Integrated viewing schedule &amp; private tour management</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant shrink-0"></span>
+<span>Real-time purchase offers &amp; tripartite escrow tracking</span>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant shrink-0"></span>
+<span>Regulated earnings ledger &amp; transparent Form 14 tax clearance</span>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Ready to activate (No fees)</span>
+</span>
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1">
+          + Tap to Activate
+          <span class="material-symbols-outlined text-[16px]">toggle_off</span>
+</span>
+</div>
+</div>
+</section>
+<!-- Interactive Active Role Switcher Preview Sheet -->
+<section class="mt-space-xl px-margin">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">switch_account</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Active Mode Quick-Switcher</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">In-App Drawer</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+        Switch current interface view with one tap. Changes app navigation, active filters &amp; dashboards instantly.
+      </p>
+<!-- Active Mode Pill Status -->
+<div class="p-space-sm rounded-lg bg-surface-container-low mb-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 rounded-full bg-on-tertiary-container shadow-[0_0_8px_rgba(0,154,106,0.6)] animate-ping"></div>
+<div>
+<div class="font-label-sm text-label-sm text-outline">CURRENT ACTIVE INTERFACE</div>
+<div class="font-label-lg text-label-lg text-primary">Property Buyer Mode</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-highest text-on-surface">Home Hub</span>
+</div>
+<!-- Switcher List Items -->
+<div class="flex flex-col gap-space-xs">
+<!-- Switch Item 1: Buyer -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container shadow-sm cursor-pointer transition-colors" onclick="setActiveModeView('buyer')">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">villa</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-primary font-semibold flex items-center gap-1.5">
+                Buyer Dashboard
+                <span class="text-label-sm text-[10px] font-bold px-1.5 py-0.2 rounded bg-on-tertiary-container text-on-primary uppercase">Active Now</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Curated feed, snagging &amp; escrow offers</div>
+</div>
+</div>
+<div class="w-5 h-5 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[14px]">radio_button_checked</span>
+</div>
+</div>
+<!-- Switch Item 2: Investor -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-colors" onclick="setActiveModeView('investor')">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">query_stats</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-primary font-semibold">Investor Mode</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Portfolio analysis, capital yields &amp; off-plan launch slots</div>
+</div>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[14px]">radio_button_unchecked</span>
+</div>
+</div>
+<!-- Switch Item 3: Seller -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest opacity-75 hover:opacity-100 cursor-pointer transition-all" onclick="toggleRole('seller')">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add_home_work</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-primary font-semibold flex items-center gap-1.5">
+                Seller Mode
+                <span class="text-label-sm text-[10px] px-1.5 py-0.2 rounded bg-surface-container-highest text-outline">2-min Setup</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Tap to activate listing engine for your account</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">add_circle</span>
+</div>
+</div>
+<!-- Add / Manage Link -->
+<button class="w-full mt-space-sm pt-space-sm flex items-center justify-center gap-1 text-label-md font-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">manage_accounts</span>
+<span>Account Permission &amp; Brokerage Consents</span>
+</button>
+</div>
+</section>
+<!-- Interactive Multi-Role Bottom Navigation Matrix -->
+<section class="mt-space-xl px-margin">
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-primary">Dynamic Bottom Nav Matrix</h3>
+<span class="text-label-sm font-label-sm text-secondary font-semibold">Contextual Bars</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+      See how your main app navigation bar adapts seamlessly as you transition between roles.
+    </p>
+<!-- Navigation Comparison Tabs -->
+<div class="flex bg-surface-container-high p-1 rounded-xl mb-space-md">
+<button class="flex-1 py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm transition-all text-center" id="tab-nav-buyer" onclick="switchNavPreview('buyer')" type="button">
+        Buyer Nav
+      </button>
+<button class="flex-1 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all text-center" id="tab-nav-investor" onclick="switchNavPreview('investor')" type="button">
+        Investor Nav
+      </button>
+<button class="flex-1 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all text-center" id="tab-nav-seller" onclick="switchNavPreview('seller')" type="button">
+        Seller Nav
+      </button>
+</div>
+<!-- Active Navigation Bar Display Container -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-md overflow-hidden">
+<!-- Buyer Navigation View -->
+<div class="flex items-center justify-around py-2" id="nav-preview-buyer">
+<div class="flex flex-col items-center gap-1 text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-sm text-label-sm font-bold">Explore</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">apartment</span>
+<span class="font-label-sm text-label-sm">Compounds</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+<span class="font-label-sm text-label-sm">Saved</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">smart_toy</span>
+<span class="font-label-sm text-label-sm">AI Agent</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</div>
+</div>
+<!-- Investor Navigation View (Hidden Initially) -->
+<div class="hidden flex items-center justify-around py-2" id="nav-preview-investor">
+<div class="flex flex-col items-center gap-1 text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-sm text-label-sm font-bold">ROI Hub</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">insights</span>
+<span class="font-label-sm text-label-sm">Forecasting</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">pie_chart</span>
+<span class="font-label-sm text-label-sm">Portfolio</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">notification_important</span>
+<span class="font-label-sm text-label-sm">Launches</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</div>
+</div>
+<!-- Seller Navigation View (Hidden Initially) -->
+<div class="hidden flex items-center justify-around py-2" id="nav-preview-seller">
+<div class="flex flex-col items-center gap-1 text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">store</span>
+<span class="font-label-sm text-label-sm font-bold">Listings</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">calendar_month</span>
+<span class="font-label-sm text-label-sm">Tours</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 cursor-pointer -mt-2">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[22px]">add</span>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">New</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+<span class="font-label-sm text-label-sm">Offers</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-outline cursor-pointer">
+<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm">Escrow</span>
+</div>
+</div>
+<!-- Live Contextual Subtext -->
+<div class="mt-2 pt-2 px-space-xs flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant bg-surface-container-low rounded-lg p-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">sync_alt</span>
+<span id="nav-description">Mode-specific layout: Filters, analytics &amp; tools reorganize instantly.</span>
+</div>
+<span class="text-primary font-semibold">Zero Re-login</span>
+</div>
+</div>
+</section>
+<!-- Routing & Memory Note Banner -->
+<section class="mt-space-lg px-margin">
+<div class="p-space-md rounded-xl bg-surface-container-high flex items-start gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0 mt-0.5">bookmark_check</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary font-semibold">Instant Memory &amp; Session Continuity</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+          Account Preference Saved: Last active mode (<span class="font-semibold text-primary">Buyer</span>) launches automatically on app open. Use the header icon or profile drawer anytime to pivot instantly.
+        </p>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom CTA Area -->
+<div class="fixed bottom-0 left-0 right-0 p-space-md bg-surface/90 backdrop-blur-md shadow-[0_-8px_24px_rgba(15,31,56,0.06)] z-40">
+<button class="w-full h-[52px] rounded-xl bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-primary-container active:scale-[0.99] transition-all" id="launch-button" onclick="handleLaunch()" type="button">
+<span>Save Preferences &amp; Launch Buyer Experience</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+  let activeRoles = {
+    buyer: true,
+    investor: true,
+    seller: false
+  };
+
+  let currentNavigationPreview = 'buyer';
+
+  function toggleRole(roleKey) {
+    if (roleKey === 'buyer') {
+      // Buyer is primary, notify user but keep selected
+      showMiniToast('Buyer is set as your default Primary Role');
+      return;
+    }
+
+    activeRoles[roleKey] = !activeRoles[roleKey];
+    updateRoleUI(roleKey);
+  }
+
+  function updateRoleUI(roleKey) {
+    if (roleKey === 'investor') {
+      const checkEl = document.getElementById('check-investor');
+      if (activeRoles.investor) {
+        checkEl.className = 'w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm';
+        checkEl.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span>';
+        showMiniToast('Investor Mode Activated on Account');
+      } else {
+        checkEl.className = 'w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center text-outline';
+        checkEl.innerHTML = '<span class="material-symbols-outlined text-[16px]">add</span>';
+        showMiniToast('Investor Mode Deactivated');
+      }
+    }
+
+    if (roleKey === 'seller') {
+      const card = document.getElementById('card-seller');
+      const checkEl = document.getElementById('check-seller');
+      if (activeRoles.seller) {
+        card.classList.remove('opacity-90');
+        card.classList.add('shadow-md');
+        checkEl.className = 'w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm';
+        checkEl.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span>';
+        showMiniToast('Seller Mode Ready: Form 14 Escrow Enabled');
+      } else {
+        card.classList.add('opacity-90');
+        card.classList.remove('shadow-md');
+        checkEl.className = 'w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center text-outline';
+        checkEl.innerHTML = '<span class="material-symbols-outlined text-[16px]">add</span>';
+        showMiniToast('Seller Mode Placed on Hold');
+      }
+    }
+  }
+
+  function switchNavPreview(roleKey) {
+    currentNavigationPreview = roleKey;
+    
+    // Toggle active tab styles
+    const tabs = ['buyer', 'investor', 'seller'];
+    tabs.forEach(tab => {
+      const btn = document.getElementById('tab-nav-' + tab);
+      const view = document.getElementById('nav-preview-' + tab);
+      
+      if (tab === roleKey) {
+        btn.className = 'flex-1 py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm transition-all text-center';
+        view.classList.remove('hidden');
+        view.classList.add('flex');
+      } else {
+        btn.className = 'flex-1 py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all text-center';
+        view.classList.add('hidden');
+        view.classList.remove('flex');
+      }
+    });
+
+    const desc = document.getElementById('nav-description');
+    if (roleKey === 'buyer') {
+      desc.textContent = 'Buyer Bar: Prioritizes exploration, compound masterplans & VIP snagging.';
+    } else if (roleKey === 'investor') {
+      desc.textContent = 'Investor Bar: Direct access to ROI analytics, capital forecasts & launches.';
+    } else if (roleKey === 'seller') {
+      desc.textContent = 'Seller Bar: Quick property onboarding, private viewings & escrow offers.';
+    }
+  }
+
+  function setActiveModeView(roleKey) {
+    const launchBtn = document.getElementById('launch-button');
+    if (roleKey === 'buyer') {
+      launchBtn.innerHTML = '<span>Save Preferences &amp; Launch Buyer Experience</span><span class="material-symbols-outlined text-[20px]">arrow_forward</span>';
+      showMiniToast('Default Launch Mode: Property Buyer');
+    } else if (roleKey === 'investor') {
+      launchBtn.innerHTML = '<span>Save Preferences &amp; Launch Investor Hub</span><span class="material-symbols-outlined text-[20px]">trending_up</span>';
+      showMiniToast('Default Launch Mode: Property Investor');
+    }
+  }
+
+  function handleLaunch() {
+    showMiniToast('Preferences Synced: Launching AQARI Engine...');
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 600);
+  }
+
+  function showMiniToast(message) {
+    let existing = document.getElementById('role-toast');
+    if (existing) existing.remove();
+
+    const toast = document.createElement('div');
+    toast.id = 'role-toast';
+    toast.className = 'fixed top-20 left-1/2 transform -translate-x-1/2 px-4 py-2 rounded-full bg-primary text-on-primary text-label-md font-label-md shadow-lg z-50 transition-all flex items-center gap-2';
+    toast.innerHTML = '<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span><span>' + message + '</span>';
+    document.body.appendChild(toast);
+
+    setTimeout(() => {
+      toast.style.opacity = '0';
+      setTimeout(() => toast.remove(), 300);
+    }, 2400);
+  }
+</script></main></body></html>

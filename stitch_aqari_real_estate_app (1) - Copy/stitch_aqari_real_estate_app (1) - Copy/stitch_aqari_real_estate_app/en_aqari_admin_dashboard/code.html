@@ -1,0 +1,972 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#505f7b","background":"#fbf9f5","primary-fixed":"#d6e3ff","secondary":"#725b38","surface":"#fbf9f5","on-primary-fixed-variant":"#384762","surface-dim":"#dbdad6","on-primary":"#ffffff","surface-container-low":"#f5f3ef","tertiary-fixed-dim":"#4edea3","primary-container":"#0f1f38","on-surface":"#1b1c1a","on-secondary-fixed-variant":"#584323","surface-container-highest":"#e4e2de","on-surface-variant":"#44474d","secondary-fixed-dim":"#e0c298","tertiary-fixed":"#6ffbbe","on-secondary-fixed":"#281800","on-tertiary-fixed":"#002113","on-primary-fixed":"#0b1b34","on-tertiary":"#ffffff","surface-variant":"#e4e2de","secondary-fixed":"#fedeb2","inverse-on-surface":"#f2f0ed","tertiary":"#000904","surface-bright":"#fbf9f5","primary":"#000616","on-error-container":"#93000a","on-background":"#1b1c1a","tertiary-container":"#002516","on-error":"#ffffff","on-tertiary-fixed-variant":"#005236","primary-fixed-dim":"#b8c7e7","outline-variant":"#c5c6ce","surface-container":"#efeeea","inverse-surface":"#30312e","secondary-container":"#fedeb2","on-tertiary-container":"#009a6a","error-container":"#ffdad6","inverse-primary":"#b8c7e7","surface-container-high":"#eae8e4","on-primary-container":"#7887a5","error":"#ba1a1a","surface-container-lowest":"#ffffff","on-secondary-container":"#78603e","outline":"#75777e","on-secondary":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","space-md":"1rem","space-xl":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1rem","margin":"1.25rem"},"fontFamily":{"label-lg":["Inter"],"label-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"body-sm":["Inter"],"headline-sm":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"]},"fontSize":{"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["26px",{"lineHeight":"34px","letterSpacing":"-0.015em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-low shadow-[0_1px_8px_rgba(15,31,56,0.04)] z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-20 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-secondary-fixed shadow-[0_2px_10px_rgba(15,31,56,0.06)]"><span class="material-symbols-outlined text-headline-sm">apartment</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-primary-container font-bold leading-none">AQARI</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mt-0.5">Enterprise HQ</span></div></div><span class="px-space-xs py-0.5 bg-secondary-container/60 text-on-secondary-container rounded font-label-sm text-label-sm">ADMIN</span></div><div class="px-space-md py-space-sm"><div class="px-space-sm pb-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Operations</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.08)]"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl transition-all bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.08)]" data-path="overview" href="#"><span class="material-symbols-outlined text-headline-sm">analytics</span><span class="font-label-lg text-label-lg">Overview</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="property-moderation" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-headline-sm">gavel</span><span class="font-label-lg text-label-lg">Property Moderation</span></div><span class="px-space-xs py-0.5 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm">24</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="developer-vetting" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-headline-sm">verified</span><span class="font-label-lg text-label-lg">Developer Vetting</span></div><span class="w-2 h-2 rounded-full bg-secondary"></span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="user-management" href="#"><span class="material-symbols-outlined text-headline-sm">group</span><span class="font-label-lg text-label-lg">User Directory</span></a></nav></div><div class="px-space-md py-space-sm"><div class="px-space-sm pb-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Financial Governance</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.08)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="financial-oversight" href="#"><span class="material-symbols-outlined text-headline-sm">payments</span><span class="font-label-lg text-label-lg">Transactions</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="commission-schedules" href="#"><span class="material-symbols-outlined text-headline-sm">tune</span><span class="font-label-lg text-label-lg">Commissions</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="disputes-and-escrow" href="#"><span class="material-symbols-outlined text-headline-sm">balance</span><span class="font-label-lg text-label-lg">Disputes &amp; Escrow</span></a></nav></div><div class="px-space-md py-space-sm"><div class="px-space-sm pb-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Platform Controls</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.08)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="employee-roles" href="#"><span class="material-symbols-outlined text-headline-sm">badge</span><span class="font-label-lg text-label-lg">Roles &amp; Staff</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="audit-trails" href="#"><span class="material-symbols-outlined text-headline-sm">history_edu</span><span class="font-label-lg text-label-lg">Audit Trails</span></a></nav></div></div><div class="p-space-md"><div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between"><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface font-semibold">Live Network</span><span class="font-body-sm text-body-sm text-on-surface-variant">Egypt Node 01 • Active</span></div><div class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim animate-pulse"></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline">search</span><input class="w-full h-11 pl-11 pr-space-md rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-outline text-body-md font-body-md outline-none focus:ring-2 focus:ring-secondary/30 transition-all shadow-[0_1px_3px_rgba(15,31,56,0.04)]" placeholder="Search MLS IDs, developers, investors, escrows..." type="text"></div></div><div class="flex items-center gap-space-md"><button class="relative p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-headline-sm">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></button><button class="p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-headline-sm">help</span></button><div class="h-8 w-px bg-outline-variant/30 mx-space-xs"></div><div class="flex items-center gap-space-md pl-space-xs"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Tarek El-Mansoury</span><span class="font-body-sm text-body-sm text-secondary leading-tight">Principal Admin</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(15,31,56,0.08)]" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"></div></div></header><main class="flex-1 pt-20 px-space-xl pb-space-xl bg-background"><div class="flex flex-col w-full space-y-space-lg">
+<!-- TOP EXECUTIVE SUB-BAR & SYSTEM HEALTH CONTEXT -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed-dim animate-ping"></span>
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold tracking-tight">Executive Control Center</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md bg-surface-container px-space-sm py-1 rounded-full">
+<span class="material-symbols-outlined text-body-sm text-secondary">verified_user</span>
+<span>Gateway: CBE-EG Production Sandbox</span>
+<span class="text-outline mx-1">•</span>
+<span class="text-tertiary-container font-semibold">TLS 1.3 Active</span>
+<span class="text-outline mx-1">•</span>
+<span>Uptime: 99.98%</span>
+</div>
+</div>
+<!-- Executive Action Group -->
+<div class="flex flex-wrap items-center gap-space-sm w-full xl:w-auto">
+<div class="flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-lg text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-body-md text-secondary mr-1">calendar_month</span>
+<span class="font-semibold">Period:</span>
+<span class="ml-1 text-on-surface-variant">FY2024 / Q4 (Oct 1 - Dec 31)</span>
+</div>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-dim transition-all text-label-md font-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-body-md">tune</span>
+<span>System Config</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-dim transition-all text-label-md font-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-body-md">file_download</span>
+<span>Export Audit (.CSV)</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary-container/90 transition-all text-label-md font-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-body-md">person_add</span>
+<span>+ Provision Admin/Staff</span>
+</button>
+</div>
+</div>
+<!-- 12 CRITICAL EXECUTIVE KPI METRIC TILES (BENTO GRID) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-space-sm">
+<!-- 1: Registered Users -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total Users</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">groups</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">42,850</div>
+<div class="flex items-center gap-1 text-on-tertiary-container font-label-sm text-label-sm mt-0.5">
+<span class="material-symbols-outlined text-body-sm">trending_up</span>
+<span>+18.4% MoM</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        Egypt &amp; Diaspora accounts
+      </div>
+</div>
+<!-- 2: Verified Buyers -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Verified Buyers</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">how_to_reg</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">28,410</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm mt-0.5">66.3% KYC Conversion</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        With verified funds proof
+      </div>
+</div>
+<!-- 3: Active Sellers & Devs -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Sellers &amp; Devs</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">domain</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">14,440</div>
+<div class="text-secondary font-label-sm text-label-sm mt-0.5">2,300 Tier-1 Master Devs</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        12,140 Verified Resellers
+      </div>
+</div>
+<!-- 4: Property GMV Asset Base -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total Platform GMV</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">account_balance</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">68.4B <span class="font-label-md text-label-md text-secondary">EGP</span></div>
+<div class="text-on-tertiary-container font-label-sm text-label-sm mt-0.5">+4.2B this quarter</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        8,490 registered properties
+      </div>
+</div>
+<!-- 5: Active Listings -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Active Public</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">real_estate_agent</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">6,820</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm mt-0.5">Live on Mobile &amp; Web</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        80.3% publication rate
+      </div>
+</div>
+<!-- 6: Moderation Action Needed -->
+<div class="bg-secondary-container/30 p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase tracking-wider font-bold">Pending Review</span>
+<span class="material-symbols-outlined text-headline-sm text-on-secondary-container">assignment_late</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-on-secondary-container font-bold">142</div>
+<div class="text-error font-label-sm text-label-sm mt-0.5 font-semibold">Immediate Action Required</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-secondary-container font-body-sm text-body-sm">
+        Title &amp; notary clearance
+      </div>
+</div>
+<!-- 7: Active Purchase Requests -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Active Deals</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">handshake</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">86</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm mt-0.5">Tripartite pipeline</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        In settlement workflow
+      </div>
+</div>
+<!-- 8: Pending Wire Verification -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Pending Wires</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">pending_actions</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">14</div>
+<div class="text-secondary font-label-sm text-label-sm mt-0.5 font-semibold">128.5M EGP inbound</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        Awaiting Swift MT103
+      </div>
+</div>
+<!-- 9: Completed Escrows -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Completed Deals</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">task_alt</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">412</div>
+<div class="text-on-tertiary-container font-label-sm text-label-sm mt-0.5">100% Notary Signed</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        Zero chargebacks YTD
+      </div>
+</div>
+<!-- 10: Platform Escrow Pool -->
+<div class="bg-primary-container text-on-primary p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider font-bold">Total CBE Escrow</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary-fixed">shield_lock</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-on-primary font-bold">486.2M <span class="font-label-md text-label-md text-secondary-fixed">EGP</span></div>
+<div class="text-tertiary-fixed font-label-sm text-label-sm mt-0.5">Segregated Custody Vault</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-primary-container font-body-sm text-body-sm">
+        National Bank of Egypt #CBE-88
+      </div>
+</div>
+<!-- 11: Commission Revenue -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Gross Commission</span>
+<span class="material-symbols-outlined text-headline-sm text-secondary">monetization_on</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">32.45M <span class="font-label-md text-label-md text-secondary">EGP</span></div>
+<div class="text-on-tertiary-container font-label-sm text-label-sm mt-0.5">+24.1% YoY</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+        Platform fee collected
+      </div>
+</div>
+<!-- 12: Disputes & Freezes -->
+<div class="bg-error-container/40 p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-error-container uppercase tracking-wider font-bold">Active Freezes</span>
+<span class="material-symbols-outlined text-headline-sm text-error">gavel</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg text-headline-lg text-error font-bold">4 Holds</div>
+<div class="text-on-error-container font-label-sm text-label-sm mt-0.5 font-semibold">1 Legal Discrepancy</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-on-error-container font-body-sm text-body-sm">
+        Escrow disbursement locked
+      </div>
+</div>
+</div>
+<!-- CENTRAL BANK ESCROW & FINANCIAL GOVERNANCE LIVE BAR -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between pb-space-md mb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined">assured_workload</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">CBE Segregated Escrow Clearing &amp; Disbursements</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Sandbox Account: EG88001000000000123456789 • Central Bank of Egypt Tripartite Compliance Protocol</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="px-space-sm py-1 bg-tertiary-container text-on-tertiary font-label-sm text-label-sm rounded-full flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+          Direct NBE/CIB Real-Time Bridge Connected
+        </span>
+</div>
+</div>
+<!-- Escrow Breakdown Panels -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Funds Cleared Today</span>
+<div class="font-headline-md text-headline-md text-primary font-bold mt-1">45,720,000 EGP</div>
+<div class="text-on-tertiary-container font-label-sm text-label-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-body-sm">check_circle</span>
+<span>16 Transactions Reconciled</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Pending Bank Clearing</span>
+<div class="font-headline-md text-headline-md text-secondary font-bold mt-1">18,900,000 EGP</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-body-sm">schedule</span>
+<span>3 SWIFT MT103 Awaiting Audit</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<span class="text-outline font-label-sm text-label-sm uppercase tracking-wider">Pending Payout to Developers</span>
+<div class="font-headline-md text-headline-md text-primary font-bold mt-1">112,800,000 EGP</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-body-sm">handshake</span>
+<span>18 Eligible / Handover In Progress</span>
+</div>
+</div>
+<div class="p-space-md bg-error-container/30 rounded-xl">
+<span class="text-on-error-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">Funds on Operational Freeze</span>
+<div class="font-headline-md text-headline-md text-error font-bold mt-1">33,600,000 EGP</div>
+<div class="text-on-error-container font-label-sm text-label-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-body-sm">lock</span>
+<span>4 Deals With Legal/Tax Hold</span>
+</div>
+</div>
+</div>
+</div>
+<!-- TWO COLUMN SPLIT: PROPERTY MODERATION & TRIPARTITE ESCROW MONITORING -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-space-lg">
+<!-- PROPERTY MODERATION & VETTING QUEUE -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-sm text-secondary">gavel</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Listing Moderation Queue</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Deed authentication &amp; surveyor checklist verification</div>
+</div>
+</div>
+<span class="px-space-sm py-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded-full font-bold">
+            142 In Queue
+          </span>
+</div>
+<div class="space-y-space-md">
+<!-- Item 1: Pending Notary Verification -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold rounded">#LST-9844</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Swan Lake Standalone Lake Villa</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">34,500,000 EGP</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Developer:</span> Hassan Allam</div>
+<div><span class="text-outline">Location:</span> New Cairo</div>
+<div><span class="text-outline">Submitted:</span> Dec 15, 2024</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1 font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                Pending Notary Authentication
+              </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-dim text-on-surface font-label-sm text-label-sm transition-all" type="button">Deed Docs</button>
+<button class="px-space-sm py-1 rounded bg-error-container text-on-error-container font-label-sm text-label-sm hover:opacity-90 transition-all" type="button">Reject</button>
+<button class="px-space-sm py-1 rounded bg-primary-container text-on-primary font-label-sm text-label-sm hover:opacity-90 transition-all font-semibold" type="button">Approve</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Flagged Missing Tax Form -->
+<div class="p-space-md bg-error-container/20 rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-error-container text-on-error-container font-label-sm text-label-sm font-bold rounded">#LST-9850</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Marassi Chalet C110</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">14,200,000 EGP</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Seller:</span> Private Individual</div>
+<div><span class="text-outline">Location:</span> Sidi Abdel Rahman, North Coast</div>
+<div><span class="text-outline">Submitted:</span> Dec 16, 2024</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-body-sm">warning</span>
+                Flagged: Missing Real Estate Tax Clearance (Form 14)
+              </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm" type="button">Contact Seller</button>
+<button class="px-space-sm py-1 rounded bg-error text-on-error font-label-sm text-label-sm font-semibold" type="button">Operational Hold</button>
+</div>
+</div>
+</div>
+<!-- Item 3: Approved & Active -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold rounded">#LST-9821</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Cairo Gate Penthouse P802</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">16,800,000 EGP</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Developer:</span> Emaar Misr</div>
+<div><span class="text-outline">Location:</span> Sheikh Zayed</div>
+<div><span class="text-outline">Approved:</span> Dec 12, 2024</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-body-sm">check_circle</span>
+                Public Listing Active • Verified Title Deed
+              </span>
+<button class="px-space-sm py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface" type="button">View Live Card</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm text-body-sm">Showing 3 of 142 moderation tickets</span>
+<button class="text-secondary font-label-md text-label-md hover:underline flex items-center gap-1 font-semibold" type="button">
+<span>Open Full Moderation Board</span>
+<span class="material-symbols-outlined text-body-md">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- ACTIVE PURCHASE TRANSACTIONS & ESCROW LEDGER -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-sm text-secondary">balance</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Tripartite Escrow Ledger</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Active buyer deposits, legal escrow holds &amp; release triggers</div>
+</div>
+</div>
+<span class="px-space-sm py-1 bg-primary-container text-on-primary font-label-sm text-label-sm rounded-full">
+            86 Active Escrows
+          </span>
+</div>
+<div class="space-y-space-md">
+<!-- Escrow Row 1 -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold rounded">Ref #TR-89241</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Cairo Gate Penthouse P802</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">16,800,000 EGP</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Buyer:</span> Eng. Karim El-Sayed</div>
+<div><span class="text-outline">Seller:</span> Emaar Misr</div>
+<div><span class="text-outline">Escrow:</span> 17,220,000 EGP (CIB)</div>
+<div><span class="text-outline">Officer:</span> Tarek Mansour</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm">Funds Cleared</span>
+<span class="px-space-xs py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">Disbursement Locked (Hold #HLD-102)</span>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-dim" type="button">Escrow Dossier</button>
+</div>
+</div>
+<!-- Escrow Row 2 -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold rounded">Ref #TR-89104</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Mivida Villa Type A</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">28,500,000 EGP</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Buyer:</span> Dr. Mona Zaki</div>
+<div><span class="text-outline">Seller:</span> Palm Hills</div>
+<div><span class="text-outline">Escrow:</span> Awaiting Verification</div>
+<div><span class="text-outline">Officer:</span> Salma Nader</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Swift Verification In Progress</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Contract Drafted</span>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-dim" type="button">Verify Bank Wire</button>
+</div>
+</div>
+<!-- Escrow Row 3 -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold rounded">Ref #TR-89055</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Marassi Ground Chalet</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">14,200,000 EGP</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Buyer:</span> Tamer Hosny</div>
+<div><span class="text-outline">Seller:</span> Hassan Allam</div>
+<div><span class="text-outline">Escrow:</span> 14,555,000 EGP In CBE</div>
+<div><span class="text-outline">Officer:</span> Amr Diab</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm">Funds Cleared</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Handover Notary Inspection</span>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-dim" type="button">Audit Signatures</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm text-body-sm">Showing 3 of 86 active settlements</span>
+<button class="text-secondary font-label-md text-label-md hover:underline flex items-center gap-1 font-semibold" type="button">
+<span>Open Real-Time Escrow Ledger</span>
+<span class="material-symbols-outlined text-body-md">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CONFIGURABLE COMMISSION SETTINGS MODULE -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between pb-space-md mb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined">tune</span>
+</div>
+<div>
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Platform Commission Schedules &amp; Governance</span>
+<span class="px-space-xs py-0.5 bg-tertiary-container text-on-tertiary font-label-sm text-label-sm rounded uppercase">Active Schedule</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Mandatory multisig protocol: amendments require 2 SuperAdmin cryptographic approvals</div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="text-on-surface-variant font-body-sm text-body-sm">Last Modified: Nov 14, 2023 by Dr. Sherif El-Gazzar</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Standard Buyer Commission Rule -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Standard Buyer Fee</span>
+<span class="text-secondary font-label-sm text-label-sm font-semibold">Rule #R-BUY-01</span>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">2.50%</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">of Gross Purchase Price</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-1">Default applied at Tripartite agreement generation. Adjustable range: 1.00% – 3.50%.</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>VAT Rate: Exempt / Fin-Intermediation</span>
+<button class="text-secondary hover:underline font-bold" type="button">Request Amendment</button>
+</div>
+</div>
+<!-- Standard Seller Commission Rule -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Standard Seller Fee</span>
+<span class="text-secondary font-label-sm text-label-sm font-semibold">Rule #R-SEL-01</span>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">2.50%</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Deducted from Escrow Payout</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-1">Deducted upon CBE final settlement and transfer deed signature. Default 2.50%.</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Disposition Tax Hold: 2.50% (Law 91/2005)</span>
+<button class="text-secondary hover:underline font-bold" type="button">Request Amendment</button>
+</div>
+</div>
+<!-- Master Developer Tier Rule -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Tier-1 Master Developer Volume Tier</span>
+<span class="text-secondary font-label-sm text-label-sm font-semibold">Rule #R-DEV-TIER1</span>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-secondary font-bold">1.75%</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Buyer / 1.75% Seller</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-1">Automatically applied to vetted developers with annual platform volume exceeding 100M EGP.</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Active on 8 Master Developers</span>
+<button class="text-secondary hover:underline font-bold" type="button">Manage Whitelist</button>
+</div>
+</div>
+</div>
+</div>
+<!-- USER MANAGEMENT & ROLE-BASED ACCESS CONTROL DIRECTORY -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between pb-space-md mb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined">manage_accounts</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Platform User &amp; Identity Directory</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Multi-tenant role governance, Egyptian National KYC tracking &amp; institutional accounts</div>
+</div>
+</div>
+<!-- Filter Pills -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold" type="button">All Entities (42,850)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">HNW Buyers (28.4k)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Developers (2.3k)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Closing Staff (32)</button>
+<button class="px-space-md py-1.5 rounded-full bg-error-container/50 text-on-error-container font-label-md text-label-md font-semibold" type="button">Flagged / Suspended (6)</button>
+</div>
+</div>
+<!-- User Table -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Entity / User ID</th>
+<th class="py-space-sm px-space-md">Role &amp; Classification</th>
+<th class="py-space-sm px-space-md">Contact &amp; Node</th>
+<th class="py-space-sm px-space-md">KYC &amp; Compliance Status</th>
+<th class="py-space-sm px-space-md">Volume / Deals</th>
+<th class="py-space-sm px-space-md text-right">Administrative Actions</th>
+</tr>
+</thead>
+<tbody class="text-on-surface">
+<!-- Row 1: VIP Buyer -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary-container text-secondary-fixed flex items-center justify-center font-bold text-label-md">KE</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Eng. Karim El-Sayed</span>
+<span class="text-outline font-label-sm text-label-sm">#USR-9921 • Egypt Tier-1</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container/70 text-on-secondary-container font-label-sm text-label-sm font-semibold">HNW VIP Buyer</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col text-on-surface-variant font-body-sm text-body-sm">
+<span>karim.elsayed@apexmena.com</span>
+<span class="text-outline">+20 100 892 4110</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-body-sm">verified</span>
+                Verified KYC (National ID + Proof of Funds)
+              </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md font-bold text-primary">2 Active Deals (45.3M EGP)</span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" title="View Dossier" type="button">
+<span class="material-symbols-outlined text-body-lg">folder_shared</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" title="Edit Permissions" type="button">
+<span class="material-symbols-outlined text-body-lg">key</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" title="Audit Trail" type="button">
+<span class="material-symbols-outlined text-body-lg">history</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Master Developer -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-label-md">EM</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Emaar Misr Official</span>
+<span class="text-outline font-label-sm text-label-sm">#USR-8412 • Institutional</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">Tier-1 Master Dev</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col text-on-surface-variant font-body-sm text-body-sm">
+<span>corporate@emaarmisr.com</span>
+<span class="text-outline">+20 2 3536 0000</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-body-sm">verified</span>
+                Commercial Reg #8920194
+              </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md font-bold text-primary">8 Master Compounds (1.4B EGP)</span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">folder_shared</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">key</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">history</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Private Seller -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-bold text-label-md">MZ</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Mona Zaki</span>
+<span class="text-outline font-label-sm text-label-sm">#USR-7734 • Private Seller</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Private Seller</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col text-on-surface-variant font-body-sm text-body-sm">
+<span>mona.zaki@investments.eg</span>
+<span class="text-outline">+20 122 450 1199</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-body-sm">verified</span>
+                Verified Title Deed #DEED-882
+              </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md font-bold text-primary">1 Active Listing (28.5M EGP)</span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">folder_shared</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">key</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">history</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Closing Officer Staff -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-md">TM</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Tarek Mansour</span>
+<span class="text-outline font-label-sm text-label-sm">#USR-6190 • AQARI HQ Operations</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">Senior Escrow Officer</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col text-on-surface-variant font-body-sm text-body-sm">
+<span>tarek.mansour@aqari.eg</span>
+<span class="text-outline">+20 101 223 9988</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm flex items-center gap-1 w-max">
+<span class="material-symbols-outlined text-body-sm">badge</span>
+                Internal Staff Security Cleared
+              </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md font-bold text-primary">18 Assigned Deals</span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">folder_shared</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">tune</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">history</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Suspended Broker -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-error-container text-on-error-container flex items-center justify-center font-bold text-label-md">SG</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Samir El-Gohary</span>
+<span class="text-outline font-label-sm text-label-sm">#USR-5502 • Cairo Luxury Desk</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">Broker Desk (Suspended)</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col text-on-surface-variant font-body-sm text-body-sm">
+<span>samir@cairoluxury.net</span>
+<span class="text-outline">+20 111 002 8844</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm flex items-center gap-1 w-max font-semibold">
+<span class="material-symbols-outlined text-body-sm">block</span>
+                License Expired (FRA Re-vetting)
+              </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-label-md text-label-md font-bold text-outline">0 Active Deals</span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-body-lg">folder_shared</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold" type="button">Re-vet</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-space-md pt-space-sm flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-2">
+<span>Showing 5 verified records of 42,850 total network entities</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-dim" type="button">Prev</button>
+<span class="px-space-sm py-1 font-semibold text-primary">Page 1 of 8,570</span>
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-dim" type="button">Next</button>
+</div>
+</div>
+</div>
+<!-- WORKLOAD DISTRIBUTION & DISPUTE GOVERNANCE DUAL PANEL -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-space-lg">
+<!-- STAFF WORKLOAD ALLOCATION -->
+<div class="xl:col-span-1 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-sm text-secondary">assignment_ind</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Closing Staff Workload</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Active deal capacity &amp; SLA tracking</div>
+</div>
+</div>
+<span class="text-tertiary-container font-label-sm text-label-sm font-semibold">100% On-Duty</span>
+</div>
+<div class="space-y-space-md">
+<!-- Staff 1 -->
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between">
+<div class="font-label-lg text-label-lg font-bold text-primary">Tarek Mansour</div>
+<span class="text-on-tertiary-container font-label-sm text-label-sm font-semibold">94% SLA</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Escrow &amp; Closing Desk • 18 Deals</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mt-space-sm">
+<div class="bg-primary-container h-2 rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+<!-- Staff 2 -->
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between">
+<div class="font-label-lg text-label-lg font-bold text-primary">Salma Nader</div>
+<span class="text-on-tertiary-container font-label-sm text-label-sm font-semibold">98% SLA</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Contract Legal Notary • 14 Deals</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mt-space-sm">
+<div class="bg-secondary h-2 rounded-full" style="width: 68%;"></div>
+</div>
+</div>
+<!-- Staff 3 -->
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between">
+<div class="font-label-lg text-label-lg font-bold text-primary">Amr Diab</div>
+<span class="text-on-tertiary-container font-label-sm text-label-sm font-semibold">91% SLA</span>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Field Inspection &amp; Snagging • 9 Units</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mt-space-sm">
+<div class="bg-tertiary-container h-2 rounded-full" style="width: 48%;"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-space-md w-full py-2 bg-surface-container-high hover:bg-surface-dim text-on-surface rounded-lg font-label-md text-label-md font-semibold transition-all" type="button">
+        Rebalance Desk Workload
+      </button>
+</div>
+<!-- DISPUTES & OPERATIONAL FREEZES -->
+<div class="xl:col-span-2 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-sm text-error">gavel</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Disputes &amp; Operational Freezes</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Cases with locked disbursements awaiting legal resolution</div>
+</div>
+</div>
+<span class="px-space-sm py-1 bg-error-container text-on-error-container font-label-sm text-label-sm rounded-full font-bold">
+            4 Active Freezes
+          </span>
+</div>
+<!-- Detailed Case Box -->
+<div class="p-space-md bg-error-container/20 rounded-xl space-y-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-error text-on-error font-label-sm text-label-sm font-bold rounded">DSP-2024-09</span>
+<span class="font-label-lg text-label-lg font-bold text-primary">Ref #TR-89241 • Cairo Gate Penthouse P802</span>
+</div>
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold uppercase">
+              ACTIVE ESCROW FREEZE
+            </span>
+</div>
+<div class="text-body-md text-body-md text-on-surface">
+<span class="font-bold">Dispute Cause:</span> Discrepancy identified between Seller Tax Disposition Clearance Certificate (Form 14) and the real estate tax authority database regarding previous compound utility dues (184,000 EGP).
+          </div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div><span class="text-outline">Assigned Officer:</span> Tarek Mansour (#OP-8821)</div>
+<div><span class="text-outline">Escrow Held:</span> 17,220,000 EGP (CIB)</div>
+<div><span class="text-outline">Opened:</span> Dec 14, 2024 (48h active)</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs mt-space-xs">
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-on-error-container font-semibold">
+<span class="material-symbols-outlined text-body-sm">lock_clock</span>
+<span>Seller Payout Gateway Hard-Locked</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-dim" type="button">View Tax Authority Response</button>
+<button class="px-space-sm py-1.5 rounded bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold hover:opacity-90" type="button">Upload Clearance &amp; Release</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm text-body-sm">3 additional minor title verification holds pending notary call</span>
+<button class="text-secondary font-label-md text-label-md hover:underline flex items-center gap-1 font-semibold" type="button">
+<span>View All Dispute Folders</span>
+<span class="material-symbols-outlined text-body-md">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- IMMUTABLE AUDIT TRAIL LOG -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-md mb-space-md gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-sm text-secondary">history_edu</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Cryptographic Platform Audit Trail</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">Append-only administrative operations log backed by SHA-256 state hashing</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-mono">
+          Last Chain Hash: 8f9a2e...b410
+        </span>
+</div>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Timestamp</th>
+<th class="py-space-sm px-space-md">Actor Admin</th>
+<th class="py-space-sm px-space-md">Action Executed</th>
+<th class="py-space-sm px-space-md">Entity / ID</th>
+<th class="py-space-sm px-space-md">Delta (Old → New)</th>
+<th class="py-space-sm px-space-md">SHA-256 Stamp</th>
+</tr>
+</thead>
+<tbody class="text-on-surface font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container-low/50">
+<td class="py-space-sm px-space-md text-on-surface-variant font-mono">2024-12-16 11:42:08</td>
+<td class="py-space-sm px-space-md font-semibold text-primary">Dr. Sherif El-Gazzar (#ADM-001)</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 bg-error-container text-on-error-container font-label-sm text-label-sm font-bold rounded">ESCROW_HOLD_APPLIED</span></td>
+<td class="py-space-sm px-space-md">#TR-89241 (Cairo Gate)</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Disbursement: CLEARED → FROZEN</td>
+<td class="py-space-sm px-space-md font-mono text-outline">e3b0c44298fc...</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50">
+<td class="py-space-sm px-space-md text-on-surface-variant font-mono">2024-12-16 09:15:32</td>
+<td class="py-space-sm px-space-md font-semibold text-primary">Tarek Mansour (#OP-8821)</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-bold rounded">PROPERTY_APPROVED</span></td>
+<td class="py-space-sm px-space-md">#LST-9821 (Penthouse P802)</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Status: PENDING_SURVEY → ACTIVE</td>
+<td class="py-space-sm px-space-md font-mono text-outline">9a7b112d84c1...</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50">
+<td class="py-space-sm px-space-md text-on-surface-variant font-mono">2024-12-15 17:50:11</td>
+<td class="py-space-sm px-space-md font-semibold text-primary">System Automator (CBE-Bridge)</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold rounded">WIRE_RECONCILED</span></td>
+<td class="py-space-sm px-space-md">#TR-89241 (Deposit)</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Escrow: 0.00 → 17,220,000 EGP</td>
+<td class="py-space-sm px-space-md font-mono text-outline">f7c3bc1d808e...</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div></main></div></body></html>

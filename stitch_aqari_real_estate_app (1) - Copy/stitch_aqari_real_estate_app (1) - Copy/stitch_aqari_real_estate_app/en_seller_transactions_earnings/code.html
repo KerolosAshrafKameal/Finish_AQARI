@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#e0c298", "outline-variant": "#c5c6ce", "primary-container": "#0f1f38", "on-secondary-fixed-variant": "#584323", "tertiary-fixed": "#6ffbbe", "inverse-primary": "#b8c7e7", "surface-container-highest": "#e4e2de", "surface-variant": "#e4e2de", "tertiary-container": "#002516", "primary-fixed": "#d6e3ff", "background": "#fbf9f5", "secondary": "#725b38", "error": "#ba1a1a", "on-tertiary-fixed": "#002113", "secondary-fixed": "#fedeb2", "on-error": "#ffffff", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#005236", "on-primary-fixed": "#0b1b34", "primary": "#000616", "surface-container-low": "#f5f3ef", "surface-dim": "#dbdad6", "surface-tint": "#505f7b", "secondary-container": "#fedeb2", "inverse-on-surface": "#f2f0ed", "surface-container": "#efeeea", "on-tertiary": "#ffffff", "tertiary": "#000904", "on-tertiary-container": "#009a6a", "primary-fixed-dim": "#b8c7e7", "surface-container-lowest": "#ffffff", "surface": "#fbf9f5", "inverse-surface": "#30312e", "on-secondary": "#ffffff", "on-surface-variant": "#44474d", "surface-bright": "#fbf9f5", "on-secondary-container": "#78603e", "error-container": "#ffdad6", "tertiary-fixed-dim": "#4edea3", "on-primary-container": "#7887a5", "on-error-container": "#93000a", "on-primary-fixed-variant": "#384762", "on-surface": "#1b1c1a", "on-background": "#1b1c1a", "surface-container-high": "#eae8e4", "outline": "#75777e", "on-secondary-fixed": "#281800" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.25rem", "space-md": "1rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "headline-md": ["Inter"], "headline-xl": ["Inter"], "label-lg": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Inter"], "headline-lg": ["Inter"], "body-lg": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fbf9f5;color:#1b1c1a;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center min-w-[44px]"><button aria-label="Back" class="w-11 h-11 -ml-2 rounded-full flex items-center justify-center text-primary active:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button></div><div class="flex-1 flex items-center justify-center gap-space-sm min-w-0"><div class="flex items-center space-x-1 shrink-0"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">AQARI</span><span class="text-secondary text-body-sm font-semibold tracking-wider">عقاري</span></div><span class="text-outline-variant text-body-sm">|</span><div class="flex flex-col items-start min-w-0 truncate"><h1 class="font-label-lg text-label-lg text-on-surface truncate leading-tight">Seller Earnings</h1><span class="font-body-sm text-body-sm text-on-surface-variant truncate dir-rtl leading-none">معاملات البائع ومستحقاته</span></div></div><div class="flex items-center justify-end min-w-[44px]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full pb-safe">
+<!-- Subtle Architectural Header Bar with Logo Integration -->
+<section class="px-margin pt-space-md pb-space-sm flex items-center justify-between">
+<div>
+<span class="text-secondary font-label-sm uppercase tracking-widest block">Seller Treasury &amp; Settlements</span>
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight">Transactions &amp; Earnings</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Escrow payouts &amp; Egyptian statutory deductions</p>
+</div>
+<div class="w-14 h-14 shrink-0 flex items-center justify-center">
+<img alt="AQARI Emblem" class="w-full h-full object-contain filter drop-shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8JUcznFps7isXXHWKvCwBtrQ2_bZhePf_Ndbu7_fCiYCkD2QeuvimhmvHcESMh3HHv0bFYagNXbRoJQ9kDgddwVi218mKw1baFmoAeKSt3yHoW2N7K671LJ3TTGpHOVxsZlkaC3sp8xcqUqdVlLwOackOuFmcEhqZCA7GbtNTEPfOwv4ks-65K7DtvYoC9FDO8Yyqp2sD4OmHH7n4gNXjARMwur5g47SyGztR3LiJPBtj2Nww8xxZAQ"/>
+</div>
+</section>
+<!-- Financial Overview (KPI Mosaic) -->
+<section class="px-margin pt-space-xs pb-space-md">
+<div class="bg-primary-container text-on-primary rounded-xl p-space-md shadow-md relative overflow-hidden">
+<!-- Ambient Sunlit Architectural Shimmer -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary-fixed/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-space-sm relative z-10">
+<span class="font-label-md text-label-md text-secondary-fixed tracking-wider uppercase font-semibold">Net Realized Earnings</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/15 text-primary-fixed font-label-sm text-label-sm">2 Settlements Tracked</span>
+</div>
+<div class="flex items-baseline gap-1 mb-space-md relative z-10">
+<span class="font-headline-xl text-headline-xl text-on-primary font-bold">29,450,000</span>
+<span class="font-label-lg text-label-lg text-secondary-fixed font-semibold">EGP</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm pt-space-sm border-t border-surface-container-lowest/10 relative z-10">
+<div class="bg-surface-container-lowest/5 rounded-lg p-space-sm">
+<span class="font-label-sm text-label-sm text-on-primary-container block">Gross Volume (2 Units)</span>
+<span class="font-headline-sm text-headline-sm text-on-primary font-semibold">31,000,000 <span class="text-label-sm font-normal text-outline-variant">EGP</span></span>
+</div>
+<div class="bg-surface-container-lowest/5 rounded-lg p-space-sm">
+<span class="font-label-sm text-label-sm text-on-primary-container block">Platform Fee (2.50%)</span>
+<span class="font-headline-sm text-headline-sm text-secondary-fixed font-semibold">-775,000 <span class="text-label-sm font-normal text-outline-variant">EGP</span></span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-sm mt-space-sm pt-space-xs text-body-sm relative z-10">
+<div class="flex items-center gap-1.5 text-on-primary-container">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">hourglass_top</span>
+<span>1 Active Escrow Hold</span>
+</div>
+<div class="flex items-center justify-end gap-1.5 text-on-primary-container">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+<span>1 Settled Payout</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Operational Alert Banner (Hold Warning) -->
+<section class="px-margin pb-space-md">
+<div class="bg-secondary-fixed/30 rounded-xl p-space-md flex gap-space-sm items-start shadow-sm">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary shrink-0 flex items-center justify-center mt-0.5">
+<span class="material-symbols-outlined text-[18px]">gavel</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Escrow Disbursement On Hold</h4>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary text-on-secondary uppercase">Hold #HLD-102</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">
+          Active transaction <strong class="text-on-surface">#TR-89241</strong> (Cairo Gate Penthouse) requires Real Estate Disposition Tax Clearance (Form 14) from the Egyptian Tax Authority before tripartite release.
+        </p>
+<div class="mt-2 flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span> Funds secured in CIB Tripartite Account
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- My Transactions (Searchable & Filterable List) -->
+<section class="px-margin pb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary">Transaction Registry</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Records</span>
+</div>
+<!-- Search Input -->
+<div class="relative w-full mb-space-sm">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant text-[20px]">search</span>
+<input class="w-full bg-surface-container-low rounded-lg pl-10 pr-4 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:bg-surface-container transition-colors" placeholder="Search by transaction ref, property..." type="text"/>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar pb-space-xs mb-space-md">
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm whitespace-nowrap shadow-sm">All (2)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap active:bg-surface-container-highest">In Progress (1)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap active:bg-surface-container-highest">Completed (1)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm whitespace-nowrap active:bg-surface-container-highest">On Hold (1)</button>
+</div>
+<!-- Transaction List Stack -->
+<div class="space-y-space-md">
+<!-- Transaction Card 1 (Active / On Hold) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-primary">#TR-89241</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 12, 2024</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-0.5">Cairo Gate Luxury Penthouse P802</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+              Sheikh Zayed • 285 m²
+            </p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1 font-semibold whitespace-nowrap">
+<span class="material-symbols-outlined text-[14px]">lock_clock</span> Payout On Hold
+          </span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg text-body-sm">
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Buyer Profile</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1">
+              Eng. Karim E. <span class="material-symbols-outlined text-[14px] text-tertiary-container">verified</span>
+</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Agreed Sale Price</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">16,800,000 EGP</span>
+</div>
+<div class="flex items-center justify-between py-1 text-on-surface-variant">
+<span>AQARI Commission (2.50%)</span>
+<span class="text-error font-medium">-420,000 EGP</span>
+</div>
+<div class="flex items-center justify-between py-1 text-on-surface-variant">
+<span>Disposition Tax (2.50% Form 14)</span>
+<span class="text-error font-medium">-420,000 EGP</span>
+</div>
+<div class="pt-1.5 mt-1 border-t border-surface-container-highest flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Net Seller Receivable</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">15,960,000 EGP</span>
+</div>
+</div>
+</div>
+<!-- Transaction Card 2 (Completed) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold text-primary">#TR-88992</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Nov 28, 2024</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-0.5">Swan Lake Townhouse V14</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+              New Cairo • 220 m²
+            </p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-tertiary-container font-label-sm text-label-sm flex items-center gap-1 font-semibold whitespace-nowrap">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Settled
+          </span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg text-body-sm">
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Buyer Profile</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1">
+              Dr. Youssef M. <span class="material-symbols-outlined text-[14px] text-tertiary-container">verified</span>
+</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Sale Price</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">14,200,000 EGP</span>
+</div>
+<div class="flex items-center justify-between py-1 text-on-surface-variant">
+<span>Deductions (Fee + Tax 5.0%)</span>
+<span class="text-error font-medium">-710,000 EGP</span>
+</div>
+<div class="pt-1.5 mt-1 border-t border-surface-container-highest flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Disbursed to CIB Account</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">13,490,000 EGP</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Transaction Deep-Dive (#TR-89241) -->
+<section class="px-margin pb-space-lg">
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Escrow Verification Audit</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Pending Release #TR-89241</h3>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-semibold">Ineligible</span>
+</div>
+<!-- Property Mini Bar -->
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-sm rounded-lg mb-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[24px]">apartment</span>
+</div>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold truncate">Cairo Gate Luxury Penthouse (P802)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ref #LST-9821 • Agreed 16,800,000 EGP</p>
+</div>
+</div>
+<!-- Strict Verification Rules Checklist -->
+<div class="space-y-space-xs mb-space-md">
+<h4 class="font-label-sm text-label-sm uppercase tracking-wide text-on-surface-variant font-bold mb-1">Central Bank Release Pre-requisites</h4>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex items-start gap-2">
+<span class="material-symbols-outlined text-on-tertiary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Buyer Tripartite Escrow Deposit Verified</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">17,220,000 EGP confirmed by Closing Officer Tarek M. (Dec 14)</p>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex items-start gap-2">
+<span class="material-symbols-outlined text-on-tertiary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Bilingual Sales Agreement Notarized</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dual digital certificate signoffs recorded (Dec 15)</p>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-error-container/40 flex items-start gap-2">
+<span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">cancel</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-error font-semibold">Statutory Real Estate Tax Hold (2.50%)</p>
+<p class="font-body-sm text-body-sm text-on-surface">Action required: Upload Form 14 receipt or sign automated withhold consent.</p>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex items-start gap-2 opacity-80">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">schedule</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Property Walkthrough Handover Protocol</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Scheduled with AQARI Field Engineer on Dec 18, 2024</p>
+</div>
+</div>
+</div>
+<!-- Tripartite Escrow Notice -->
+<div class="p-space-sm bg-surface-container-lowest rounded-lg border-l-2 border-secondary">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong>Tripartite Escrow Protocol:</strong> Payout releases are governed under Egyptian Central Bank provisions. Seller self-authorization is void; disbursements require verified clearance by an appointed AQARI closing officer following tax receipt submission.
+        </p>
+</div>
+</div>
+</section>
+<!-- Interactive Transaction Timeline (10 Stages) -->
+<section class="px-margin pb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary">10-Stage Settlement Track</h3>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Stage 7 of 10</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="space-y-space-md relative before:absolute before:left-3.5 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-highest">
+<!-- Stage 1 -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">1. Purchase Request Created</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 12</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Formal VIP binding offer accepted.</p>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">2. Buyer Payment Initiated</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 13</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Wire transfer logged via CIB portal.</p>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">3. Bank Receipt Verified</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 14</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Escrow receipt signed by Officer Tarek M.</p>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">4. Contract Legal Review</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 15</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bilingual deed validated by notary board.</p>
+</div>
+</div>
+<!-- Stage 5 & 6 -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">5 &amp; 6. Dual Contract Execution</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 15</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Buyer &amp; Seller authenticated cryptographic signatures.</p>
+</div>
+</div>
+<!-- Stage 7 (Current Hold) -->
+<div class="flex items-start gap-space-sm relative">
+<span class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 z-10 text-[14px] ring-4 ring-secondary-container">
+<span class="material-symbols-outlined text-[16px]">priority_high</span>
+</span>
+<div class="flex-1 bg-secondary-fixed/20 p-2 rounded-lg">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-bold">7. Operational Tax Clearance</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">Hold Applied</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Awaiting ETA Form 14 receipt from seller or tax deduction authorization.</p>
+</div>
+</div>
+<!-- Stage 8 -->
+<div class="flex items-start gap-space-sm relative opacity-60">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">domain_verification</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">8. Property Walkthrough</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dec 18</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Physical keys handover &amp; checklist signoff.</p>
+</div>
+</div>
+<!-- Stage 9 & 10 -->
+<div class="flex items-start gap-space-sm relative opacity-40">
+<span class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0 z-10 text-[14px]">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">9 &amp; 10. Escrow Payout &amp; Closure</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pending</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Swift automated release of 15,960,000 EGP to IBAN.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Audit Strip & Alerts -->
+<section class="px-margin pb-space-lg">
+<div class="space-y-space-xs">
+<div class="p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">account_balance</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Central Bank Escrow Reference</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">CIB Tripartite Account: <span class="font-mono text-primary font-medium">EG12-0010-0982-4100-AQARI</span></p>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex items-start gap-2.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[20px] shrink-0 mt-0.5">verified_user</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Assigned Closing Officer</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tarek Mansour (Senior Escrow Specialist, Cairo HQ)</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Action & Resolution Buttons -->
+<section class="px-margin pb-space-xl space-y-space-sm">
+<button class="w-full h-[52px] bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 active:bg-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">upload_file</span>
+<span>Upload Tax Clearance (Form 14)</span>
+</button>
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="h-[48px] bg-surface-container-low text-primary rounded-xl font-label-md text-label-md flex items-center justify-center gap-1.5 active:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Contact Escrow</span>
+</button>
+<button class="h-[48px] bg-surface-container-low text-error rounded-xl font-label-md text-label-md flex items-center justify-center gap-1.5 active:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">report_problem</span>
+<span>Dispute Inquiry</span>
+</button>
+</div>
+<div class="text-center pt-space-xs">
+<a class="font-label-sm text-label-sm text-secondary font-semibold hover:underline" href="#tickets">
+        View Active Support Tickets (1 Active In Review) →
+      </a>
+</div>
+</section>
+</div></main></body></html>

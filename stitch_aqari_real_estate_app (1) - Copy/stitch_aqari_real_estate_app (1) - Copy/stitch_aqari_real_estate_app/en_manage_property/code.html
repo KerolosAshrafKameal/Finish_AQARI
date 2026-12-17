@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#505f7b", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "primary-container": "#0f1f38", "surface-variant": "#e4e2de", "surface-container-highest": "#e4e2de", "secondary-fixed": "#fedeb2", "on-background": "#1b1c1a", "inverse-on-surface": "#f2f0ed", "secondary-container": "#fedeb2", "primary-fixed": "#d6e3ff", "secondary-fixed-dim": "#e0c298", "background": "#fbf9f5", "surface": "#fbf9f5", "surface-container-low": "#f5f3ef", "on-tertiary": "#ffffff", "on-primary-container": "#7887a5", "tertiary": "#000904", "on-secondary-fixed-variant": "#584323", "on-surface-variant": "#44474d", "error": "#ba1a1a", "on-primary-fixed-variant": "#384762", "tertiary-fixed-dim": "#4edea3", "on-secondary-container": "#78603e", "on-tertiary-container": "#009a6a", "on-tertiary-fixed-variant": "#005236", "secondary": "#725b38", "on-error": "#ffffff", "surface-container-high": "#eae8e4", "inverse-primary": "#b8c7e7", "surface-bright": "#fbf9f5", "tertiary-container": "#002516", "on-secondary": "#ffffff", "surface-dim": "#dbdad6", "on-surface": "#1b1c1a", "primary": "#000616", "outline": "#75777e", "inverse-surface": "#30312e", "on-secondary-fixed": "#281800", "tertiary-fixed": "#6ffbbe", "surface-container": "#efeeea", "on-primary": "#ffffff", "on-tertiary-fixed": "#002113", "primary-fixed-dim": "#b8c7e7", "on-primary-fixed": "#0b1b34", "outline-variant": "#c5c6ce", "error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter": "1rem", "space-md": "1rem", "margin": "1.25rem", "space-lg": "1.5rem", "space-xl": "2rem" }, "fontFamily": { "label-lg": ["Inter"], "headline-md": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "headline-sm": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "body-md": ["Inter"], "headline-lg": ["Inter"], "headline-xl": ["Inter"] }, "fontSize": { "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #fbf9f5; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Back" class="w-11 h-11 -ml-space-xs flex items-center justify-center text-on-surface rounded-full active:bg-surface-variant/40 transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px] rtl:rotate-180">arrow_back</span></button><div class="flex items-center gap-space-xs"><h1 class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">En   Manage Property</h1></div></div><div class="flex items-center gap-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/><button aria-label="More options" class="w-11 h-11 -mr-space-xs flex items-center justify-center text-on-surface rounded-full active:bg-surface-variant/40 transition-colors" type="button"><span class="material-symbols-outlined text-[24px]">more_vert</span></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 px-margin bg-surface"><div class="flex flex-col w-full pb-8">
+<!-- Brand Watermark & Quick Status Indicator -->
+<div class="flex items-center justify-between pb-space-sm">
+<img alt="AQARI" class="h-6 w-auto object-contain opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmjWDym_xhfSSCVU1fawat9Ja8Sf4dwY0lMNiVZ9Y6wCndDOSYBA_jr3FVTcM7uVHRUqPc2fzxkq_5iMCuJPZ_WIw3HNDI84Jh9Y1__76q4jIZ8y03hUs86HHDhxdDUrZth2Zi8aeE-3qgxa4DK18L3Cw2eRkMopjUvnlBM-XRfsI472g2pR_ciuU0AtOTahruoJwrWTqEYVMov12HCVpFcoIV6VDWDlJ-q3VBAq1y-fial6LCVq8J-A"/>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span>
+      Listing ID: #AQR-8492
+    </div>
+</div>
+<!-- Local Sync Notice / Dismissible Banner -->
+<div class="mt-space-xs mb-space-md p-space-sm rounded-xl bg-secondary-container/40 flex items-start gap-space-sm shadow-sm transition-all duration-300" id="syncBanner">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">cloud_sync</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-secondary-container">Draft Sync Active</p>
+<p class="font-body-sm text-body-sm text-on-secondary-variant mt-0.5">Recent modifications are cached safely on this device.</p>
+</div>
+<button class="text-on-secondary-variant p-1 -mr-1" onclick="document.getElementById('syncBanner').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Property Hero & High-Level Overview Card -->
+<div class="relative w-full rounded-2xl bg-surface-container-lowest p-space-md shadow-sm overflow-hidden mb-space-md">
+<!-- Cover Image Frame with Badges -->
+<div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden shadow-inner bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Bespoke luxury multi-story modern residential townhouse in Swan Lake New Cairo Egypt at serene golden sunset with illuminated floor-to-ceiling glass balconies lush landscaping and private pool warm ivory and architectural stone aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6X7X7u6Yn-Dz-EjPz4lQDUP2SHRrESHJMu0PDZwBM8D6npgBzy1nYWZTr0xM86Mg_6voxibViB2ysSHkvkFH34HuEzlWBZLIh1WLvPf43NlFv7E7npxjIGx4pXgD62tq4oLv945HPfW9yH10LZ0SowM0aoHE0CWRHiGgPg1sNsXdSm51A83G-FRmIHxzM3uiYl642O_TZtXUwqNXKA_0ELa7HQ4TH-9Zlp7P8hDBG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-black/20"></div>
+<!-- Top Badges -->
+<div class="absolute top-space-sm left-space-sm right-space-sm flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-md text-label-md text-on-tertiary-container shadow-sm">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+          Active / Published
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-primary-container/85 backdrop-blur-md font-label-sm text-label-sm text-surface-container-lowest">
+          Townhouse • Sale
+        </span>
+</div>
+<!-- Bottom Overlay Property Details -->
+<div class="absolute bottom-space-sm left-space-sm right-space-sm text-surface-container-lowest">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-secondary-fixed opacity-95">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+          Swan Lake, Fifth Settlement
+        </div>
+<h2 class="font-headline-sm text-headline-sm text-surface-container-lowest font-semibold truncate mt-0.5">
+          Modern Lakeview Townhouse
+        </h2>
+</div>
+</div>
+<!-- Pricing and Spec Badges -->
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Asking Price</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-primary-container tracking-tight">16,500,000</span>
+<span class="font-label-lg text-label-lg text-secondary font-semibold">EGP</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-space-xs overflow-x-auto text-on-surface-variant text-body-sm font-body-sm">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface shrink-0">
+          340 m²
+        </span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface shrink-0">
+          4 Bedrooms
+        </span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface shrink-0">
+          4 Bathrooms
+        </span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface shrink-0">
+          Lakefront
+        </span>
+</div>
+</div>
+</div>
+<!-- Quick Action Matrix (4 Touch Points) -->
+<div class="grid grid-cols-4 gap-2 mb-space-lg">
+<button class="flex flex-col items-center justify-center p-2.5 rounded-xl bg-surface-container-lowest shadow-sm active:bg-surface-container transition-colors text-center" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-1 text-primary-container">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Details</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2.5 rounded-xl bg-surface-container-lowest shadow-sm active:bg-surface-container transition-colors text-center" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-1 text-primary-container">
+<span class="material-symbols-outlined text-[20px]">add_a_photo</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Photos</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2.5 rounded-xl bg-surface-container-lowest shadow-sm active:bg-surface-container transition-colors text-center" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-1 text-primary-container">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Price</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2.5 rounded-xl bg-surface-container-lowest shadow-sm active:bg-surface-container transition-colors text-center" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center mb-1 text-secondary">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Preview</span>
+</button>
+</div>
+<!-- Availability & Inquiries Interactive Control -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">toggle_on</span>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold">Listing Availability</h3>
+</div>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="availabilityToggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+      Control whether this property is actively visible to buyers and accepting verified inquiries.
+    </p>
+<div class="mt-space-sm p-space-sm rounded-xl bg-surface-container-low flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">info</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-normal">
+        Availability toggle does not revoke legal ownership or verified deed status.
+      </span>
+</div>
+</div>
+<!-- Section 1: Basic Information -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">apartment</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Basic Information</h4>
+</div>
+<button class="px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-primary-container active:bg-surface-variant transition-colors" type="button">
+        Edit
+      </button>
+</div>
+<div class="space-y-space-xs pt-space-xs">
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Listing Title</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Modern Lakeview Townhouse</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Type &amp; Usage</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Townhouse • Residential</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Compound</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Swan Lake Residence</span>
+</div>
+<div class="pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant block mb-1">Description</span>
+<p class="font-body-sm text-body-sm text-on-surface bg-surface-container-low p-2.5 rounded-lg line-clamp-2 leading-relaxed">
+          Bespoke luxury lakefront townhouse with Italian marble finishes, expansive private landscaped garden, floor-to-ceiling panoramic glass, and integrated smart living systems.
+        </p>
+</div>
+</div>
+</div>
+<!-- Section 2: Location Details -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Location Details</h4>
+</div>
+<button class="px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-primary-container active:bg-surface-variant transition-colors" type="button">
+        Edit
+      </button>
+</div>
+<div class="space-y-space-xs">
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">City &amp; Area</span>
+<span class="font-label-md text-label-md text-on-surface">New Cairo • 5th Settlement</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Address Line</span>
+<span class="font-label-md text-label-md text-on-surface">Lake View Avenue, Block 12B</span>
+</div>
+<!-- Mini Location Map Tag -->
+<div class="mt-space-xs relative w-full h-24 rounded-xl overflow-hidden bg-surface-container" data-location="Swan Lake New Cairo Egypt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoDWmt3hm_5Zd0Tz7xxYcjS1nd6NtzZdo3x1kiNnW6B9Kmf4-nIpzhd-gUys12HadduwpfMjs9o9tOc7sMF_rXlMLRbEPjrwh-T9N5xRdQs3LkJtufpxKQw3sUmnTP0Gg0OXW1JritaKEyZ8CAGtu09WcWndNn8I47cJKCJqRvm7T-LDTvi5PZFjEkjA6e4OXTUy_3-W3ZpD6t1P2xZIGl86PwntJO9SBHY53k4p1j'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[0.5px] flex items-center justify-center">
+<div class="px-3 py-1.5 rounded-full bg-surface-container-lowest/95 shadow-md flex items-center gap-1.5 font-label-md text-label-md text-primary-container">
+<span class="material-symbols-outlined text-secondary text-[16px]">location_on</span>
+            Verified Geolocation
+          </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Specifications & Amenities -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Specifications</h4>
+</div>
+<button class="px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-primary-container active:bg-surface-variant transition-colors" type="button">
+        Edit
+      </button>
+</div>
+<div class="grid grid-cols-2 gap-2 mb-space-sm">
+<div class="p-2.5 rounded-xl bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Built-up Area</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">340 m²</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Finishing Status</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Ultra Super Lux</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Bedrooms / Baths</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">4 Beds / 4 Baths</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Furnishing Level</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Semi-Furnished</span>
+</div>
+</div>
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mb-1.5">Selected Amenities</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">Private Garden</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">Lake View</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">2 Covered Parking</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">24/7 Security</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">Smart Automation</span>
+</div>
+</div>
+</div>
+<!-- Section 4: Property Photos & Media Gallery -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">photo_library</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Media &amp; Gallery</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 High-Res Photos</span>
+</div>
+</div>
+<button class="px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-primary-container active:bg-surface-variant transition-colors" type="button">
+        Manage
+      </button>
+</div>
+<!-- Thumbnails Strip -->
+<div class="grid grid-cols-4 gap-2 pt-1">
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-end modern luxury architectural exterior front elevation with expansive lake view at sunset, modern warm limestone architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZl78lQkfuW7jZ6a_SVBODxFzm8PVnuESKMA0AORXJKFNhEb40-wTHrkEoOA67lC2OviFGEr-UFY_qL5944w-XULQ9W9iSxmexo2_Ku37gUnhx9z2_FVlCb7xxCTlwyoEJVJkV0tZglXWvUjtKCZh3Bjzx27e97n2eMUjkMqDpZJPod2oWRXTFx_fkhmIF7hsbBxe55JYrha6tgLL_s_aNOK8ord-g0M-BeJUcVLen"/>
+<span class="absolute bottom-1 left-1 right-1 px-1 py-0.5 rounded bg-primary-container/90 text-[9px] font-label-sm text-surface-container-lowest text-center">
+          Cover
+        </span>
+</div>
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Spacious luxury contemporary living room interior with double height ceiling, Italian marble floors and panoramic glass facing private pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0ip-AOpyz7CImCMc6toD6TdGEyS06RRnvb9C8axpphuZwGSsPdmrSRcR3Qg0x6-gLPsDQpiOUfXDGYEmFtkR-svBGQln7a33njSijeVkCG5xKZIK_Wv45nj9DxtPEHcNJNq39oqteBw7i3kOUnG9GWhFHxQz3yS-ikV4w2CndERMhpBPLkoOerG4ZZu2AiWZGFggkuG0udaT0On7KEQHz4LGjV3yG06NlXZ3Q7aJ-"/>
+</div>
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Luxury master bedroom suite with neutral modern minimalist furniture, soft ambient lighting and private lake view balcony terrace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI-e0Xc2cB0poLBPJSI6IRmttdbNwvQYYhG2i_m53290jbluETde1nVytSDvIcbtteitu8wawxp9qKypAuNwiJ-qI5q3QGT53bwjxqvvYyrrkl8o2xz00dXj2ZAENtFLTUd-k0fZld3J4C6uO-onf0f3kx0ve0Hk8pT7eoeob3RD5s3zLKF6uA8rUd2xnwlPymdsV2r1doqRnYe2A5Ymfm7Ur4x76-nMCUI1XvQtd8"/>
+</div>
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container flex items-center justify-center bg-surface-container-high text-primary-container">
+<img class="w-full h-full object-cover" data-alt="Modern designer kitchen with waterfall island breakfast bar, integrated state of the art appliances and warm oak cabinetry" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP-vUHYE6FzpgrXHXyj3erwsRiWQO1ioK1JC2W032VH88f_zq8EfyeiZkswdPyem6Q-8xN5ZwdCxrbobb435CZA_8c1iCyZwtrisYX2m3i3mGInM6OhfVYqa0HkO4Xsr8HFKCyE7m7zQhMT86wbRv1AEciFmOk7AQRprv0ZQd50HMe-OyYX_R0jBvb8xI8nv4DL6VHZsdY5QZp6Rf2sZkSTvT_DiCWrZPaq-CEEGn1"/>
+</div>
+</div>
+</div>
+<!-- Section 5: Price & Payment Details -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">account_balance_wallet</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Price &amp; Payment</h4>
+</div>
+<button class="px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-primary-container active:bg-surface-variant transition-colors" type="button">
+        Edit
+      </button>
+</div>
+<div class="space-y-space-xs">
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Base Price</span>
+<span class="font-label-md text-label-md text-primary-container font-semibold">16,500,000 EGP</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Payment Mode</span>
+<span class="font-label-md text-label-md text-on-surface">Cash or Installments</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Down Payment</span>
+<span class="font-label-md text-label-md text-on-surface">3,500,000 EGP (21%)</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Installment Plan</span>
+<span class="font-label-md text-label-md text-on-surface">Equal quarterly over 4 Years</span>
+</div>
+</div>
+</div>
+<!-- Subtle Success Notification Toast (Interactive Feedback) -->
+<div class="fixed top-20 inset-x-margin z-50 transform -translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="saveToast">
+<div class="bg-primary-container text-surface-container-lowest p-space-sm rounded-xl shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">check_circle</span>
+<span class="font-label-md text-label-md">Listing configurations updated.</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-primary-container">Synced</span>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for listing availability toggle & toast simulation
+  document.getElementById('availabilityToggle')?.addEventListener('change', function(e) {
+    const toast = document.getElementById('saveToast');
+    if (toast) {
+      toast.classList.remove('-translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.add('-translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2600);
+    }
+  });
+</script></main><aside class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_24px_rgba(15,31,56,0.06)]"><div class="px-margin py-space-sm flex items-center gap-space-md"><button class="flex-1 h-[52px] px-space-md rounded-xl font-label-lg text-label-lg text-on-surface-variant bg-transparent active:bg-surface-variant/50 transition-colors" type="button">Cancel</button><button class="flex-[2] h-[52px] px-space-md rounded-xl font-label-lg text-label-lg text-on-primary bg-primary-container shadow-[0_4px_14px_rgba(15,31,56,0.18)] active:opacity-95 transition-all" type="button">Save Changes</button></div></aside></body></html>

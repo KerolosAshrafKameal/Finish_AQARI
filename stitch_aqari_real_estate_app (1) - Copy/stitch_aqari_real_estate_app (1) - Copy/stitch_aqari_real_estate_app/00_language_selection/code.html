@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>00 — Language Selection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F1F38',
+              deep: '#091322',
+              light: '#1B2E4D'
+            },
+            ivory: {
+              DEFAULT: '#FBF9F5',
+              soft: '#F4EFE6',
+              muted: '#ECE5D8'
+            },
+            gold: {
+              DEFAULT: '#C5A880',
+              light: '#DFCCA8',
+              dark: '#9E8056'
+            },
+            charcoal: '#1A1A1A',
+            slateCustom: '#64748B'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            arabic: ['Cairo', 'sans-serif'],
+            serif: ['Playfair Display', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FBF9F5;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    .arabic-font {
+      font-family: 'Cairo', sans-serif;
+    }
+    .lang-card {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .lang-card.active {
+      border-color: #C5A880;
+      background-color: #FFFFFF;
+      box-shadow: 0 12px 28px -6px rgba(15, 31, 56, 0.08), 0 4px 12px rgba(197, 168, 128, 0.15);
+    }
+    .lang-card.inactive {
+      border-color: rgba(220, 215, 204, 0.7);
+      background-color: rgba(255, 255, 255, 0.65);
+    }
+    .lang-card.inactive:hover {
+      border-color: rgba(197, 168, 128, 0.5);
+      background-color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 max-w-md mx-auto text-charcoal relative overflow-x-hidden antialiased">
+  
+  <!-- Subtle Ambient Architectural Lines Background (Decorative & Transparent) -->
+  <div class="absolute inset-0 pointer-events-none opacity-40 overflow-hidden" aria-hidden="true">
+    <div class="absolute -top-32 -right-32 w-80 h-80 rounded-full bg-gold/10 blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-navy/5 blur-3xl"></div>
+  </div>
+
+  <!-- Top Status bar placeholder for mobile feel -->
+  <div class="w-full flex items-center justify-between pt-1 pb-4 text-xs font-semibold text-slateCustom/80 z-10">
+    <span>9:41</span>
+    <div class="flex items-center space-x-1.5">
+      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.23 19.98 10.58 20.5 12 20.5c4.97 0 9-4.03 9-9s-4.03-9-9-9z"/></svg>
+      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98C20.93 5.9 16.69 4 12 4z"/></svg>
+      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M17 4h-3V2h-4v2H7c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>
+    </div>
+  </div>
+
+  <!-- Main Hero & Branding Section -->
+  <main class="flex-1 flex flex-col justify-center items-center text-center z-10 my-auto py-4">
+    
+    <!-- Official AQARI Logo Container (Zero artificial backgrounds, zero borders, purely transparent) -->
+    <div class="w-full max-w-[210px] h-[130px] flex items-center justify-center mb-6">
+      <img 
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSlp2sL5YbY9wnpmww0qVodN6NManzFH6RdY4Oj8uaBHUhDAd-J515rUBa6PmZaT9O7Mdazd2HtKbwU08UJBU94vbw6v7yOkqzjAhtDeaF2UDAVqSClhh88tYXFmVziwVfaUzwq0ryFiym-kNnGcQE6KUjz4oMlT2IRaTskC811va4bk_VCBauPSdy17SEciQbBYhdbqIyEuGe4EnQd5g6OWE3pwK2Yu18GUjEFxeKZ5LUlteXlbff2g" 
+        alt="AQARI Logo" 
+        class="w-full h-full object-contain filter drop-shadow-sm transition-transform duration-500 hover:scale-105"
+      />
+    </div>
+
+    <!-- Dual Welcome Headlines -->
+    <div class="space-y-1 mb-3">
+      <h1 class="text-2xl font-bold tracking-tight text-navy">
+        Welcome to AQARI
+      </h1>
+      <h2 class="text-xl font-bold text-navy arabic-font" dir="rtl">
+        مرحباً بك في عقاري
+      </h2>
+    </div>
+
+    <!-- Elegant Gold Divider Accent -->
+    <div class="flex items-center justify-center space-x-2 my-2 w-full max-w-[120px]">
+      <span class="h-[1px] w-full bg-gradient-to-r from-transparent to-gold"></span>
+      <span class="w-1.5 h-1.5 rotate-45 bg-gold rounded-xs"></span>
+      <span class="h-[1px] w-full bg-gradient-to-l from-transparent to-gold"></span>
+    </div>
+
+    <!-- Dual Taglines -->
+    <div class="space-y-1.5 mt-2 px-3 text-slateCustom text-xs sm:text-sm leading-relaxed max-w-xs">
+      <p class="font-normal">
+        Discover properties and make smarter real estate decisions.
+      </p>
+      <p class="arabic-font text-slateCustom/90 text-xs sm:text-[13px]" dir="rtl">
+        اكتشف العقارات واتخذ قرارات عقارية أكثر ذكاءً.
+      </p>
+    </div>
+
+    <!-- Section Header: Choose Language -->
+    <div class="mt-8 mb-4 w-full">
+      <div class="flex items-center justify-center space-x-2 text-[11px] font-semibold tracking-wider uppercase text-gold-dark">
+        <span>Choose Your Preferred Language</span>
+      </div>
+      <div class="text-[12px] font-medium text-slateCustom/90 arabic-font mt-0.5" dir="rtl">
+        اختر لغتك المفضلة
+      </div>
+    </div>
+
+    <!-- Language Selection Cards -->
+    <div class="w-full space-y-3.5 max-w-sm" id="lang-selector">
+      
+      <!-- Option 1: English (Selected by default) -->
+      <button 
+        type="button"
+        id="btn-en"
+        onclick="selectLanguage('en')"
+        class="lang-card active w-full p-4 rounded-2xl border-2 flex items-center justify-between text-left cursor-pointer group"
+      >
+        <div class="flex items-center space-x-3.5">
+          <div class="w-10 h-10 rounded-full bg-ivory-soft flex items-center justify-center text-xl shadow-inner border border-gold/20 flex-shrink-0">
+            🇬🇧
+          </div>
+          <div>
+            <div class="flex items-baseline space-x-2">
+              <span class="text-base font-semibold text-navy">English</span>
+              <span class="text-[11px] font-medium text-gold-dark bg-gold/15 px-2 py-0.5 rounded-full">Default</span>
+            </div>
+            <p class="text-xs text-slateCustom">Left-to-Right interface (LTR)</p>
+          </div>
+        </div>
+
+        <!-- Custom Radio Indicator -->
+        <div class="radio-indicator w-6 h-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold text-white flex-shrink-0">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+      </button>
+
+      <!-- Option 2: Arabic -->
+      <button 
+        type="button"
+        id="btn-ar"
+        onclick="selectLanguage('ar')"
+        class="lang-card inactive w-full p-4 rounded-2xl border-2 flex items-center justify-between text-left cursor-pointer group"
+      >
+        <div class="flex items-center space-x-3.5">
+          <div class="w-10 h-10 rounded-full bg-ivory-soft flex items-center justify-center text-xl shadow-inner border border-gold/20 flex-shrink-0">
+            🇪🇬
+          </div>
+          <div>
+            <div class="flex items-baseline space-x-2">
+              <span class="text-base font-bold text-navy arabic-font">العربية</span>
+              <span class="text-[11px] font-medium text-slateCustom/80 bg-slateCustom/10 px-2 py-0.5 rounded-full arabic-font">مصر</span>
+            </div>
+            <p class="text-xs text-slateCustom arabic-font" dir="rtl">واجهة من اليمين إلى اليسار (RTL)</p>
+          </div>
+        </div>
+
+        <!-- Custom Radio Indicator -->
+        <div class="radio-indicator w-6 h-6 rounded-full border-2 border-slateCustom/30 flex items-center justify-center bg-transparent flex-shrink-0">
+          <div class="w-2.5 h-2.5 rounded-full bg-transparent"></div>
+        </div>
+      </button>
+
+    </div>
+  </main>
+
+  <!-- Bottom Action Footer -->
+  <footer class="w-full pt-4 pb-2 z-10">
+    <button 
+      id="continue-button"
+      onclick="handleContinue()"
+      class="w-full py-4 px-6 rounded-2xl bg-navy hover:bg-navy-light text-white font-medium text-base shadow-lg shadow-navy/20 active:scale-[0.99] transition-all flex items-center justify-center space-x-2 group cursor-pointer border border-navy-light"
+    >
+      <span id="btn-text-en" class="font-semibold tracking-wide">Continue</span>
+      <span class="text-gold/80 text-sm font-normal">/</span>
+      <span id="btn-text-ar" class="arabic-font font-bold text-[15px]" dir="rtl">متابعة</span>
+      <svg id="cta-arrow" class="w-5 h-5 ml-1 text-gold group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+      </svg>
+    </footer>
+
+    <!-- Informational Note regarding Settings -->
+    <div class="mt-3 text-center">
+      <p class="text-[11px] text-slateCustom/80 flex items-center justify-center space-x-1">
+        <svg class="w-3.5 h-3.5 text-gold-dark inline-block flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+        </svg>
+        <span>You can easily change this later in Settings · يمكنك تغيير اللغة لاحقاً من الإعدادات</span>
+      </p>
+    </div>
+
+    <!-- Home indicator bar -->
+    <div class="w-32 h-1 bg-charcoal/20 rounded-full mx-auto mt-4"></div>
+  </div>
+
+  <script>
+    let selectedLang = 'en';
+
+    function selectLanguage(lang) {
+      selectedLang = lang;
+      const btnEn = document.getElementById('btn-en');
+      const btnAr = document.getElementById('btn-ar');
+      const arrowIcon = document.getElementById('cta-arrow');
+
+      if (lang === 'en') {
+        // EN Active
+        btnEn.classList.remove('inactive');
+        btnEn.classList.add('active');
+        btnEn.querySelector('.radio-indicator').className = 'radio-indicator w-6 h-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold text-white flex-shrink-0';
+        btnEn.querySelector('.radio-indicator').innerHTML = '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>';
+
+        // AR Inactive
+        btnAr.classList.remove('active');
+        btnAr.classList.add('inactive');
+        btnAr.querySelector('.radio-indicator').className = 'radio-indicator w-6 h-6 rounded-full border-2 border-slateCustom/30 flex items-center justify-center bg-transparent flex-shrink-0';
+        btnAr.querySelector('.radio-indicator').innerHTML = '<div class="w-2.5 h-2.5 rounded-full bg-transparent"></div>';
+
+        arrowIcon.style.transform = 'rotate(0deg)';
+      } else {
+        // AR Active
+        btnAr.classList.remove('inactive');
+        btnAr.classList.add('active');
+        btnAr.querySelector('.radio-indicator').className = 'radio-indicator w-6 h-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold text-white flex-shrink-0';
+        btnAr.querySelector('.radio-indicator').innerHTML = '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>';
+
+        // EN Inactive
+        btnEn.classList.remove('active');
+        btnEn.classList.add('inactive');
+        btnEn.querySelector('.radio-indicator').className = 'radio-indicator w-6 h-6 rounded-full border-2 border-slateCustom/30 flex items-center justify-center bg-transparent flex-shrink-0';
+        btnEn.querySelector('.radio-indicator').innerHTML = '<div class="w-2.5 h-2.5 rounded-full bg-transparent"></div>';
+
+        arrowIcon.style.transform = 'scaleX(-1)';
+      }
+
+      // Store in localStorage for persistence
+      try {
+        localStorage.setItem('aqari_preferred_language', lang);
+      } catch (e) {
+        console.warn('Storage not accessible', e);
+      }
+    }
+
+    function handleContinue() {
+      // In production, this routes to Onboarding EN or Onboarding AR based on selectedLang
+      const targetScreen = selectedLang === 'en' ? '01-onboarding-en' : '01-onboarding-ar';
+      console.log('Navigating to:', targetScreen);
+    }
+  </script>
+</body>
+</html>

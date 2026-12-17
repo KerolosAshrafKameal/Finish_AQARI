@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#0f1f38", "on-tertiary-fixed-variant": "#005236", "inverse-on-surface": "#f2f0ed", "on-secondary-fixed-variant": "#584323", "surface-variant": "#e4e2de", "on-primary-fixed-variant": "#384762", "surface-container-high": "#eae8e4", "on-tertiary": "#ffffff", "on-secondary-container": "#78603e", "on-secondary": "#ffffff", "surface-container-highest": "#e4e2de", "primary-fixed": "#d6e3ff", "inverse-surface": "#30312e", "tertiary-container": "#002516", "on-surface-variant": "#44474d", "on-primary": "#ffffff", "surface-container-lowest": "#ffffff", "secondary": "#725b38", "surface-container-low": "#f5f3ef", "primary": "#000616", "error-container": "#ffdad6", "surface": "#fbf9f5", "on-tertiary-container": "#009a6a", "tertiary": "#000904", "on-error-container": "#93000a", "secondary-fixed": "#fedeb2", "secondary-fixed-dim": "#e0c298", "error": "#ba1a1a", "on-error": "#ffffff", "surface-tint": "#505f7b", "surface-dim": "#dbdad6", "on-secondary-fixed": "#281800", "inverse-primary": "#b8c7e7", "surface-bright": "#fbf9f5", "tertiary-fixed-dim": "#4edea3", "outline": "#75777e", "surface-container": "#efeeea", "on-background": "#1b1c1a", "on-primary-container": "#7887a5", "tertiary-fixed": "#6ffbbe", "secondary-container": "#fedeb2", "background": "#fbf9f5", "on-primary-fixed": "#0b1b34", "on-surface": "#1b1c1a", "outline-variant": "#c5c6ce", "on-tertiary-fixed": "#002113", "primary-fixed-dim": "#b8c7e7" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.25rem", "margin": "1.25rem", "space-md": "1rem", "gutter": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "headline-xl": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "label-lg": ["Inter"], "headline-md": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"], "label-md": ["Inter"], "headline-sm": ["Inter"] }, fontSize: { "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "headline-lg": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "700" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined">arrow_back_ios_new</span></button><div class="flex flex-col ml-space-xs"><div class="flex items-center gap-space-xs"><div class="w-5 h-5 rounded-md bg-primary-container flex items-center justify-center"><span class="text-secondary-fixed text-[11px] font-bold leading-none">ع</span></div><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">AQARI LUXURY</span></div><h1 class="font-label-lg text-label-lg text-primary-container leading-tight">Investment Property Analysis</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="Share property analysis" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary-container hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined">share</span></button><button aria-label="Save to watchlist" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-secondary hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined">bookmark_border</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ml-space-xs" src="https://lh3.googleusercontent.com/aida/ALJJyrCt20lKqKvo1TSpc98NhyPZ1VhHVaac9t5HtsO9Xow15MRCPYU4E7gjM15IjqippI0YVnWfxPj4kIx_hu6eG9C9lLUqQe1ZzIw2u58oaFgdzSrc7ICeCBlGdD9xJWtj8vvK1JkNW0jcJSouZm_Tne7rAbQK6QtAj_G-whMTcfvpJU8S-ZVDwpMRQsg1S92CxLNSATUJm8nhbjiLaGAD5T6SClZ_l1CqMIMR_8GLHPhHDVg4dej9iiCb3MR7"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface px-margin"><div class="flex flex-col w-full pb-10">
+<!-- Interactive View State Controller Header -->
+<div class="flex flex-col gap-space-sm pt-space-xs pb-space-md">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Investor Intelligence Engine</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary-container tracking-tight">Investment Comparison</h2>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container-high text-primary-container font-label-md text-label-md active:scale-95 transition-transform shadow-sm" id="addPropertyBtn">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Add Unit</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Side-by-side algorithmic feasibility & yield benchmark across Egypt's high-liquidity corridors.
+    </p>
+<!-- Property Quick Switcher Tabs (Mobile Optimization) -->
+<div class="flex items-center gap-space-xs mt-space-xs overflow-x-auto no-scrollbar py-1">
+<button class="px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-primary-container text-on-primary shadow-sm transition-all whitespace-nowrap" id="tab-col-all" onclick="focusColumn('col-all')">
+        Compare All (3)
+      </button>
+<button class="px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant whitespace-nowrap transition-all" id="tab-col-1" onclick="focusColumn('col-1')">
+        Cairo Gate
+      </button>
+<button class="px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant whitespace-nowrap transition-all" id="tab-col-2" onclick="focusColumn('col-2')">
+        Marassi Marina
+      </button>
+<button class="px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant whitespace-nowrap transition-all" id="tab-col-3" onclick="focusColumn('col-3')">
+        Iconic Tower
+      </button>
+</div>
+</div>
+<!-- Key Synthesis Highlight Card (Delight Moment) -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-sm mb-space-lg">
+<div class="flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-bold tracking-wider">Neutral Synthesis</span>
+<span class="text-on-surface-variant text-[11px]">• Algorithmic Verdict</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+<strong class="font-label-md text-primary-container">Iconic Tower</strong> leads on net yield stability (12.8% leaseback), <strong class="font-label-md text-primary-container">Cairo Gate</strong> provides highest absolute capital gain (+12.10M EGP) in West Cairo, and <strong class="font-label-md text-primary-container">Marassi</strong> captures peak Mediterranean summer premiums.
+        </p>
+</div>
+</div>
+<!-- Subtle Golden Edge Accent -->
+<div class="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-secondary-fixed to-transparent opacity-60"></div>
+</div>
+<!-- 3-Way Comparative Swiper / Matrix -->
+<div class="w-full overflow-x-auto pb-space-sm -mx-margin px-margin" id="matrixContainer">
+<div class="flex gap-space-sm min-w-[760px] pb-2">
+<!-- Column 1: Cairo Gate Penthouse -->
+<div class="w-[245px] shrink-0 flex flex-col rounded-xl bg-surface-container-lowest shadow-sm transition-all duration-300" id="card-col-1">
+<!-- Unit Card Header -->
+<div class="p-space-sm flex flex-col">
+<div class="relative w-full h-32 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Architectural photograph of a luxury modern penthouse rooftop terrace with infinity plunge pool overlooking Sheikh Zayed cityscape at dusk, warm ambient lighting, elegant ivory limestone and glass railings, high-end editorial property style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1V6WKg087Xa5spcFy5nuCLOfsuJvBVLT0mC1nCo-vS80oUaLjKKOzSFP4RWN1-CBv2TN3nYn3gBxYNuKvQ8DV6py3SjEmiuFPHckHv_NniGSbg8ODN1ucOMuvNvpqWMhx8e1GAJzQ-91n85aMZaUY3j667mVRmEh32dxy8kQbsyggYg4yChDxJf5IwGE0-VfdojQuAulLIDDzdc1esBKbuSDZ202_3pxPZFIWqaQA"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary-container/85 backdrop-blur-md text-[10px] font-label-sm text-on-primary">
+              West Cairo
+            </div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-md text-[10px] font-label-sm text-primary-container">
+              Verified 94%
+            </div>
+</div>
+<div class="pt-space-sm pb-1 flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Emaar Misr</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container leading-snug">Cairo Gate Penthouse</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Unit P802 • Sheikh Zayed</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary-container">16.80M</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">EGP</span>
+</div>
+</div>
+</div>
+<!-- Section A: Baseline -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">apartment</span>
+          Baseline Specs
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Type</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Penthouse</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Built Area</span>
+<span class="font-label-md text-label-md text-on-surface">285 m²</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Price / m²</span>
+<span class="font-label-md text-label-md text-on-surface">58,947 EGP</span>
+</div>
+</div>
+<!-- Section B: AI Valuation & Spread -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calculate</span>
+          AI Benchmark
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">AI Est. Value</span>
+<span class="font-label-md text-label-md text-primary-container">18.25M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Entry Spread</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+              -7.95% vs Comps
+            </span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Buffer Tier</span>
+<span class="font-label-sm text-label-sm text-secondary">Strong Buffer</span>
+</div>
+</div>
+<!-- Section C: Cashflow Feasibility -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">currency_exchange</span>
+          Rental Yield
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Monthly Rent</span>
+<span class="font-label-md text-label-md text-on-surface">140,000 EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Gross Yield</span>
+<span class="font-label-md text-label-md text-primary-container">10.00%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net Yield</span>
+<span class="font-label-md text-label-md font-bold text-on-tertiary-container">8.75%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Stability</span>
+<span class="font-label-sm text-label-sm text-on-surface">Prime Res.</span>
+</div>
+</div>
+<!-- Section D: 5-Year Horizon -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+          5-Yr Horizon
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Initial Capital</span>
+<span class="font-label-md text-label-md text-on-surface">18.02M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net 5Y Gain</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">+12.10M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">5Y ROI</span>
+<span class="font-label-md text-label-md text-secondary font-bold">+67.18%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Annualized</span>
+<span class="font-label-md text-label-md text-on-surface">13.44% p.a.</span>
+</div>
+</div>
+<!-- Section E: Reliability -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+          Liquidity
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm flex-1">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Comps Pool</span>
+<span class="font-label-md text-label-md text-on-surface">42 Comps</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Liquidity Score</span>
+<div class="flex items-center gap-1">
+<div class="w-12 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 88%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container">8.8</span>
+</div>
+</div>
+</div>
+<!-- Per-Property CTA -->
+<div class="p-space-sm mt-auto pt-2">
+<button class="w-full py-2.5 rounded-lg bg-surface-container text-primary-container hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md text-center">
+            Full Analysis
+          </button>
+</div>
+</div>
+<!-- Column 2: Marassi Marina Suite -->
+<div class="w-[245px] shrink-0 flex flex-col rounded-xl bg-surface-container-lowest shadow-sm transition-all duration-300" id="card-col-2">
+<!-- Unit Card Header -->
+<div class="p-space-sm flex flex-col">
+<div class="relative w-full h-32 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Chic coastal marina apartment balcony with private jacuzzis overlooking luxury yachts moored in turquoise Mediterranean lagoon at Marassi North Coast, sunny golden afternoon, bespoke resort aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZvbyT7r-3KWO0mV4mmSwuptLS9lCwsZP_dsVk6uQRZY_vjPdXou6EGKETDcWsuVJ2FLiaktPuuYXZBzLgqsLNbDbuF3wB3IBQdS_QKVGrXUCD6NKHaL75BDqjqPrxHAxtyGsTtfPRHrgRZlITPKv3580-0TvALgl-d4NH-BE8p53fxETAOClZ6D-8HMrhtfI4pr3-M76ZoZh5IZSw2gLMB7sDMWzOp6MY2CM75K_H"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary-container/85 backdrop-blur-md text-[10px] font-label-sm text-on-primary">
+              North Coast
+            </div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-md text-[10px] font-label-sm text-primary-container">
+              Verified 91%
+            </div>
+</div>
+<div class="pt-space-sm pb-1 flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Emaar Misr</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container leading-snug">Marassi Marina Suite</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Marina West • Sidi Abdel Rahman</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary-container">13.50M</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">EGP</span>
+</div>
+</div>
+</div>
+<!-- Section A: Baseline -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">apartment</span>
+          Baseline Specs
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Type</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Chalet Suite</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Built Area</span>
+<span class="font-label-md text-label-md text-on-surface">142 m²</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Price / m²</span>
+<span class="font-label-md text-label-md text-on-surface">95,070 EGP</span>
+</div>
+</div>
+<!-- Section B: AI Valuation & Spread -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calculate</span>
+          AI Benchmark
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">AI Est. Value</span>
+<span class="font-label-md text-label-md text-primary-container">14.80M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Entry Spread</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+              -8.78% vs Comps
+            </span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Buffer Tier</span>
+<span class="font-label-sm text-label-sm text-secondary">Strong Buffer</span>
+</div>
+</div>
+<!-- Section C: Cashflow Feasibility -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">currency_exchange</span>
+          Rental Yield
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Monthly Rent</span>
+<span class="font-label-md text-label-md text-on-surface">125,000 EGP*</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Gross Yield</span>
+<span class="font-label-md text-label-md text-primary-container">11.11%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net Yield</span>
+<span class="font-label-md text-label-md font-bold text-on-tertiary-container">11.20%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Stability</span>
+<span class="font-label-sm text-label-sm text-on-surface">Seasonal Peak</span>
+</div>
+</div>
+<!-- Section D: 5-Year Horizon -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+          5-Yr Horizon
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Initial Capital</span>
+<span class="font-label-md text-label-md text-on-surface">14.45M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net 5Y Gain</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">+9.32M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">5Y ROI</span>
+<span class="font-label-md text-label-md text-secondary font-bold">+64.50%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Annualized</span>
+<span class="font-label-md text-label-md text-on-surface">12.90% p.a.</span>
+</div>
+</div>
+<!-- Section E: Reliability -->
+<div class="px-space-sm py-2 bg-surface-container-low text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+          Liquidity
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm flex-1">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Comps Pool</span>
+<span class="font-label-md text-label-md text-on-surface">18 Comps</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Liquidity Score</span>
+<div class="flex items-center gap-1">
+<div class="w-12 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 74%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container">7.4</span>
+</div>
+</div>
+</div>
+<!-- Per-Property CTA -->
+<div class="p-space-sm mt-auto pt-2">
+<button class="w-full py-2.5 rounded-lg bg-surface-container text-primary-container hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md text-center">
+            Full Analysis
+          </button>
+</div>
+</div>
+<!-- Column 3: Iconic Tower Office (Top Yield Choice) -->
+<div class="w-[245px] shrink-0 flex flex-col rounded-xl bg-surface-container-lowest shadow-md transition-all duration-300 relative" id="card-col-3">
+<!-- Yield Winner Pill Tag -->
+<div class="absolute -top-2.5 right-3 z-10 px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          Highest Yield
+        </div>
+<!-- Unit Card Header -->
+<div class="p-space-sm flex flex-col">
+<div class="relative w-full h-32 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Stunning architectural view of the Iconic Tower skyscraper in Egypt New Administrative Capital CBD at sunrise, modern reflective glass facade with floor-to-ceiling executive office interior overlooking Green River park." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0Q-9IuD2TuGhLokvYS_iiQ7wtMGuGM4B2ZlsDG_AidHIXN75yWDfADf3TAHxYU1HCyslhz_uMdVGaIVlEXRJRpc6N76EntfnE7ba5lVnLneGlhvHiSPdRYikNH-U_iNnm1KN0VFXMrdcGoUO9pavj1lkM3J8fNIK3urkFZSeM15JjHuQsPD6gvCUjBOV-fGGqufMK44A37sIgOUlT1MlEpfcqwtoIukcDJ_SOHUfE"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary-container/85 backdrop-blur-md text-[10px] font-label-sm text-on-primary">
+              New Capital CBD
+            </div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 backdrop-blur-md text-[10px] font-label-sm text-primary-container">
+              Verified 98%
+            </div>
+</div>
+<div class="pt-space-sm pb-1 flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase">CSCEC / NUCA</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container leading-snug">Iconic Tower Office</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Floor 44 • Central Business District</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary-container">9.20M</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">EGP</span>
+</div>
+</div>
+</div>
+<!-- Section A: Baseline -->
+<div class="px-space-sm py-2 bg-secondary-container/30 text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">apartment</span>
+          Baseline Specs
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Type</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Grade-A Office</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Built Area</span>
+<span class="font-label-md text-label-md text-on-surface">95 m²</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Price / m²</span>
+<span class="font-label-md text-label-md text-on-surface">96,842 EGP</span>
+</div>
+</div>
+<!-- Section B: AI Valuation & Spread -->
+<div class="px-space-sm py-2 bg-secondary-container/30 text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calculate</span>
+          AI Benchmark
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">AI Est. Value</span>
+<span class="font-label-md text-label-md text-primary-container">9.90M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Entry Spread</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+              -7.07% vs Comps
+            </span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Buffer Tier</span>
+<span class="font-label-sm text-label-sm text-secondary">Strong Buffer</span>
+</div>
+</div>
+<!-- Section C: Cashflow Feasibility -->
+<div class="px-space-sm py-2 bg-secondary-container/30 text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">currency_exchange</span>
+          Rental Yield
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Monthly Rent</span>
+<span class="font-label-md text-label-md text-on-surface">98,000 EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Gross Yield</span>
+<span class="font-label-md text-label-md text-primary-container font-bold">12.80%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net Yield</span>
+<span class="font-label-md text-label-md font-bold text-on-tertiary-container">12.80% (Gtd)</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Stability</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant font-bold">9-Yr Corp.</span>
+</div>
+</div>
+<!-- Section D: 5-Year Horizon -->
+<div class="px-space-sm py-2 bg-secondary-container/30 text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+          5-Yr Horizon
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Initial Capital</span>
+<span class="font-label-md text-label-md text-on-surface">9.85M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Net 5Y Gain</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">+7.68M EGP</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">5Y ROI</span>
+<span class="font-label-md text-label-md text-secondary font-bold">+78.00%</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Annualized</span>
+<span class="font-label-md text-label-md text-primary-container font-bold">15.60% p.a.</span>
+</div>
+</div>
+<!-- Section E: Reliability -->
+<div class="px-space-sm py-2 bg-secondary-container/30 text-[11px] font-label-sm text-primary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+          Liquidity
+        </div>
+<div class="p-space-sm flex flex-col gap-2 font-body-sm text-body-sm flex-1">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Comps Pool</span>
+<span class="font-label-md text-label-md text-on-surface">29 CBD Comps</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Liquidity Score</span>
+<div class="flex items-center gap-1">
+<div class="w-12 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 82%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container">8.2</span>
+</div>
+</div>
+</div>
+<!-- Per-Property CTA -->
+<div class="p-space-sm mt-auto pt-2">
+<button class="w-full py-2.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary-container/90 transition-colors font-label-md text-label-md text-center shadow-sm">
+            Full Analysis
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive ROI Projection Curve Sparklines -->
+<div class="mt-space-md rounded-xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">show_chart</span>
+<h4 class="font-headline-sm text-headline-sm text-primary-container">5-Year Cumulative Yield Trajectory</h4>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">EGP Nominal</span>
+</div>
+<!-- Inline Compact SVG Chart -->
+<div class="relative w-full h-28 my-2">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 350 100">
+<defs>
+<lineargradient id="cairoGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#0f1f38" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#0f1f38" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal guidelines -->
+<line stroke="#eae8e4" stroke-dasharray="3,3" stroke-width="1" x1="0" x2="350" y1="20" y2="20"></line>
+<line stroke="#eae8e4" stroke-dasharray="3,3" stroke-width="1" x1="0" x2="350" y1="50" y2="50"></line>
+<line stroke="#eae8e4" stroke-dasharray="3,3" stroke-width="1" x1="0" x2="350" y1="80" y2="80"></line>
+<!-- Iconic Tower: Yield + Capital (Curve Gold) -->
+<path d="M 0 90 Q 90 70, 180 40 T 350 8" fill="none" stroke="#725b38" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Cairo Gate: High absolute (Curve Navy) -->
+<path d="M 0 95 Q 90 80, 180 55 T 350 22" fill="none" stroke="#0f1f38" stroke-linecap="round" stroke-width="2"></path>
+<!-- Marassi: Seasonal Spikes (Curve Dim) -->
+<path d="M 0 96 Q 70 88, 140 68 T 240 50 T 350 34" fill="none" stroke="#7887a5" stroke-dasharray="4,2" stroke-width="1.5"></path>
+<!-- Trajectory Endpoints with Labels -->
+<circle cx="350" cy="8" fill="#725b38" r="3.5"></circle>
+<circle cx="350" cy="22" fill="#0f1f38" r="3.5"></circle>
+<circle cx="350" cy="34" fill="#7887a5" r="3"></circle>
+</svg>
+</div>
+<!-- Legend -->
+<div class="flex items-center justify-between text-[11px] pt-1 border-t border-surface-container-high/40 text-on-surface-variant font-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 rounded-full bg-secondary"></span>
+<span>Iconic (+78.0%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 rounded-full bg-primary-container"></span>
+<span>Cairo Gate (+67.2%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 rounded-full bg-on-primary-container"></span>
+<span>Marassi (+64.5%)</span>
+</div>
+</div>
+</div>
+<!-- Feasibility Confidence & Regulatory Note -->
+<div class="mt-space-md p-space-sm rounded-xl bg-surface-container-high flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary-container">Real Estate Registry Verified</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">42 Sheikh Zayed + 29 CBD deeds cross-indexed</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-1 rounded bg-surface-container-lowest text-primary-container font-bold">
+      Q3 2024 Index
+    </span>
+</div>
+<!-- Primary Floating Action Dossier Bottom Bar -->
+<div class="mt-space-lg flex flex-col gap-space-xs">
+<button class="w-full h-[52px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md active:scale-[0.99] transition-transform" id="exportPdfBtn">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>Export Comparative Feasibility Dossier (.PDF)</span>
+</button>
+<div class="flex items-center justify-center gap-space-xs text-on-surface-variant py-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span class="font-body-sm text-body-sm text-[11px]">Includes stamped algorithmic valuation report & exit tax models</span>
+</div>
+</div>
+<!-- Toast Notification Overlay (Micro-interaction) -->
+<div class="fixed bottom-24 inset-x-margin max-w-sm mx-auto bg-primary-container text-on-primary py-3 px-4 rounded-xl shadow-xl flex items-center justify-between opacity-0 pointer-events-none transition-opacity duration-300 z-50" id="toastNotification">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">file_download_done</span>
+<span class="font-body-sm text-body-sm text-on-primary">Dossier generated. Ready for download.</span>
+</div>
+<button class="text-on-primary hover:text-secondary-fixed" onclick="dismissToast()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple, delight-oriented column filtering logic for mobile screens
+  function focusColumn(columnKey) {
+    const container = document.getElementById('matrixContainer');
+    const cards = {
+      'col-1': document.getElementById('card-col-1'),
+      'col-2': document.getElementById('card-col-2'),
+      'col-3': document.getElementById('card-col-3')
+    };
+    
+    // Reset active button state
+    ['tab-col-all', 'tab-col-1', 'tab-col-2', 'tab-col-3'].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) {
+        btn.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+      }
+    });
+
+    const activeBtn = document.getElementById('tab-' + columnKey);
+    if (activeBtn) {
+      activeBtn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      activeBtn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+    }
+
+    if (columnKey === 'col-all') {
+      Object.values(cards).forEach(card => {
+        if (card) {
+          card.classList.remove('opacity-30', 'scale-95');
+          card.classList.add('opacity-100', 'scale-100');
+        }
+      });
+      container.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      // Highlight focused unit and scroll horizontally
+      Object.keys(cards).forEach(key => {
+        const card = cards[key];
+        if (!card) return;
+        if (key === columnKey) {
+          card.classList.remove('opacity-30', 'scale-95');
+          card.classList.add('opacity-100', 'scale-100');
+          // Smooth scroll into focus
+          card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        } else {
+          card.classList.remove('opacity-100', 'scale-100');
+          card.classList.add('opacity-30', 'scale-95');
+        }
+      });
+    }
+  }
+
+  // Interactive Export Trigger
+  const exportBtn = document.getElementById('exportPdfBtn');
+  const toast = document.getElementById('toastNotification');
+
+  if (exportBtn && toast) {
+    exportBtn.addEventListener('click', () => {
+      exportBtn.classList.add('opacity-80');
+      exportBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>Compiling Comparative Dossier...</span>';
+      
+      setTimeout(() => {
+        exportBtn.classList.remove('opacity-80');
+        exportBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span><span>Export Comparative Feasibility Dossier (.PDF)</span>';
+        
+        toast.classList.remove('opacity-0', 'pointer-events-none');
+        toast.classList.add('opacity-100', 'pointer-events-auto');
+
+        setTimeout(dismissToast, 4000);
+      }, 950);
+    });
+  }
+
+  function dismissToast() {
+    if (toast) {
+      toast.classList.add('opacity-0', 'pointer-events-none');
+      toast.classList.remove('opacity-100', 'pointer-events-auto');
+    }
+  }
+
+  // Add Property Micro-action
+  const addPropBtn = document.getElementById('addPropertyBtn');
+  if (addPropBtn) {
+    addPropBtn.addEventListener('click', () => {
+      alert('Portfolio Search: Select a 4th property from New Cairo (Mivida, Katameya Dunes) or Zamalek to expand this comparative model.');
+    });
+  }
+</script></main></body></html>

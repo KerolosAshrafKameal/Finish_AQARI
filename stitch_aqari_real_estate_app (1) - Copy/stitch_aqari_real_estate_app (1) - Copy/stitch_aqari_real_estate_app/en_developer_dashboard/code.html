@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-lowest": "#ffffff", "inverse-primary": "#b8c7e7", "secondary-fixed": "#fedeb2", "on-primary": "#ffffff", "on-primary-fixed": "#0b1b34", "surface-bright": "#fbf9f5", "on-secondary": "#ffffff", "outline": "#75777e", "surface-dim": "#dbdad6", "secondary-container": "#fedeb2", "surface": "#fbf9f5", "primary-container": "#0f1f38", "tertiary-fixed-dim": "#4edea3", "on-secondary-fixed-variant": "#584323", "on-primary-container": "#7887a5", "surface-container": "#efeeea", "surface-variant": "#e4e2de", "primary-fixed-dim": "#b8c7e7", "error-container": "#ffdad6", "outline-variant": "#c5c6ce", "on-primary-fixed-variant": "#384762", "tertiary-container": "#002516", "on-tertiary": "#ffffff", "tertiary-fixed": "#6ffbbe", "on-background": "#1b1c1a", "on-error-container": "#93000a", "error": "#ba1a1a", "on-surface": "#1b1c1a", "on-tertiary-container": "#009a6a", "inverse-on-surface": "#f2f0ed", "inverse-surface": "#30312e", "on-secondary-fixed": "#281800", "surface-container-low": "#f5f3ef", "on-surface-variant": "#44474d", "on-secondary-container": "#78603e", "tertiary": "#000904", "surface-container-high": "#eae8e4", "background": "#fbf9f5", "surface-tint": "#505f7b", "secondary": "#725b38", "primary": "#000616", "secondary-fixed-dim": "#e0c298", "surface-container-highest": "#e4e2de", "primary-fixed": "#d6e3ff", "on-tertiary-fixed-variant": "#005236", "on-tertiary-fixed": "#002113", "on-error": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter": "1rem", "margin": "1.25rem", "space-lg": "1.5rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-md": "1rem" }, "fontFamily": { "body-lg": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Inter"], "body-sm": ["Inter"], "label-lg": ["Inter"], "label-md": ["Inter"], "headline-lg": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(15,31,56,0.04)]"><div class="flex flex-col h-full overflow-hidden"><div class="px-6 py-5 flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center p-1.5 shadow-[0_2px_10px_rgba(15,31,56,0.06)]"><img alt="AQARI Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div><div><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">AQARI</span><span class="text-[10px] tracking-widest uppercase px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold">PRO</span></div><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary block">Developer Portal</span></div></div></div><nav class="flex-1 px-4 py-2 space-y-1 overflow-y-auto" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.06)]"><div class="px-3 pt-2 pb-1 font-label-sm text-label-sm uppercase tracking-wider text-secondary">Portfolio &amp; Inventory</div><a aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition-colors bg-primary-container text-on-primary font-semibold shadow-[0_2px_10px_rgba(15,31,56,0.06)]" data-path="dashboard-overview" href="#"><span class="material-symbols-outlined text-lg">dashboard</span><span>Dashboard Overview</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-projects" href="#"><span class="material-symbols-outlined text-lg">apartment</span><span>My Projects</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-properties-and-units" href="#"><span class="material-symbols-outlined text-lg">domain</span><span>My Properties &amp; Units</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="property-listings" href="#"><span class="material-symbols-outlined text-lg">real_estate_agent</span><span>Property Listings</span></a><div class="px-3 pt-3 pb-1 font-label-sm text-label-sm uppercase tracking-wider text-secondary">Actions &amp; Sales</div><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="add-new-project" href="#"><span class="material-symbols-outlined text-lg">add_business</span><span>Add New Project</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="add-new-unit" href="#"><span class="material-symbols-outlined text-lg">add_home_work</span><span>Add New Unit</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="viewing-requests" href="#"><span class="material-symbols-outlined text-lg">visibility</span><span>Viewing Requests</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="purchase-requests" href="#"><span class="material-symbols-outlined text-lg">payments</span><span>Purchase Requests</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="transactions-and-deeds" href="#"><span class="material-symbols-outlined text-lg">receipt_long</span><span>Transactions &amp; Deeds</span></a><div class="px-3 pt-3 pb-1 font-label-sm text-label-sm uppercase tracking-wider text-secondary">Intelligence &amp; System</div><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="performance-analytics" href="#"><span class="material-symbols-outlined text-lg">insights</span><span>Performance Analytics</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-lg">notifications</span><span>Notifications</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="company-profile" href="#"><span class="material-symbols-outlined text-lg">badge</span><span>Company Profile</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="portal-settings" href="#"><span class="material-symbols-outlined text-lg">settings</span><span>Portal Settings</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-concierge-support" href="#"><span class="material-symbols-outlined text-lg">support_agent</span><span>Help &amp; Concierge Support</span></a></nav><div class="p-4 mt-auto"><div class="bg-surface-container-lowest rounded-xl p-3 shadow-[0_2px_10px_rgba(15,31,56,0.04)] flex items-center gap-3"><div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary font-headline-sm font-bold">EM</div><div class="flex-1 min-w-0"><div class="flex items-center gap-1"><span class="font-label-md text-label-md font-bold text-on-surface truncate">Emaar Misr</span><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">verified</span></div><span class="font-body-sm text-body-sm text-secondary truncate block">Tier-1 Master Developer</span></div><span class="material-symbols-outlined text-on-surface-variant text-base">unfold_more</span></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(15,31,56,0.04)]"><div class="h-16 w-full px-8 flex items-center justify-between gap-6"><div class="flex items-center flex-1 max-w-md"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span><input class="w-full h-10 pl-10 pr-4 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant outline-none shadow-[0_1px_4px_rgba(15,31,56,0.02)] transition-all" placeholder="Search projects, units, compounds, or investor ID..." type="text"/></div></div><div class="flex items-center gap-4"><div class="hidden lg:flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-xl shadow-[0_1px_4px_rgba(15,31,56,0.02)]"><span class="material-symbols-outlined text-base text-secondary">calendar_today</span><span class="font-label-md text-label-md text-on-surface">Q4 2024 / FY25</span><span class="material-symbols-outlined text-sm text-on-surface-variant">expand_more</span></div><a class="inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-[0_2px_10px_rgba(15,31,56,0.08)]" data-path="add-new-unit" href="#"><span class="material-symbols-outlined text-base">add</span><span>Add Unit</span></a><button class="relative p-2 rounded-xl bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors shadow-[0_1px_4px_rgba(15,31,56,0.02)]"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-3 pl-2"><div class="text-right hidden sm:block"><div class="font-label-md text-label-md font-bold text-on-surface">Executive Desk</div><div class="font-body-sm text-body-sm text-secondary">Emaar Misr Devs</div></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_4px_rgba(15,31,56,0.06)]" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Executive Action Header Strip -->
+<div class="w-full px-8 py-6 bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-6 max-w-[1600px] mx-auto w-full">
+<div class="space-y-1">
+<div class="flex items-center gap-2.5 flex-wrap">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">Good morning, Emaar Misr Developments</span>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm uppercase tracking-wider shadow-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span>Verified Tier-1 Developer</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-secondary">
+          Developer Portal • Q4 2024 Portfolio Overview • Cairo &amp; Coastal Projects
+        </p>
+</div>
+<div class="flex items-center gap-3 flex-wrap">
+<div class="flex items-center gap-2 bg-surface-container-low px-4 py-2.5 rounded-xl shadow-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-lg">date_range</span>
+<span class="font-label-md text-label-md font-semibold">Oct 1, 2024 - Dec 31, 2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-base">arrow_drop_down</span>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container font-label-md text-label-md text-on-surface transition-all shadow-sm" onclick="document.getElementById('exportModal').classList.toggle('hidden')">
+<span class="material-symbols-outlined text-secondary text-lg">file_download</span>
+<span>Export Report</span>
+</button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg shadow-md transition-all" onclick="document.getElementById('quickUnitModal').classList.remove('hidden')">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+<span>+ Add New Unit</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1600px] mx-auto w-full px-8 py-8 space-y-10">
+<!-- Overview Statistics (7 Key Metric KPI Cards) -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Quarterly Health</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Real-Time Core Portfolio Metrics</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Last synced: 3 mins ago via CBE Escrow Gateway</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-4">
+<!-- 1. Total Projects -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Total Projects</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">apartment</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">8 Master</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">East &amp; West Cairo, Coast</div>
+</div>
+<div class="flex items-center gap-1.5 text-on-tertiary-container text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+1 New Phased</span>
+</div>
+</div>
+<!-- 2. Total Units -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Total Inventory</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">inventory_2</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">1,240 Units</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">EGP 24.8B Asset Value</div>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- 3. Active Listings -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Active Listings</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">storefront</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">892 Units</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Public &amp; Broker Desks</div>
+</div>
+<div class="flex items-center gap-1 text-on-tertiary-container text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+<span>+14.8% vs Q3</span>
+</div>
+</div>
+<!-- 4. Sold Units -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Sold Units</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">task_alt</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">264 Units</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Deeds Finalized</div>
+</div>
+<div class="flex items-center gap-1 text-on-tertiary-container text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+22.3% YoY</span>
+</div>
+</div>
+<!-- 5. Available Units -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Available Now</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">key</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">84 Units</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">6.7% Immediate Delivery</div>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 28%"></div>
+</div>
+</div>
+<!-- 6. Pending Viewings -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Pending Viewings</span>
+<span class="p-1.5 rounded-lg bg-secondary-container text-on-secondary-container material-symbols-outlined text-lg">calendar_clock</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">19 Appts</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">4 scheduled for today</div>
+</div>
+<div class="flex items-center gap-1.5 text-secondary text-label-sm font-label-sm font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>High VIP Interest</span>
+</div>
+</div>
+<!-- 7. Pending Purchase Requests -->
+<div class="bg-primary-container p-5 rounded-xl text-on-primary shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Purchase Offers</span>
+<span class="p-1.5 rounded-lg bg-surface-container-lowest/10 text-secondary-fixed material-symbols-outlined text-lg">handshake</span>
+</div>
+<div class="my-3">
+<div class="font-headline-md text-headline-md font-bold text-on-primary">12 Offers</div>
+<div class="font-body-sm text-body-sm text-on-primary-container">EGP 218M in Escrow Review</div>
+</div>
+<div class="flex items-center gap-1 text-secondary-fixed text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-sm">security</span>
+<span>Tripartite Compliant</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Overview Section -->
+<section class="space-y-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Master Portfolio</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Projects Overview</h2>
+</div>
+<div class="flex items-center gap-3">
+<div class="inline-flex p-1 bg-surface-container-low rounded-xl">
+<button class="px-4 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-sm">All Projects (8)</button>
+<button class="px-4 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md">Under Construction (5)</button>
+<button class="px-4 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md">Delivered (3)</button>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-colors">
+<span class="material-symbols-outlined text-base">add_business</span>
+<span>+ New Project</span>
+</button>
+</div>
+</div>
+<!-- 3 Prime Developer Projects Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Project 1: Mivida -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group">
+<div class="relative h-60 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Expansive luxury villa community in New Cairo Egypt with lush green parks, Mediterranean architectural stone facades, manicured palms, private infinity pool, and pristine blue skies during warm afternoon sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZVhsrNET9R13c7Ch_8wyM-A8v99l5M-2A1TLegR0OS7anlK-8WOnnvRRzMPQmjQ54AId_YJVWcNy4-llKEj5qIqlrtf5_39eRrPs7zS7MBGisTtNRBwUe1jVu5MaDO_T8AaqcVqDC-h657IgqGXSO6mcCZpHfdvNYgqu0Tk9ozi9Xx_Qs-vN6mAENrYo10rOoV4urmY3OSmav1b1sumDn7-9qnmen_wfUrMDjm1P1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-black/20"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm uppercase tracking-wider font-bold">
+                Active Sales
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 text-on-primary">
+<div class="font-headline-sm text-headline-sm font-bold">Mivida Master Community</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-inverse-on-surface opacity-90">
+<span class="material-symbols-outlined text-sm text-secondary-fixed">pin_drop</span>
+<span>New Cairo, Golden Square</span>
+</div>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="grid grid-cols-3 gap-2 py-2 bg-surface-container-low rounded-xl px-3 text-center">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Total</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">420</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Sold</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-tertiary-container">385</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Available</span>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">35</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant uppercase">Construction Progress</span>
+<span class="font-bold text-on-surface">92%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 92%"></div>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Phases 1-4 Delivered</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors" href="#">
+<span>View Project Details</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2: Cairo Gate -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group">
+<div class="relative h-60 w-full overflow-hidden">
+<img alt="Cairo Gate Urban Living" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDkGXgICWE7hO4GeHliOYp-KLnD0wjxxw7quYJ7nQ3-kEEoHHJ9IwH2igwD7pqGwVHeCJvLYgo51IHm_7-XP4E9slgDeOvlSXMYnHjkaIqcJBb8c2CatY4jS7mKL3zREcoiNqramUS0V0mz-P9dQRZGPUBysg0pKh8UpFWMkuAC0tq4Vytra_JmH1OgUhQAl_Kal9sgv_C0dS2cCzsUSLhVIB3vhtCbmYwvl34YhwYlng"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-black/20"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wider font-bold">
+                Under Construction
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 text-on-primary">
+<div class="font-headline-sm text-headline-sm font-bold">Cairo Gate Urban Living</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-inverse-on-surface opacity-90">
+<span class="material-symbols-outlined text-sm text-secondary-fixed">pin_drop</span>
+<span>Sheikh Zayed, West Cairo</span>
+</div>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="grid grid-cols-3 gap-2 py-2 bg-surface-container-low rounded-xl px-3 text-center">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Total</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">310</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Sold</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-tertiary-container">240</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Available</span>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">70</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant uppercase">Construction Progress</span>
+<span class="font-bold text-on-surface">65%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 65%"></div>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Handover: Q2 2025</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors" href="#">
+<span>View Project Details</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3: Marassi Redefining Coastal -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group">
+<div class="relative h-60 w-full overflow-hidden">
+<img alt="Marassi Redefining Coastal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDxwFQSVF9bu96qI-Ju1fMtmMCBaSIUEYFUZEX0KqeJOgw7h6icJfOefFUiz9VeT6O7wm0f_HR0EO9cr9p-KU7i4BhANUnpjd2OF4sOvcIrKADzsGmRuLqRUUkfc5t6ngQFImObLzBUwZPskygvhjOTxNEyMINMRfg4D7_1TUfHztAwovDNJQvVNKpXkRYP3f8RNg7gxfDySMEPyRRh2ySqjyMtsWwjjvefl_Kh4_5pLg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-black/20"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider font-bold">
+                Phase 3 Launch
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 text-on-primary">
+<div class="font-headline-sm text-headline-sm font-bold">Marassi Redefining Coastal</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-inverse-on-surface opacity-90">
+<span class="material-symbols-outlined text-sm text-secondary-fixed">pin_drop</span>
+<span>North Coast, Sidi Abdel Rahman</span>
+</div>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+<div class="grid grid-cols-3 gap-2 py-2 bg-surface-container-low rounded-xl px-3 text-center">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Total</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">510</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Sold</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-tertiary-container">440</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Available</span>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">70</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant uppercase">Construction Progress</span>
+<span class="font-bold text-on-surface">88%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 88%"></div>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Marina Access Ready</span>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-secondary transition-colors" href="#">
+<span>View Project Details</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Property / Unit Management Inventory Table -->
+<section class="space-y-4">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Real Estate Registry</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Unit Management Inventory</h2>
+</div>
+<div class="flex items-center gap-3 flex-wrap">
+<div class="relative min-w-[280px]">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-base">search</span>
+<input class="w-full h-10 pl-9 pr-4 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant outline-none shadow-sm focus:ring-1 ring-secondary" placeholder="Search by Unit Ref, Compound, or Floor..." type="text"/>
+</div>
+<select class="h-10 px-3 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface outline-none shadow-sm cursor-pointer">
+<option>All Types</option>
+<option>Standalone Villas</option>
+<option>Twin Houses</option>
+<option>Penthouses</option>
+<option>Apartments</option>
+<option>Chalets</option>
+</select>
+<select class="h-10 px-3 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface outline-none shadow-sm cursor-pointer">
+<option>Status: All Statuses</option>
+<option>Available</option>
+<option>Reserved</option>
+<option>Under Contract</option>
+<option>Sold</option>
+</select>
+<button class="inline-flex items-center gap-1.5 h-10 px-4 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold shadow-sm transition-colors" onclick="document.getElementById('quickUnitModal').classList.remove('hidden')">
+<span class="material-symbols-outlined text-base">add</span>
+<span>+ Add Unit</span>
+</button>
+</div>
+</div>
+<!-- Inventory Table Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3.5 px-6">Unit Identifier</th>
+<th class="py-3.5 px-6">Compound / Section</th>
+<th class="py-3.5 px-6">Unit Type</th>
+<th class="py-3.5 px-6">Built Area</th>
+<th class="py-3.5 px-6">List Price (EGP)</th>
+<th class="py-3.5 px-6">Sales Status</th>
+<th class="py-3.5 px-6">Date Listed</th>
+<th class="py-3.5 px-6 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 font-body-md text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-6 font-bold font-label-md text-label-md text-primary">#EMA-MIV-V204</td>
+<td class="py-4 px-6">
+<div class="font-semibold">Mivida</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">The Greens Phase II</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-base">villa</span>
+<span>Standalone Villa Type A</span>
+</span>
+</td>
+<td class="py-4 px-6 font-semibold">450 m²</td>
+<td class="py-4 px-6 font-bold text-primary">28,500,000 ج.م</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed"></span>
+                    Available
+                  </span>
+</td>
+<td class="py-4 px-6 text-on-surface-variant font-body-sm text-body-sm">Nov 12, 2024</td>
+<td class="py-4 px-6 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Details">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Unit">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Unit Options">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-6 font-bold font-label-md text-label-md text-primary">#EMA-CG-P802</td>
+<td class="py-4 px-6">
+<div class="font-semibold">Cairo Gate</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Tower 2, Floor 8</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-base">roofing</span>
+<span>Luxury Penthouse</span>
+</span>
+</td>
+<td class="py-4 px-6 font-semibold">285 m²</td>
+<td class="py-4 px-6 font-bold text-primary">16,800,000 ج.م</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-on-secondary-fixed"></span>
+                    Reserved
+                  </span>
+</td>
+<td class="py-4 px-6 text-on-surface-variant font-body-sm text-body-sm">Oct 28, 2024</td>
+<td class="py-4 px-6 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Details">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Unit">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Unit Options">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-6 font-bold font-label-md text-label-md text-primary">#EMA-MAR-C110</td>
+<td class="py-4 px-6">
+<div class="font-semibold">Marassi</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Catania Lagoon</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-base">deck</span>
+<span>Chalet Ground with Garden</span>
+</span>
+</td>
+<td class="py-4 px-6 font-semibold">175 m²</td>
+<td class="py-4 px-6 font-bold text-primary">14,200,000 ج.م</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary-fixed"></span>
+                    Under Contract
+                  </span>
+</td>
+<td class="py-4 px-6 text-on-surface-variant font-body-sm text-body-sm">Nov 05, 2024</td>
+<td class="py-4 px-6 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Details">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Unit">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Unit Options">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-6 font-bold font-label-md text-label-md text-primary">#EMA-MIV-TH09</td>
+<td class="py-4 px-6">
+<div class="font-semibold">Mivida</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Avenue 2</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-base">home</span>
+<span>Townhouse Corner</span>
+</span>
+</td>
+<td class="py-4 px-6 font-semibold">270 m²</td>
+<td class="py-4 px-6 font-bold text-primary">19,400,000 ج.م</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span>
+                    Sold
+                  </span>
+</td>
+<td class="py-4 px-6 text-on-surface-variant font-body-sm text-body-sm">Sep 15, 2024</td>
+<td class="py-4 px-6 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Details">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Archive">
+<span class="material-symbols-outlined text-lg">inventory</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-6 font-bold font-label-md text-label-md text-primary">#EMA-CG-A304</td>
+<td class="py-4 px-6">
+<div class="font-semibold">Cairo Gate</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Elan Quarter</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-base">apartment</span>
+<span>3-Bedroom Apartment</span>
+</span>
+</td>
+<td class="py-4 px-6 font-semibold">195 m²</td>
+<td class="py-4 px-6 font-bold text-primary">11,200,000 ج.م</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed"></span>
+                    Available
+                  </span>
+</td>
+<td class="py-4 px-6 text-on-surface-variant font-body-sm text-body-sm">Nov 18, 2024</td>
+<td class="py-4 px-6 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="View Details">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Edit Unit">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Unit Options">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Pagination Footer -->
+<div class="p-4 bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span>Showing 1 to 5 of 892 listed developer units</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-semibold text-on-surface">Filtered</span>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-sm font-label-md text-label-md">Prev</button>
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-sm">1</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-sm font-label-md text-label-md">2</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-sm font-label-md text-label-md">3</button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-sm font-label-md text-label-md">178</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-sm font-label-md text-label-md">Next</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Two-Column Live Activity Stream -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Left Column: Viewing Requests -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between space-y-6">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="p-1.5 rounded-lg bg-surface-container-low text-secondary material-symbols-outlined text-lg">visibility</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Viewing Requests</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">Verified buyer on-site walkthroughs</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider">
+            19 In Queue
+          </span>
+</div>
+<div class="space-y-3.5">
+<!-- Request 1 -->
+<div class="p-4 rounded-xl bg-surface-container-low/70 hover:bg-surface-container-low transition-colors space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface">Dr. Tarek Mansour</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold">VIP BUYER</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Unit #EMA-MIV-V204 (Mivida Standalone)</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase font-bold">
+                Pending Confirmation
+              </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-secondary">event</span>
+<span>Dec 14, 2024 • 03:00 PM (Cairo Time)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold transition-colors shadow-sm">Confirm</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">Reschedule</button>
+</div>
+</div>
+</div>
+<!-- Request 2 -->
+<div class="p-4 rounded-xl bg-surface-container-low/70 hover:bg-surface-container-low transition-colors space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface">Eng. Karim El-Sayed</span>
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Unit #EMA-CG-P802 (Cairo Gate Penthouse)</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase font-bold">
+                Confirmed
+              </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-secondary">event</span>
+<span>Dec 15, 2024 • 11:30 AM (Cairo Time)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors">Guide Pass</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-secondary hover:text-on-surface font-label-md text-label-md shadow-sm transition-colors">Contact Desk</button>
+</div>
+</div>
+</div>
+<!-- Request 3 -->
+<div class="p-4 rounded-xl bg-surface-container-low/70 hover:bg-surface-container-low transition-colors space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface">Laila Rostom</span>
+<span class="text-on-surface-variant text-[11px]">Expatriate / UAE</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Unit #EMA-MAR-C110 (Marassi Chalet)</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase font-bold">
+                Reschedule Req
+              </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-secondary">update</span>
+<span>Requested: Dec 16, 2024 • 01:00 PM</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold transition-colors">Accept</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">Decline</button>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-2 text-center">
+<a class="font-label-md text-label-md font-bold text-primary hover:text-secondary inline-flex items-center gap-1" href="#">
+<span>View All 19 Scheduled Appointments</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Purchase Requests (Tripartite Deals) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between space-y-6">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="p-1.5 rounded-lg bg-primary-container text-on-primary material-symbols-outlined text-lg">receipt_long</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Purchase Requests (Tripartite)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">Central Bank &amp; Notary validated escrow pipelines</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider">
+            12 In Progress
+          </span>
+</div>
+<div class="space-y-4">
+<!-- Offer 1 -->
+<div class="p-5 rounded-xl bg-surface-container-low/70 hover:bg-surface-container-low transition-colors space-y-4">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">16,800,000 ج.م</span>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold">100% ESCROW CASH</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface mt-1">Penthouse P802 • Cairo Gate West</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Buyer: Eng. Karim El-Sayed (National ID Verified)</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block">Ref ID</span>
+<span class="font-label-md text-label-md font-mono text-on-surface">#PR-89241</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest space-y-2">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">CBE Escrow Deposit Verification</span>
+<span class="text-on-tertiary-container font-bold">Funds Cleared (100%)</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-secondary">Action Required: Developer Signoff</span>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold transition-colors shadow-sm">
+<span>Review Contract Draft</span>
+<span class="material-symbols-outlined text-sm">edit_document</span>
+</button>
+</div>
+</div>
+<!-- Offer 2 -->
+<div class="p-5 rounded-xl bg-surface-container-low/70 hover:bg-surface-container-low transition-colors space-y-4">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">14,200,000 ج.م</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold">5Y EQUAL INSTALLMENTS</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface mt-1">Chalet C110 • Marassi Redefining Coastal</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Buyer: Laila Rostom (Escrow Deposit: 1,420,000 EGP)</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary block">Ref ID</span>
+<span class="font-label-md text-label-md font-mono text-on-surface">#PR-89104</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest space-y-2">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Tripartite Signatures Pending</span>
+<span class="text-secondary font-bold">2 of 3 Completed</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 66%"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-secondary">Awaiting Legal Notary Token</span>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors">
+<span>View Deed Review</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<div class="pt-2 text-center">
+<a class="font-label-md text-label-md font-bold text-primary hover:text-secondary inline-flex items-center gap-1" href="#">
+<span>Open Settlement &amp; Escrow Console</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Performance Analytics Grid (3 interactive chart modules) -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Intelligence &amp; Forecasts</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Developer Intelligence</h2>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Cycle:</span>
+<span class="font-label-md text-label-md font-bold text-on-surface bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">H2 2024 Fiscal Year</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Module 1: Inquiries & Viewing Trend Line / Bars -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Inquiries vs Visits</h3>
+<p class="font-body-sm text-body-sm text-secondary">Jul - Dec 2024 conversion velocity</p>
+</div>
+<div class="flex items-center gap-3 text-label-sm font-label-sm">
+<span class="inline-flex items-center gap-1 text-primary"><span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span> Leads</span>
+<span class="inline-flex items-center gap-1 text-secondary"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Visits</span>
+</div>
+</div>
+<!-- Inline SVG Chart -->
+<div class="h-48 w-full pt-4 flex flex-col justify-end">
+<svg class="w-full h-full text-on-surface overflow-visible" viewbox="0 0 320 120">
+<!-- Grid lines -->
+<line stroke="currentColor" stroke-dasharray="3 3" stroke-opacity="0.06" x1="0" x2="320" y1="20" y2="20"></line>
+<line stroke="currentColor" stroke-dasharray="3 3" stroke-opacity="0.06" x1="0" x2="320" y1="60" y2="60"></line>
+<line stroke="currentColor" stroke-opacity="0.06" x1="0" x2="320" y1="100" y2="100"></line>
+<!-- Leads Bars -->
+<rect class="fill-primary-container/20" height="45" rx="3" width="16" x="20" y="55"></rect>
+<rect class="fill-primary-container/20" height="58" rx="3" width="16" x="70" y="42"></rect>
+<rect class="fill-primary-container/20" height="68" rx="3" width="16" x="120" y="32"></rect>
+<rect class="fill-primary-container/20" height="76" rx="3" width="16" x="170" y="24"></rect>
+<rect class="fill-primary-container/20" height="82" rx="3" width="16" x="220" y="18"></rect>
+<rect class="fill-primary-container" height="90" rx="3" width="16" x="270" y="10"></rect>
+<!-- Visits Path Trend -->
+<path d="M 28 85 Q 78 72 128 60 T 228 35 T 278 22" fill="none" stroke="#725b38" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="278" cy="22" fill="#725b38" r="4"></circle>
+</svg>
+<div class="flex justify-between font-label-sm text-label-sm text-secondary pt-2 px-2">
+<span>Jul</span>
+<span>Aug</span>
+<span>Sep</span>
+<span>Oct</span>
+<span>Nov</span>
+<span class="font-bold text-on-surface">Dec</span>
+</div>
+</div>
+<div class="pt-3 border-t-0 flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Average closing ratio:</span>
+<span class="font-bold text-on-tertiary-container">+24.6% vs Q3</span>
+</div>
+</div>
+<!-- Module 2: Unit Inventory Availability & Absorption -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Inventory Absorption</h3>
+<p class="font-body-sm text-body-sm text-secondary">1,240 Total units allocation</p>
+</div>
+<span class="material-symbols-outlined text-secondary">pie_chart</span>
+</div>
+<!-- Gauge / Circular Visualization -->
+<div class="flex items-center justify-center py-2">
+<div class="relative w-36 h-36 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<!-- Sold: 71% -->
+<circle cx="50" cy="50" fill="transparent" r="38" stroke="#0f1f38" stroke-dasharray="169.5 238.7" stroke-dashoffset="0" stroke-width="12"></circle>
+<!-- Reserved/Under Contract: 22% -->
+<circle cx="50" cy="50" fill="transparent" r="38" stroke="#fedeb2" stroke-dasharray="52.5 238.7" stroke-dashoffset="-169.5" stroke-width="12"></circle>
+<!-- Available: 7% -->
+<circle cx="50" cy="50" fill="transparent" r="38" stroke="#4edea3" stroke-dasharray="16.7 238.7" stroke-dashoffset="-222" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">71%</span>
+<span class="text-[10px] uppercase font-bold text-secondary tracking-widest">Absorbed</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-2">
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block w-2.5 h-2.5 rounded-full bg-primary-container mx-auto mb-1"></span>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Sold</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">71%</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block w-2.5 h-2.5 rounded-full bg-secondary-fixed mx-auto mb-1"></span>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Contract</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">22%</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim mx-auto mb-1"></span>
+<span class="font-label-sm text-label-sm uppercase text-secondary block">Avail</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">7%</span>
+</div>
+</div>
+</div>
+<!-- Module 3: Property Type Distribution & Demand -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Demand by Typology</h3>
+<p class="font-body-sm text-body-sm text-secondary">H2 sales distribution share</p>
+</div>
+<span class="material-symbols-outlined text-secondary">bar_chart</span>
+</div>
+<div class="space-y-3 pt-2">
+<!-- Typology 1 -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Standalone Luxury Villas</span>
+<span class="font-bold text-primary">35%</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 35%"></div>
+</div>
+</div>
+<!-- Typology 2 -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Twin Houses &amp; Townhomes</span>
+<span class="font-bold text-primary">25%</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 25%"></div>
+</div>
+</div>
+<!-- Typology 3 -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Penthouses &amp; Duplexes</span>
+<span class="font-bold text-primary">20%</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-primary-fixed-dim h-full rounded-full" style="width: 20%"></div>
+</div>
+</div>
+<!-- Typology 4 -->
+<div class="space-y-1">
+<div class="flex justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Urban &amp; Coastal Apartments</span>
+<span class="font-bold text-primary">20%</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-surface-variant h-full rounded-full" style="width: 20%"></div>
+</div>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Top searched locale:</span>
+<span class="font-bold text-primary">New Cairo Golden Square</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Verification & Authority Compliance Banner -->
+<section class="bg-surface-container-low rounded-xl p-6 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-2xl">account_balance</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Legal &amp; Statutory Standing</span>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold">ACTIVE LICENSE</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            Licensed by Egyptian Real Estate Authority • Commercial Reg #8920194 • Central Bank of Egypt Tripartite Escrow Compliant
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-colors shadow-sm">
+          Download Compliance Cert
+        </button>
+<button class="px-4 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md font-semibold transition-colors shadow-sm">
+          Update License Docs
+        </button>
+</div>
+</section>
+</div>
+<!-- Interactive Quick Modal: Add New Unit Quick Form -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/60 backdrop-blur-sm" id="quickUnitModal">
+<div class="bg-surface-container-lowest rounded-2xl max-w-2xl w-full p-8 shadow-2xl space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Inventory Rapid Entry</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Add New Unit to Portfolio</h3>
+</div>
+<button class="p-2 rounded-xl hover:bg-surface-container text-on-surface-variant transition-colors" onclick="document.getElementById('quickUnitModal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="space-y-4" onsubmit="event.preventDefault(); document.getElementById('quickUnitModal').classList.add('hidden');">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">Project Compound</label>
+<select class="w-full h-11 px-3 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none">
+<option>Mivida - New Cairo</option>
+<option>Cairo Gate - Sheikh Zayed</option>
+<option>Marassi - North Coast</option>
+<option>Uptown Cairo - Mokattam</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">Unit Ref Code</label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none" placeholder="e.g. EMA-MIV-V302" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">Unit Typology</label>
+<select class="w-full h-11 px-3 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none">
+<option>Standalone Villa</option>
+<option>Twin House</option>
+<option>Townhouse</option>
+<option>Penthouse Duplex</option>
+<option>Luxury Apartment</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">Built Up Area (m²)</label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none" placeholder="e.g. 350" type="number"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">List Price (EGP)</label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none" placeholder="e.g. 24,000,000" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md font-semibold text-on-surface">Listing Status</label>
+<select class="w-full h-11 px-3 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface outline-none">
+<option>Available Immediately</option>
+<option>Off-Plan / Phased</option>
+<option>Reserved for VIP</option>
+</select>
+</div>
+</div>
+<div class="space-y-1.5 pt-1">
+<label class="font-label-md text-label-md font-semibold text-on-surface">High-Res Architectural Rendering</label>
+<div class="w-full h-24 rounded-xl border-2 border-dashed border-outline-variant bg-surface-container-low/50 flex flex-col items-center justify-center text-on-surface-variant cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-2xl text-secondary">cloud_upload</span>
+<span class="font-body-sm text-body-sm mt-1">Click to upload blueprints or 3D render files (PNG, JPG, PDF)</span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-4">
+<button class="px-5 py-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors" onclick="document.getElementById('quickUnitModal').classList.add('hidden')" type="button">
+            Cancel
+          </button>
+<button class="px-6 py-2.5 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg font-semibold shadow-md transition-colors" type="submit">
+            Publish Unit Listing
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Interactive Export Feedback Toast / Modal Placeholder -->
+<div class="hidden fixed bottom-6 right-6 z-50 p-4 rounded-xl bg-primary-container text-on-primary shadow-2xl flex items-center gap-3" id="exportModal">
+<span class="material-symbols-outlined text-secondary-fixed">downloading</span>
+<div>
+<div class="font-label-md text-label-md font-bold">Generating Portfolio Report</div>
+<div class="font-body-sm text-body-sm text-on-primary-container">Emaar_Misr_Q4_Inventory_Audit.pdf is ready</div>
+</div>
+<button class="p-1 rounded hover:bg-surface-container-lowest/10" onclick="document.getElementById('exportModal').classList.add('hidden')">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<script>
+    // Lightweight interactions for table hover and action states
+    document.addEventListener('DOMContentLoaded', () => {
+      // Auto dismiss modal on background click
+      const modal = document.getElementById('quickUnitModal');
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.add('hidden');
+      });
+    });
+  </script>
+</div></main></div></body></html>

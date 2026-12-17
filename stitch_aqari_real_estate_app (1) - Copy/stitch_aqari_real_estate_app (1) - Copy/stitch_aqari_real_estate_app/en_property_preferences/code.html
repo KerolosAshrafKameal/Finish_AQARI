@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fbf9f5;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#7887a5", "secondary-container": "#fedeb2", "surface-tint": "#505f7b", "tertiary-fixed-dim": "#4edea3", "surface-container": "#efeeea", "surface-container-low": "#f5f3ef", "on-surface": "#1b1c1a", "on-primary-fixed-variant": "#384762", "inverse-primary": "#b8c7e7", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "on-secondary": "#ffffff", "surface-container-highest": "#e4e2de", "on-primary-fixed": "#0b1b34", "inverse-surface": "#30312e", "surface-dim": "#dbdad6", "error": "#ba1a1a", "outline-variant": "#c5c6ce", "primary-container": "#0f1f38", "on-secondary-fixed-variant": "#584323", "secondary-fixed-dim": "#e0c298", "on-surface-variant": "#44474d", "on-primary": "#ffffff", "primary-fixed-dim": "#b8c7e7", "on-background": "#1b1c1a", "inverse-on-surface": "#f2f0ed", "tertiary": "#000904", "secondary-fixed": "#fedeb2", "on-secondary-container": "#78603e", "surface-container-lowest": "#ffffff", "on-error": "#ffffff", "primary-fixed": "#d6e3ff", "on-tertiary-fixed-variant": "#005236", "tertiary-container": "#002516", "on-tertiary-fixed": "#002113", "surface-variant": "#e4e2de", "background": "#fbf9f5", "surface": "#fbf9f5", "secondary": "#725b38", "outline": "#75777e", "primary": "#000616", "tertiary-fixed": "#6ffbbe", "on-secondary-fixed": "#281800", "surface-bright": "#fbf9f5", "on-tertiary-container": "#009a6a", "surface-container-high": "#eae8e4", "on-error-container": "#93000a" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "margin": "1.25rem", "gutter": "1rem", "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, fontFamily: { "body-sm": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"], "label-lg": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "label-md": ["Inter"] }, fontSize: { "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,31,56,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Back" class="w-11 h-11 -ml-space-xs flex items-center justify-center text-on-surface hover:text-secondary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface tracking-tight line-clamp-1">En   Property Preferences</h1></div><div class="flex items-center"><img alt="AQARI Logo" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full pb-safe">
+<!-- Toast Notification Preview -->
+<div class="mx-margin mt-space-sm mb-space-xs p-space-sm bg-surface-container-lowest shadow-md rounded-xl flex items-center justify-between transition-all duration-300" id="toast-notification">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">AI Engine Synchronized</p>
+<p class="font-body-sm text-body-sm text-on-surface truncate">Preferences updated • 142 luxury matches ready</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1" onclick="document.getElementById('toast-notification').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Intro Hero Card -->
+<div class="px-margin pt-space-xs pb-space-sm">
+<div class="bg-surface-container-low rounded-2xl p-space-md shadow-sm relative overflow-hidden">
+<!-- Watermark Logo placement -->
+<img alt="AQARI" class="absolute -right-6 -bottom-6 w-32 h-auto opacity-10 pointer-events-none select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU3K4em5mAX2JM3VafHkMwTLHqY3ECat6h2wKL5PbiyKRlp7NIK4M7NuR-l5x3VynZlET5pD1r1hd9Gi65ID7tIxbEVlelo7QnsJvaRQZ1XXzhkr4Szp8txbvtqCtyh4_x1SLjTNMGy4MIl_3xEpu6a1sC7HS9eJp2W4IBhZIxBXLcT167lEgkJZ-ZEyk2e4FqB10KNlWYz6lF9tyrwvGyZsrYTQxQimDCAtMEnUhgNKc3tCZ-VfmHIA"/>
+<div class="flex items-center justify-between gap-space-sm mb-space-sm relative z-10">
+<div class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide uppercase">Smart Personalization Active</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Step 2 of 2</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary-container mb-space-xs relative z-10">Tailor Your AQARI Experience</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed relative z-10">
+        Define your luxury living goals, top Egyptian districts, and financial models. Our algorithmic curator tunes private feeds and exclusive developer launches in real time.
+      </p>
+</div>
+</div>
+<!-- Interactive Questionnaire Form Container -->
+<div class="px-margin flex flex-col gap-space-lg pt-space-xs">
+<!-- Section 1: Property Purpose -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-primary-container">Property Purpose</label>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Multi-select</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select all intentions shaping your portfolio today</p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Purpose Card 1: Residential (Active) -->
+<button class="purpose-pill flex items-center justify-between p-space-sm rounded-xl bg-primary-container text-on-primary shadow-sm text-left transition-all" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">home</span>
+<span class="font-label-md text-label-md truncate">Residential Living</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed shrink-0">check_circle</span>
+</button>
+<!-- Purpose Card 2: Investment (Active - triggers Section 7) -->
+<button class="purpose-pill flex items-center justify-between p-space-sm rounded-xl bg-primary-container text-on-primary shadow-sm text-left transition-all" id="btn-purpose-investment" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">trending_up</span>
+<span class="font-label-md text-label-md truncate">Investment</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed shrink-0">check_circle</span>
+</button>
+<!-- Purpose Card 3: Vacation Home -->
+<button class="purpose-pill flex items-center justify-between p-space-sm rounded-xl bg-surface-container-lowest text-on-surface shadow-sm text-left hover:bg-surface-container-low transition-all" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-[20px] text-secondary">beach_access</span>
+<span class="font-label-md text-label-md truncate">Vacation Home</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline-variant shrink-0">radio_button_unchecked</span>
+</button>
+<!-- Purpose Card 4: Commercial -->
+<button class="purpose-pill flex items-center justify-between p-space-sm rounded-xl bg-surface-container-lowest text-on-surface shadow-sm text-left hover:bg-surface-container-low transition-all" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-[20px] text-secondary">apartment</span>
+<span class="font-label-md text-label-md truncate">Commercial Asset</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline-variant shrink-0">radio_button_unchecked</span>
+</button>
+</div>
+</section>
+<!-- Section 2: Preferred Property Types -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-primary-container">Preferred Property Types</label>
+<span class="font-label-sm text-label-sm text-secondary font-medium">5 Selected</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<!-- Selected Items -->
+<button class="px-space-md py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span> Apartment
+        </button>
+<button class="px-space-md py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span> Standalone Villa
+        </button>
+<button class="px-space-md py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span> Penthouse
+        </button>
+<button class="px-space-md py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span> Townhouse / Twin
+        </button>
+<!-- Unselected Items -->
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Duplex
+        </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Studio
+        </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Serviced Hotel Suite
+        </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Executive Office
+        </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Commercial Retail
+        </button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-low" type="button">
+          Prime Land Plot
+        </button>
+</div>
+</section>
+<!-- Section 3: Preferred Locations (Egyptian Real Estate) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col">
+<label class="font-headline-sm text-headline-sm text-primary-container">Preferred Locations &amp; Districts</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prioritize key metropolitan hubs, coasts, and master developments</p>
+</div>
+<!-- Governorate Selector -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">map</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Metropolitan Area</span>
+<span class="font-label-lg text-label-lg text-on-surface">Cairo &amp; Giza (Greater Cairo Region)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary">expand_more</span>
+</div>
+<!-- Search & Add Input Box -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-secondary text-[20px]">search</span>
+<input class="w-full h-12 pl-11 pr-space-md bg-surface-container-lowest rounded-xl font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none shadow-sm" placeholder="Add compound or area (e.g., Palm Hills, Mivida, Marassi)..." type="text"/>
+<button aria-label="Add location" class="absolute right-2 px-space-sm py-1 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary transition-colors" type="button">
+          Add
+        </button>
+</div>
+<!-- Active Removable Badges -->
+<div class="flex flex-col gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase tracking-wider">Active Search Zones (4)</span>
+<div class="flex flex-wrap gap-2">
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>New Cairo (Fifth Settlement &amp; Golden Square)</span>
+<button aria-label="Remove zone" class="w-4 h-4 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error ml-1" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>Sheikh Zayed &amp; 6th of October</span>
+<button aria-label="Remove zone" class="w-4 h-4 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error ml-1" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">water</span>
+<span>El Gouna (Red Sea Coast)</span>
+<button aria-label="Remove zone" class="w-4 h-4 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error ml-1" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">domain</span>
+<span>New Administrative Capital (CBD &amp; R7)</span>
+<button aria-label="Remove zone" class="w-4 h-4 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error ml-1" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Budget Range & Currency -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<label class="font-headline-sm text-headline-sm text-primary-container">Budget Range</label>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Calibrate total acquisition capacity</span>
+</div>
+<!-- Currency Selector Tabs -->
+<div class="flex bg-surface-container-low p-1 rounded-xl shadow-sm">
+<button class="px-space-sm py-1 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm" type="button">EGP (ج.م)</button>
+<button class="px-space-sm py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">USD ($)</button>
+<button class="px-space-sm py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">EUR (€)</button>
+</div>
+</div>
+<!-- Min & Max Cards -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-medium">Minimum Budget</span>
+<span class="font-headline-sm text-headline-sm text-primary-container mt-1">5,000,000</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">EGP (~$102K)</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-medium">Maximum Budget</span>
+<span class="font-headline-sm text-headline-sm text-primary-container mt-1">35,000,000</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">EGP (~$715K)</span>
+</div>
+</div>
+<!-- Dual Range Slider Simulation -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="relative w-full h-8 flex items-center">
+<!-- Background Track -->
+<div class="w-full h-2 bg-surface-container-highest rounded-full"></div>
+<!-- Filled Active Track -->
+<div class="absolute left-[15%] right-[25%] h-2 bg-secondary rounded-full"></div>
+<!-- Min Handle -->
+<div class="absolute left-[15%] -translate-x-1/2 w-6 h-6 rounded-full bg-primary-container shadow-md flex items-center justify-center cursor-grab">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed"></div>
+</div>
+<!-- Max Handle -->
+<div class="absolute right-[25%] translate-x-1/2 w-6 h-6 rounded-full bg-primary-container shadow-md flex items-center justify-center cursor-grab">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed"></div>
+</div>
+</div>
+<!-- Presets Row -->
+<div class="flex items-center justify-between gap-1 overflow-x-auto pb-1">
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm hover:bg-secondary-container whitespace-nowrap" type="button">Up to 10M</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm whitespace-nowrap shadow-sm" type="button">10M - 25M</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm hover:bg-secondary-container whitespace-nowrap" type="button">25M - 50M</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm hover:bg-secondary-container whitespace-nowrap" type="button">50M+ EGP</button>
+</div>
+</div>
+</section>
+<!-- Section 5: Unit Specifications & Refinements -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col">
+<label class="font-headline-sm text-headline-sm text-primary-container">Unit Specifications &amp; Features</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fine-tune floor plans, area, and finishings</p>
+</div>
+<!-- Bedrooms Stepper Row -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium">Minimum Bedrooms</span>
+<div class="grid grid-cols-6 gap-1 bg-surface-container-lowest p-1 rounded-xl shadow-sm">
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">Any</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">1+</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">2+</button>
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md text-center shadow-sm" type="button">3+</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">4+</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">5+</button>
+</div>
+</div>
+<!-- Bathrooms Stepper Row -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium">Minimum Bathrooms</span>
+<div class="grid grid-cols-4 gap-1 bg-surface-container-lowest p-1 rounded-xl shadow-sm">
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">Any</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">2+</button>
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md text-center shadow-sm" type="button">3+</button>
+<button class="py-2 rounded-lg text-on-surface-variant font-label-md text-label-md text-center" type="button">4+</button>
+</div>
+</div>
+<!-- Built-Up Area (m2) Slider -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-medium">Min. Built-up Area</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary-container">220</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">m² (2,368 sq ft)</span>
+</div>
+</div>
+<div class="relative w-full h-3 flex items-center">
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full"></div>
+<div class="absolute left-0 w-2/5 h-1.5 bg-secondary rounded-full"></div>
+<div class="absolute left-2/5 -translate-x-1/2 w-5 h-5 rounded-full bg-primary-container shadow-sm"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>80 m²</span>
+<span>Targeting mid-to-large layouts</span>
+<span>600+ m²</span>
+</div>
+</div>
+<!-- Finishing Level Chips -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium">Finishing Level</span>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2.5 px-space-sm rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm text-left" type="button">
+            Core &amp; Shell (Unfinished)
+          </button>
+<button class="py-2.5 px-space-sm rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm text-left" type="button">
+            Semi-Finished
+          </button>
+<button class="py-2.5 px-space-sm rounded-xl bg-primary-container text-on-primary font-label-md text-label-md shadow-sm text-left flex items-center justify-between" type="button">
+<span>Fully Finished</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span>
+</button>
+<button class="py-2.5 px-space-sm rounded-xl bg-primary-container text-on-primary font-label-md text-label-md shadow-sm text-left flex items-center justify-between" type="button">
+<span>Ultra-Super Lux</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check</span>
+</button>
+</div>
+</div>
+<!-- Property Delivery & Stage -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-medium">Delivery Phase &amp; Condition</span>
+<div class="grid grid-cols-3 gap-1.5">
+<button class="p-2 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm text-center" type="button">
+            New Launch / Off-Plan
+          </button>
+<button class="p-2 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm text-center" type="button">
+            Primary Developer
+          </button>
+<button class="p-2 rounded-xl bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm text-center flex flex-col items-center justify-center" type="button">
+<span>Secondary Resale</span>
+<span class="font-label-sm text-[10px] text-secondary-fixed">Immediate</span>
+</button>
+</div>
+</div>
+<!-- Amenities & Essentials Checklist -->
+<div class="flex flex-col gap-space-xs pt-1">
+<span class="font-label-md text-label-md text-on-surface font-medium">Must-Have Amenities &amp; Views</span>
+<div class="bg-surface-container-lowest rounded-2xl p-space-sm shadow-sm flex flex-col divide-y divide-surface-container">
+<!-- Item 1 -->
+<label class="flex items-center justify-between py-2 cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">garage_home</span>
+<span class="font-body-md text-body-md text-on-surface">Dedicated Underground Parking</span>
+</div>
+<div class="w-5 h-5 rounded bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</label>
+<!-- Item 2 -->
+<label class="flex items-center justify-between py-2 cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">pool</span>
+<span class="font-body-md text-body-md text-on-surface">Private / Clubhouse Swimming Pool</span>
+</div>
+<div class="w-5 h-5 rounded bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</label>
+<!-- Item 3 -->
+<label class="flex items-center justify-between py-2 cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">shield</span>
+<span class="font-body-md text-body-md text-on-surface">Gated Compound 24/7 Security</span>
+</div>
+<div class="w-5 h-5 rounded bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</label>
+<!-- Item 4 -->
+<label class="flex items-center justify-between py-2 cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">water_lux</span>
+<span class="font-body-md text-body-md text-on-surface">Water Lagoon or Golf Course View</span>
+</div>
+<div class="w-5 h-5 rounded bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</label>
+<!-- Item 5 -->
+<label class="flex items-center justify-between py-2 cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-outline text-[20px]">person_pin_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Maid's Quarters &amp; Driver Suite</span>
+</div>
+<div class="w-5 h-5 rounded bg-surface-container-high flex items-center justify-center">
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Section 6: Conditional Investment Preferences (Active because 'Investment' is checked) -->
+<section class="flex flex-col gap-space-sm" id="investment-section">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-md relative overflow-hidden">
+<!-- Accent Banner Trim -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-secondary-fixed via-secondary to-primary-container"></div>
+<div class="flex items-center justify-between mb-space-sm pt-1">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[20px]">work</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Investment Portfolio Criteria</h3>
+<p class="font-label-sm text-label-sm text-secondary font-medium">Active Conditional Strategy Flow</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary">trending_up</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Strategy Focus -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Primary Financial Objective</span>
+<div class="grid grid-cols-3 gap-1 bg-surface-container-low p-1 rounded-xl">
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">Rental Yield</button>
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">Capital Gains</button>
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm text-center shadow-sm" type="button">Balanced / Both</button>
+</div>
+</div>
+<!-- Target Investment Horizon -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Target Holding Horizon</span>
+<div class="grid grid-cols-3 gap-1 bg-surface-container-low p-1 rounded-xl">
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">Short (1-2y)</button>
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm text-center shadow-sm" type="button">Medium (3-5y)</button>
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">Long (5-10y+)</button>
+</div>
+</div>
+<!-- Target Asset Class -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Target High-Performance Asset</span>
+<div class="flex flex-col gap-1.5">
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between text-on-surface cursor-pointer">
+<span class="font-label-md text-label-md">Residential Buy-to-Let (New Cairo / Zayed)</span>
+<span class="material-symbols-outlined text-[18px] text-outline">radio_button_unchecked</span>
+</div>
+<div class="p-space-sm rounded-xl bg-primary-container text-on-primary flex items-center justify-between shadow-sm cursor-pointer">
+<div>
+<span class="font-label-md text-label-md block">Branded Hotel Residences</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Managed Hospitality Operator (Red Sea &amp; Cairo)</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">check_circle</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between text-on-surface cursor-pointer">
+<span class="font-label-md text-label-md">Commercial Medical Clinics &amp; Strip Malls</span>
+<span class="material-symbols-outlined text-[18px] text-outline">radio_button_unchecked</span>
+</div>
+</div>
+</div>
+<!-- Risk Profile -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Risk &amp; Developer Tolerance</span>
+<div class="grid grid-cols-3 gap-1 bg-surface-container-low p-1 rounded-xl">
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm text-center shadow-sm" type="button">Blue-Chip Only</button>
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">Emerging Hubs</button>
+<button class="py-2 rounded-lg text-on-surface font-label-sm text-label-sm text-center" type="button">High Growth</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: AI Personalization Legal / Algorithmic Note -->
+<div class="bg-surface-container-low rounded-2xl p-space-md shadow-sm flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-fixed-variant mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-label-md text-label-md font-semibold text-primary-container">AQARI AI Personalization Note</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          The selected parameters directly calibrate our machine learning matching algorithm, listing priority scores, and push alerts. Preferences do not constitute a financial guarantee of future rental yields, resale appreciation, or property availability.
+        </p>
+</div>
+</div>
+<!-- Section 8: Bottom Actions -->
+<div class="flex flex-col gap-space-sm pt-space-xs pb-space-lg">
+<!-- Primary Save CTA -->
+<button class="w-full h-13 py-3.5 px-space-md bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg shadow-md flex items-center justify-center gap-space-xs active:scale-[0.99] transition-transform" id="btn-save-prefs" type="button">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">bookmark_added</span>
+<span>Save Preferences</span>
+</button>
+<!-- Secondary Ghost CTA Row -->
+<div class="flex items-center justify-between px-space-xs pt-1">
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset All</span>
+</button>
+<button class="font-label-md text-label-md text-secondary hover:underline transition-all" onclick="history.back()" type="button">
+          Skip for Now
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for toggling investment panel visibility
+  document.addEventListener('DOMContentLoaded', () => {
+    const investBtn = document.getElementById('btn-purpose-investment');
+    const investSection = document.getElementById('investment-section');
+    const saveBtn = document.getElementById('btn-save-prefs');
+    const toast = document.getElementById('toast-notification');
+
+    if (investBtn && investSection) {
+      investBtn.addEventListener('click', () => {
+        const isHidden = investSection.classList.contains('hidden');
+        if (isHidden) {
+          investSection.classList.remove('hidden');
+          investBtn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+          investBtn.classList.add('bg-primary-container', 'text-on-primary');
+        } else {
+          investSection.classList.add('hidden');
+          investBtn.classList.remove('bg-primary-container', 'text-on-primary');
+          investBtn.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        }
+      });
+    }
+
+    if (saveBtn && toast) {
+      saveBtn.addEventListener('click', () => {
+        toast.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  });
+</script></main></body></html>

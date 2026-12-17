@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container": "#efeeea", "on-primary-fixed-variant": "#384762", "primary-fixed-dim": "#b8c7e7", "tertiary-container": "#002516", "error": "#ba1a1a", "outline": "#75777e", "on-secondary-container": "#78603e", "on-secondary-fixed-variant": "#584323", "surface-container-high": "#eae8e4", "secondary-fixed": "#fedeb2", "tertiary-fixed-dim": "#4edea3", "inverse-primary": "#b8c7e7", "primary-container": "#0f1f38", "error-container": "#ffdad6", "outline-variant": "#c5c6ce", "on-primary-container": "#7887a5", "on-tertiary": "#ffffff", "surface-container-low": "#f5f3ef", "surface": "#fbf9f5", "surface-tint": "#505f7b", "secondary-fixed-dim": "#e0c298", "on-primary-fixed": "#0b1b34", "surface-variant": "#e4e2de", "on-tertiary-container": "#009a6a", "surface-bright": "#fbf9f5", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "secondary": "#725b38", "secondary-container": "#fedeb2", "on-tertiary-fixed": "#002113", "on-secondary": "#ffffff", "inverse-surface": "#30312e", "background": "#fbf9f5", "on-background": "#1b1c1a", "tertiary-fixed": "#6ffbbe", "on-tertiary-fixed-variant": "#005236", "on-secondary-fixed": "#281800", "primary-fixed": "#d6e3ff", "tertiary": "#000904", "surface-container-highest": "#e4e2de", "on-surface-variant": "#44474d", "on-error-container": "#93000a", "primary": "#000616", "inverse-on-surface": "#f2f0ed", "on-surface": "#1b1c1a", "on-error": "#ffffff", "surface-dim": "#dbdad6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.25rem", "gutter": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "body-md": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "headline-md": ["Inter"], "label-lg": ["Inter"], "body-sm": ["Inter"], "headline-xl": ["Inter"], "label-md": ["Inter"], "body-lg": ["Inter"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] flex items-center justify-center -ml-2 rounded-full text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">close</span></button></div><div class="flex-1 text-center"><h1 class="font-headline-sm text-headline-sm text-primary tracking-tight">Property Filters</h1></div><div class="flex items-center gap-space-sm"><button class="min-h-[44px] px-space-xs flex items-center justify-center font-label-md text-label-md text-secondary hover:text-on-surface transition-colors" type="button">Reset All</button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-surface-variant" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-margin pb-space-lg gap-space-lg">
+<!-- Active Filter Status Sub-bar -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>5 Active Filters</span>
+</span>
+<span class="font-body-sm text-body-sm text-outline">Refining 1,840 properties</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Verified Live</span>
+</div>
+</div>
+<!-- SECTION 1: PROPERTY PURPOSE -->
+<div class="p-1 rounded-xl bg-surface-container flex items-center shadow-sm">
+<button class="flex-1 py-2.5 rounded-lg bg-surface-container-lowest text-primary font-label-lg text-label-lg shadow-sm text-center transition-all" type="button">
+      For Sale
+    </button>
+<button class="flex-1 py-2.5 rounded-lg text-outline font-label-lg text-label-lg text-center hover:text-on-surface transition-all" type="button">
+      For Rent
+    </button>
+</div>
+<!-- SECTION 2: LOCATION HIERARCHY -->
+<div class="flex flex-col gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span>Location Hierarchy</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded">Egypt Prime</span>
+</div>
+<div class="grid grid-cols-1 gap-2.5 pt-space-xs">
+<!-- Country & Governorate -->
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline">Country</label>
+<div class="h-11 px-3 rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface font-body-md text-body-md">
+<span class="truncate">Egypt (مصر)</span>
+<span class="material-symbols-outlined text-[18px] text-outline">lock</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline">Governorate</label>
+<div class="h-11 px-3 rounded-lg bg-surface-container-low flex items-center justify-between text-primary font-body-md text-body-md">
+<span class="truncate">Cairo (القاهرة)</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">expand_more</span>
+</div>
+</div>
+</div>
+<!-- City -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline">City</label>
+<div class="h-11 px-3 rounded-lg bg-surface-container-low flex items-center justify-between text-primary font-body-md text-body-md">
+<span class="font-headline-sm text-label-lg">New Cairo (القاهرة الجديدة)</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">expand_more</span>
+</div>
+</div>
+<!-- District / Compound -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline">District / Prestige Compound</label>
+<div class="h-11 px-3 rounded-lg bg-surface-container-low flex items-center justify-between text-primary font-body-md text-body-md">
+<div class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[16px] text-secondary">domain</span>
+<span class="truncate">Golden Square / Fifth Settlement</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-secondary">expand_more</span>
+</div>
+</div>
+<!-- Neighborhood -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline">Neighborhood / Sector</label>
+<div class="h-11 px-3 rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface font-body-md text-body-md">
+<span class="text-outline">All Neighborhoods</span>
+<span class="material-symbols-outlined text-[18px] text-outline">tune</span>
+</div>
+</div>
+</div>
+<!-- Map Preview Trigger -->
+<div class="mt-space-xs pt-space-xs">
+<div class="relative w-full h-24 rounded-lg bg-cover bg-center overflow-hidden flex items-end p-2.5 group cursor-pointer shadow-sm" data-location="New Cairo Golden Square, Cairo, Egypt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRm3HQn5Xqm8lgcKkUIa-Bzd4HuKCpnDT9jynryjy3qDZyUHVqIGWPA6arykraUKfuUrP7SQZtaeO2eGaJ0YRp3t3ZRvS8U1v8JHXdsL7r0snJAJGH1hP2YM4M2w8cwkwvago0jZOnGKJ9Bzk9HmXAFt2KPNmqiWhmSYr2oa1r1eevwwlJcefI1w2BMB5ejQSHvNeFdK_tnEuXL7Y3SzKSYd7kHTXiXUTDg8zPHEZ5')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/30 to-transparent"></div>
+<div class="relative z-10 w-full flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">map</span>
+<span class="font-label-md text-label-md">Pinpoint on Interactive Masterplan</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-lowest/20 backdrop-blur-md">Explore</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: PROPERTY TYPE -->
+<div class="flex flex-col gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<h2 class="text-primary font-headline-sm text-headline-sm">Property Type</h2>
+<span class="font-body-sm text-body-sm text-secondary">2 Selected</span>
+</div>
+<div class="flex flex-wrap gap-2 pt-space-xs">
+<!-- Apartment -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">apartment</span>
+<span>Apartment</span>
+</button>
+<!-- Villa (Selected) -->
+<button class="h-9 px-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-md flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed" style="font-variation-settings: 'FILL' 1;">villa</span>
+<span>Villa</span>
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<!-- Duplex -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">layers</span>
+<span>Duplex</span>
+</button>
+<!-- Penthouse (Selected) -->
+<button class="h-9 px-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-md flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed" style="font-variation-settings: 'FILL' 1;">roofing</span>
+<span>Penthouse</span>
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<!-- Townhouse -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">holiday_village</span>
+<span>Townhouse</span>
+</button>
+<!-- Twin House -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">cottage</span>
+<span>Twin House</span>
+</button>
+<!-- Standalone House -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">home</span>
+<span>Standalone</span>
+</button>
+<!-- Commercial Unit -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">storefront</span>
+<span>Commercial</span>
+</button>
+<!-- Office -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">desk</span>
+<span>Office</span>
+</button>
+<!-- Land -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">landscape</span>
+<span>Land</span>
+</button>
+<!-- Administrative -->
+<button class="h-9 px-3.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">corporate_fare</span>
+<span>Administrative</span>
+</button>
+</div>
+</div>
+<!-- SECTION 4: PRICE RANGE (EGP) -->
+<div class="flex flex-col gap-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">payments</span>
+<h2 class="text-primary font-headline-sm text-headline-sm">Price Range (EGP)</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline">In Egyptian Pounds</span>
+</div>
+<!-- Inputs Dual -->
+<div class="grid grid-cols-2 gap-3">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Minimum</span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">15,000,000</span>
+<span class="font-body-sm text-body-sm text-secondary">EGP</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Maximum</span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">45,000,000</span>
+<span class="font-body-sm text-body-sm text-secondary">EGP</span>
+</div>
+</div>
+<!-- Dual Slider Visualization -->
+<div class="px-2 py-2 flex flex-col gap-2">
+<div class="relative w-full h-2 bg-surface-container rounded-full overflow-hidden flex items-center">
+<!-- Range highlight bar -->
+<div class="absolute left-[25%] right-[25%] h-full bg-primary-container rounded-full"></div>
+</div>
+<div class="relative w-full h-4 -mt-3 pointer-events-none">
+<!-- Handle Min -->
+<div class="absolute left-[25%] -translate-x-1/2 w-5 h-5 bg-surface-container-lowest rounded-full shadow-md flex items-center justify-center pointer-events-auto">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary"></div>
+</div>
+<!-- Handle Max -->
+<div class="absolute left-[75%] -translate-x-1/2 w-5 h-5 bg-surface-container-lowest rounded-full shadow-md flex items-center justify-center pointer-events-auto">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-outline pt-1">
+<span>5M EGP</span>
+<span>25M EGP</span>
+<span>60M+ EGP</span>
+</div>
+</div>
+<!-- Quick Presets -->
+<div class="grid grid-cols-4 gap-1.5 pt-1">
+<button class="py-1.5 px-1 rounded-lg bg-surface-container-low text-center font-label-sm text-label-sm text-on-surface hover:bg-surface-container transition-colors truncate" type="button">
+        < 10M
+      </button>
+<button class="py-1.5 px-1 rounded-lg bg-surface-container-low text-center font-label-sm text-label-sm text-on-surface hover:bg-surface-container transition-colors truncate" type="button">
+        10M - 25M
+      </button>
+<button class="py-1.5 px-1 rounded-lg bg-secondary-container text-center font-label-sm text-label-sm text-on-secondary-container shadow-sm truncate" type="button">
+        25M - 50M
+      </button>
+<button class="py-1.5 px-1 rounded-lg bg-surface-container-low text-center font-label-sm text-label-sm text-on-surface hover:bg-surface-container transition-colors truncate" type="button">
+        50M+
+      </button>
+</div>
+</div>
+<!-- SECTION 5: AREA (m²) -->
+<div class="flex flex-col gap-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">square_foot</span>
+<h2 class="text-primary font-headline-sm text-headline-sm">Built-up Area (m²)</h2>
+</div>
+<span class="font-label-md text-label-md text-secondary">200 — 650 m²</span>
+</div>
+<!-- Area Slider Simulation -->
+<div class="flex flex-col gap-2 px-2">
+<div class="relative w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute left-[20%] right-[30%] h-full bg-primary-container rounded-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>80 m²</span>
+<span>350 m²</span>
+<span>1,200+ m²</span>
+</div>
+</div>
+<!-- Area Quick Presets -->
+<div class="grid grid-cols-3 gap-2">
+<button class="py-2 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md text-center hover:bg-surface-container transition-colors" type="button">
+        100 - 200 m²
+      </button>
+<button class="py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md text-center shadow-sm" type="button">
+        200 - 400 m²
+      </button>
+<button class="py-2 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md text-center hover:bg-surface-container transition-colors" type="button">
+        400+ m²
+      </button>
+</div>
+</div>
+<!-- SECTION 6: PROPERTY DETAILS -->
+<div class="flex flex-col gap-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<h2 class="text-primary font-headline-sm text-headline-sm">Interior Specifications</h2>
+<!-- Bedrooms -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-primary">Bedrooms</span>
+<span class="font-body-sm text-body-sm text-outline">Selected: 4 Beds</span>
+</div>
+<div class="grid grid-cols-6 gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">Studio</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">1</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">2</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">3</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md bg-primary-container text-on-primary shadow-sm" type="button">4</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">5+</button>
+</div>
+</div>
+<!-- Bathrooms -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-primary">Bathrooms</span>
+<span class="font-body-sm text-body-sm text-outline">Selected: 4 Baths</span>
+</div>
+<div class="grid grid-cols-5 gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">1</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">2</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">3</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md bg-primary-container text-on-primary shadow-sm" type="button">4</button>
+<button class="py-1.5 rounded-md text-center font-label-md text-label-md text-outline hover:text-on-surface" type="button">5+</button>
+</div>
+</div>
+<!-- Floor Level Selection -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary">Floor Preference</label>
+<div class="h-11 px-3.5 rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface font-body-md text-body-md">
+<span class="text-primary">Penthouse / Highest Levels</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">expand_more</span>
+</div>
+</div>
+<!-- Furnishing Status -->
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-primary">Furnishing</span>
+<div class="flex flex-wrap gap-2">
+<button class="h-8 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md" type="button">Any</button>
+<button class="h-8 px-3 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm" type="button">Furnished</button>
+<button class="h-8 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md" type="button">Semi-Furnished</button>
+<button class="h-8 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md" type="button">Unfurnished</button>
+</div>
+</div>
+<!-- Finishing Status -->
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-primary">Finishing Standard</span>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 px-3 rounded-lg bg-surface-container-low text-left font-label-md text-label-md text-on-surface flex items-center justify-between" type="button">
+<span>Core & Shell</span>
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span>
+</button>
+<button class="py-2 px-3 rounded-lg bg-surface-container-low text-left font-label-md text-label-md text-on-surface flex items-center justify-between" type="button">
+<span>Semi-Finished</span>
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span>
+</button>
+<button class="py-2 px-3 rounded-lg bg-surface-container-low text-left font-label-md text-label-md text-on-surface flex items-center justify-between" type="button">
+<span>Fully Finished</span>
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span>
+</button>
+<button class="py-2 px-3 rounded-lg bg-primary-container text-left font-label-md text-label-md text-on-primary flex items-center justify-between shadow-sm" type="button">
+<span>Ultra Super Lux</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">done</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SECTION 7: PROPERTY CONDITION -->
+<div class="flex flex-col gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<h2 class="text-primary font-headline-sm text-headline-sm">Handover Status & Condition</h2>
+<div class="grid grid-cols-2 gap-2.5 pt-space-xs">
+<!-- Ready to move (Active) -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1.5 shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+            Immediate
+          </span>
+<span class="material-symbols-outlined text-[18px] text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary pt-1">Ready to Move</span>
+<span class="font-body-sm text-body-sm text-outline">Keys handed upon contract</span>
+</div>
+<!-- Under Construction -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-outline bg-surface-container px-2 py-0.5 rounded-full">
+            Installments
+          </span>
+<span class="w-4 h-4 rounded-full bg-surface-container-highest"></span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface pt-1">Under Construction</span>
+<span class="font-body-sm text-body-sm text-outline">2025 – 2028 Delivery</span>
+</div>
+<!-- Resale -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Direct Sale</span>
+<span class="w-4 h-4 rounded-full bg-surface-container-highest"></span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Resale Properties</span>
+<span class="font-body-sm text-body-sm text-outline">Private owner deals</span>
+</div>
+<!-- Primary New Property -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary">Developer</span>
+<span class="w-4 h-4 rounded-full bg-surface-container-highest"></span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Developer Launches</span>
+<span class="font-body-sm text-body-sm text-outline">0% Buyer Commission</span>
+</div>
+</div>
+</div>
+<!-- SECTION 8: AI VALUE FILTER (AQARI Intelligence™) -->
+<div class="p-space-md rounded-xl bg-gradient-to-br from-primary-container via-primary-container to-primary text-on-primary shadow-md flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between relative z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">auto_awesome</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">AQARI Intelligence™</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed bg-surface-container-lowest/10 px-2 py-0.5 rounded-full backdrop-blur-sm">Exclusive Model</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline-variant relative z-10">
+      Filtered automatically against actual Egyptian land registry deeds & recent golden zone comps.
+    </p>
+<div class="flex flex-col gap-2 pt-1 relative z-10">
+<!-- Option 1: Selected -->
+<div class="p-3 rounded-lg bg-surface-container-lowest/15 backdrop-blur-md flex items-center justify-between shadow-sm cursor-pointer">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-primary">Below AI Estimated Value</span>
+<span class="text-[10px] px-1.5 py-0.2 rounded bg-tertiary-fixed-dim text-tertiary-container font-bold">HIGH ROI</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">Priced 5-18% under fair market index</span>
+</div>
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<!-- Option 2 -->
+<div class="p-3 rounded-lg bg-surface-container-lowest/5 backdrop-blur-sm flex items-center justify-between cursor-pointer hover:bg-surface-container-lowest/10 transition-colors">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-primary/90">At Fair Market Value</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim/70">Balanced pricing aligned with current trades</span>
+</div>
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/20"></span>
+</div>
+<!-- Option 3 -->
+<div class="p-3 rounded-lg bg-surface-container-lowest/5 backdrop-blur-sm flex items-center justify-between cursor-pointer hover:bg-surface-container-lowest/10 transition-colors">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-primary/90">Premium Trophy Assets</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim/70">Ultra-rare architectural estates</span>
+</div>
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/20"></span>
+</div>
+</div>
+</div>
+<!-- SECTION 9: ADDITIONAL VERIFICATIONS & MEDIA -->
+<div class="flex flex-col gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-sm">
+<h2 class="text-primary font-headline-sm text-headline-sm">Verification & Assets</h2>
+<div class="flex flex-col divide-y divide-surface-container">
+<!-- Verified Properties -->
+<div class="py-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">Verified Properties Only</span>
+<span class="font-body-sm text-body-sm text-outline">Legal deeds reviewed by AQARI legal team</span>
+</div>
+</div>
+<!-- Luxury Switch (Checked) -->
+<div class="w-12 h-6 rounded-full bg-primary-container p-0.5 flex items-center justify-end shadow-inner cursor-pointer">
+<div class="w-5 h-5 rounded-full bg-secondary-fixed shadow"></div>
+</div>
+</div>
+<!-- Direct Owner Listings -->
+<div class="py-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[18px]">person</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Direct Owner Listings</span>
+<span class="font-body-sm text-body-sm text-outline">No broker intermediary fees</span>
+</div>
+</div>
+<!-- Luxury Switch (Unchecked) -->
+<div class="w-12 h-6 rounded-full bg-surface-container p-0.5 flex items-center justify-start shadow-inner cursor-pointer">
+<div class="w-5 h-5 rounded-full bg-surface-container-lowest shadow"></div>
+</div>
+</div>
+<!-- Properties with AI Price Estimates -->
+<div class="py-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">AI Valuation Included</span>
+<span class="font-body-sm text-body-sm text-outline">Automated yield & appreciation curves</span>
+</div>
+</div>
+<!-- Luxury Switch (Checked) -->
+<div class="w-12 h-6 rounded-full bg-primary-container p-0.5 flex items-center justify-end shadow-inner cursor-pointer">
+<div class="w-5 h-5 rounded-full bg-secondary-fixed shadow"></div>
+</div>
+</div>
+<!-- Properties with High-Res Photos -->
+<div class="py-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">High-Res Architectural Gallery</span>
+<span class="font-body-sm text-body-sm text-outline">Studio-inspected visual photography</span>
+</div>
+</div>
+<!-- Luxury Switch (Checked) -->
+<div class="w-12 h-6 rounded-full bg-primary-container p-0.5 flex items-center justify-end shadow-inner cursor-pointer">
+<div class="w-5 h-5 rounded-full bg-secondary-fixed shadow"></div>
+</div>
+</div>
+<!-- Video / Virtual Tours -->
+<div class="py-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[18px]">videocam</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">360° Walkthrough or Video</span>
+<span class="font-body-sm text-body-sm text-outline">Immersive virtual private inspection</span>
+</div>
+</div>
+<!-- Luxury Switch (Unchecked) -->
+<div class="w-12 h-6 rounded-full bg-surface-container p-0.5 flex items-center justify-start shadow-inner cursor-pointer">
+<div class="w-5 h-5 rounded-full bg-surface-container-lowest shadow"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro Delight Disclaimer Footer within scroll view -->
+<div class="py-space-xs text-center flex flex-col items-center justify-center gap-1">
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">shield_with_heart</span>
+<span>AQARI Curated Luxury Standard Guarantee</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Every filtered result is vetted against strict land ownership laws.</span>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for chips toggling
+  document.querySelectorAll('button').forEach(btn => {
+    btn.addEventListener('click', function() {
+      // Toggle ripple or slight scale effect
+      this.classList.add('scale-[0.98]');
+      setTimeout(() => this.classList.remove('scale-[0.98]'), 150);
+    });
+  });
+</script></main><aside class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(15,31,56,0.06)]"><div class="px-margin py-space-md flex items-center gap-gutter"><button class="flex-1 min-h-[48px] h-12 rounded-xl flex items-center justify-center font-label-lg text-label-lg text-secondary bg-surface-container-low hover:bg-surface-container transition-colors" type="button">Clear Selection</button><button class="flex-[2] min-h-[48px] h-12 rounded-xl flex items-center justify-center gap-space-xs font-label-lg text-label-lg bg-primary-container text-on-primary hover:bg-primary transition-colors shadow-[0_2px_10px_rgba(15,31,56,0.12)]" type="button"><span class="material-symbols-outlined text-[18px]">tune</span><span>Show Results</span></button></div></aside></body></html>

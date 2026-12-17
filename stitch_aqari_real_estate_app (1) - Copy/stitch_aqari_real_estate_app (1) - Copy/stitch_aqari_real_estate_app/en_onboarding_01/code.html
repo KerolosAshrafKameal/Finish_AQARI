@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>AQARI — Find Your Perfect Property</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            aqari: {
+              cream: '#FBF9F5',
+              navy: '#0F1F38',
+              gold: '#C5A880',
+              charcoal: '#1A1A1A',
+              muted: '#64748B',
+              border: '#E8E4DC',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          boxShadow: {
+            'luxury': '0 20px 40px -15px rgba(15, 31, 56, 0.08), 0 0 1px 1px rgba(197, 168, 128, 0.15)',
+            'floating': '0 10px 25px -5px rgba(15, 31, 56, 0.12)',
+            'button': '0 8px 20px -4px rgba(15, 31, 56, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: CustomStyles -->
+<style data-purpose="custom-styling">
+    body {
+      background-color: #F3F1EC;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    
+    /* Subtle luxury image gradient overlay */
+    .image-overlay-gradient {
+      background: linear-gradient(180deg, rgba(15, 31, 56, 0.05) 0%, rgba(15, 31, 56, 0.35) 100%);
+    }
+
+    /* Hardware acceleration & smooth rendering */
+    .smooth-render {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transform: translateZ(0);
+    }
+  </style>
+<!-- END: CustomStyles -->
+</head>
+<body class="min-h-screen flex items-center justify-center p-0 sm:p-4 text-aqari-charcoal">
+<!-- BEGIN: MobileContainer -->
+<!-- Constrained standard mobile frame (390px default viewport reference) -->
+<div class="w-full max-w-[390px] min-h-screen sm:min-h-[844px] bg-aqari-cream flex flex-col justify-between relative overflow-hidden sm:rounded-[44px] sm:shadow-2xl border border-aqari-border/60" data-purpose="mobile-viewport">
+<!-- Top Glow Accent -->
+<div class="absolute -top-24 -right-20 w-64 h-64 bg-aqari-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-28 w-60 h-60 bg-aqari-gold/5 rounded-full blur-2xl pointer-events-none"></div>
+<!-- BEGIN: TopBar -->
+<header class="pt-5 px-6 pb-2 flex items-center justify-between z-10">
+<!-- Official Brand Logo (Strict Transparent Background Requirement) -->
+<a aria-label="AQARI Real Estate Homepage" class="inline-block transition-transform duration-200 active:scale-95" href="#">
+<img alt="AQARI Luxury Real Estate" class="h-10 w-auto object-contain bg-transparent block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDKUjNUPrC9MHlgXiMNRbJb9YlbXiaNNbSE-ZcIt1OY3lG0-hPdWnlUbB3f_jmM7vzPEW1VnB3Z5Y7U2mf-d_q84dv41PHf7YqL65LfdIClCJQgRACOC-Z5FqAAcAyq8cQmw8_Fl8h5o6adRRdQ-LNCeHjMBTEr-1Mt1SRxIcU0m_KcrOnzCea4i1lrbds6HwoATT1j0INiP0m28nMDTf1AFNcOv5HPSAol09dmarfBNTx4Acyb3mtbg"/>
+</a>
+<!-- Quick Action: Skip -->
+<button aria-label="Skip onboarding steps" class="text-xs uppercase tracking-widest font-semibold text-aqari-muted hover:text-aqari-navy px-3 py-1.5 rounded-full transition-colors duration-200" data-purpose="skip-onboarding-button" type="button">
+        Skip
+      </button>
+</header>
+<!-- END: TopBar -->
+<!-- BEGIN: VisualSection -->
+<section aria-label="Featured Property Showcase" class="px-5 pt-3 pb-2 flex-shrink-0 relative z-10">
+<div class="relative w-full aspect-[4/3.7] rounded-[28px] overflow-hidden shadow-luxury border border-white/60 group">
+<!-- Main Luxury Compound Photography -->
+<img alt="High-end luxury modern villa compound in New Cairo Egypt, contemporary architecture with warm stone facades, lush landscaped palms, illuminated swimming pool, elegant terrace, warm golden hour sunlight, architectural photography, hyper-realistic, luxury real estate editorial style" class="w-full h-full object-cover transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoZ73kRumEN2XQkZjy6nXpenZASTfb_cmbS5IV2U-4hBiKA5az6Ny31rtSxbduW8vmU2QJtJjScrEsF8JvRPSemy2h19p-6cNQe4lGSCirMtSYtHpyBCkCmvf1nMA1ViX0CFEwV4EiLqcKW8bfyfIO_CLCWFqzagtPhZNokbz7z9HxwAkycT4JEMbr5lF8P2p2HMhaIvHw6hsvPEfh1qqNqgEPeoP60hHPQSA3OE6H"/>
+<!-- Subtle Gradient for depth & badge visibility -->
+<div class="absolute inset-0 image-overlay-gradient pointer-events-none"></div>
+<!-- Floating Architectural Location Badge -->
+<div class="absolute bottom-3.5 left-3.5 right-3.5 bg-white/90 backdrop-blur-md px-3.5 py-2.5 rounded-2xl border border-white/80 shadow-floating flex items-center justify-between" data-purpose="floating-property-tag">
+<div class="flex items-center space-x-2">
+<!-- Pin Icon -->
+<span class="w-6 h-6 rounded-full bg-aqari-navy/5 flex items-center justify-center text-aqari-gold flex-shrink-0">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+<circle cx="12" cy="10" r="3"></circle>
+</svg>
+</span>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-semibold tracking-wide text-aqari-navy leading-none">New Cairo</span>
+<span class="text-[9.5px] font-medium text-aqari-muted leading-tight mt-0.5">Signature Compound Villa</span>
+</div>
+</div>
+<!-- Verified Quality Indicator -->
+<span class="text-[10px] font-semibold text-aqari-gold uppercase tracking-wider bg-aqari-gold/10 px-2 py-0.5 rounded-md">
+            Prime
+          </span>
+</div>
+</div>
+</section>
+<!-- END: VisualSection -->
+<!-- BEGIN: ContentArea -->
+<main class="px-6 pt-2 pb-3 flex flex-col justify-center text-center relative z-10 flex-grow">
+<!-- Category Tagline -->
+<div class="flex items-center justify-center gap-1.5 mb-2.5">
+<span class="w-3.5 h-[1px] bg-aqari-gold inline-block"></span>
+<span class="text-[11px] font-semibold tracking-[0.2em] uppercase text-aqari-gold">
+          Discover Egypt's Finest
+        </span>
+<span class="w-3.5 h-[1px] bg-aqari-gold inline-block"></span>
+</div>
+<!-- Main Headline -->
+<h1 class="text-[27px] sm:text-[29px] leading-[1.2] font-serif font-bold text-aqari-navy tracking-tight mb-2.5">
+        Find Your Perfect Property
+      </h1>
+<!-- Refined Description Body -->
+<p class="text-xs sm:text-[13px] leading-relaxed text-aqari-muted max-w-[310px] mx-auto">
+        Explore a curated range of high-end estates across Egypt and discover the place that truly feels like home.
+      </p>
+</main>
+<!-- END: ContentArea -->
+<!-- BEGIN: BottomNavigationArea -->
+<footer aria-label="Onboarding Controls" class="px-6 pb-8 pt-2 flex flex-col items-center z-10">
+<!-- 3-Step Progress Indicator -->
+<div aria-label="Onboarding steps" class="flex items-center justify-center space-x-2 mb-6" data-purpose="step-indicators" role="tablist">
+<!-- Step 1: Active Pill -->
+<div aria-label="Step 1 of 3" aria-selected="true" class="w-7 h-2 rounded-full bg-aqari-navy transition-all duration-300" role="tab"></div>
+<!-- Step 2: Inactive Dot -->
+<div aria-label="Step 2 of 3" aria-selected="false" class="w-2 h-2 rounded-full bg-aqari-border hover:bg-slate-300 transition-all duration-300" role="tab"></div>
+<!-- Step 3: Inactive Dot -->
+<div aria-label="Step 3 of 3" aria-selected="false" class="w-2 h-2 rounded-full bg-aqari-border hover:bg-slate-300 transition-all duration-300" role="tab"></div>
+</div>
+<!-- Primary Next Button -->
+<button class="group w-full py-3.5 px-6 rounded-2xl bg-aqari-navy text-white text-sm font-semibold tracking-wide flex items-center justify-center space-x-2 shadow-button hover:bg-aqari-navy/95 active:scale-[0.98] transition-all duration-200" data-purpose="primary-action-button" type="button">
+<span>Next</span>
+<!-- Subtle arrow with smooth forward nudge on hover -->
+<svg class="w-4 h-4 text-aqari-gold transform transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Secondary Text/Support Action -->
+<div class="mt-4 text-center">
+<a class="text-[11px] font-medium text-aqari-muted/80 hover:text-aqari-navy tracking-tight transition-colors" href="#">
+          Already have an account? <span class="font-semibold text-aqari-navy underline underline-offset-2">Sign in</span>
+</a>
+</div>
+<!-- iOS Home Indicator Spacing -->
+<div class="w-32 h-1 bg-black/15 rounded-full mt-5 mx-auto"></div>
+</footer>
+<!-- END: BottomNavigationArea -->
+</div>
+<!-- END: MobileContainer -->
+</body></html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-error-container": "#93000a", "on-primary": "#ffffff", "secondary-container": "#fedeb2", "primary-container": "#0f1f38", "tertiary-container": "#002516", "on-surface": "#1b1c1a", "on-secondary-fixed-variant": "#584323", "primary": "#000616", "surface-bright": "#fbf9f5", "surface-variant": "#e4e2de", "inverse-on-surface": "#f2f0ed", "surface-dim": "#dbdad6", "background": "#fbf9f5", "tertiary": "#000904", "outline": "#75777e", "surface-tint": "#505f7b", "on-tertiary-fixed": "#002113", "error": "#ba1a1a", "on-tertiary": "#ffffff", "on-error": "#ffffff", "primary-fixed": "#d6e3ff", "surface-container-low": "#f5f3ef", "on-tertiary-fixed-variant": "#005236", "on-primary-fixed-variant": "#384762", "inverse-surface": "#30312e", "secondary": "#725b38", "outline-variant": "#c5c6ce", "secondary-fixed-dim": "#e0c298", "on-primary-container": "#7887a5", "tertiary-fixed-dim": "#4edea3", "surface": "#fbf9f5", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "inverse-primary": "#b8c7e7", "error-container": "#ffdad6", "on-tertiary-container": "#009a6a", "surface-container-high": "#eae8e4", "on-primary-fixed": "#0b1b34", "on-background": "#1b1c1a", "secondary-fixed": "#fedeb2", "on-secondary-container": "#78603e", "on-surface-variant": "#44474d", "surface-container-highest": "#e4e2de", "tertiary-fixed": "#6ffbbe", "on-secondary-fixed": "#281800", "primary-fixed-dim": "#b8c7e7", "surface-container": "#efeeea" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-lg": "1.5rem", "margin": "1.25rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-md": "1rem" }, fontFamily: { "label-md": ["Inter"], "label-lg": ["Inter"], "headline-xl": ["Inter"], "body-sm": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "headline-md": ["Inter"], "body-lg": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"] }, fontSize: { "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-lg": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(15,31,56,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><div class="flex items-center gap-space-sm pl-space-xs"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary-container leading-none uppercase">AQARI</span><span class="h-3.5 w-px bg-outline-variant/60"></span><h1 class="font-headline-sm text-headline-sm text-on-surface truncate max-w-[170px]">Listing Specification Edit</h1></div></div><div class="flex items-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-secondary/30 shadow-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrCc29M1_j1S77uhYG4bmYDMpfnDJJ5egZUKKDtfexHCMHhPVEnK45sechxVSlvgt55T5gWNkqu5tX1aUSDNA4nCKUDUvePTp10QHISvam9Iez2_EFgBvf2IBseGnqMiavu7CDFB95NzElgR_mWxzQqIZT8NycwXkKkwiQqnNb69atEmq3p7SLnkoXEPqFeBYHdsU2hldUzZca4jWDYnt5Rrwdr2gC3Ru-47V63kgmM5FA0JihWtmg9HwH6k"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Sub-Header & Brand Banner (Natural stack, no duplicate title) -->
+<div class="px-margin pt-space-md pb-space-sm flex items-center justify-between">
+<div class="flex flex-col pr-space-sm">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Update your personal details, contact information, and preferences.
+      </p>
+</div>
+<div class="flex-shrink-0">
+<img alt="AQARI" class="h-7 w-auto object-contain pointer-events-none select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBh-NrSZWLOgEAbjevH-XX-dr7B4N5MZb94SkUsS31IOBlWnV7nNKfgJt5z8ooK2wjlt0PE5Dozvo9fOrKzAV7a2D2CL09qKvyABPQVigJcW2y8vkaUBzuqh0zTVgmf1eOyk7ZNWhuz5tZXatOiTqXLQRyu-9FluP-8ToYxoZ31C8CtCflvmSi9jE4L9tcr8zm5xt2x3jbgHbMCptkqtNb3ZK2FkG0o_bMyJC-TBu3x578IpGxQodgvA"/>
+</div>
+</div>
+<!-- Main Scrollable Form Flow -->
+<form class="flex flex-col gap-space-lg px-margin mt-space-sm" id="editProfileForm" onsubmit="event.preventDefault(); triggerSaveFeedback();">
+<!-- 1. Avatar & Photo Management Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center relative overflow-hidden">
+<!-- Subtle Decorative Architectural Background Glow -->
+<div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-secondary-container/25 blur-2xl pointer-events-none"></div>
+<!-- Avatar with Gold Accent Ring & Interactive Trigger -->
+<div class="relative group my-space-xs">
+<div class="w-28 h-28 rounded-full p-1 bg-gradient-to-tr from-secondary to-secondary-container shadow-md flex items-center justify-center">
+<img alt="Youssef Mansour" class="w-full h-full rounded-full object-cover bg-surface-container" data-alt="An executive professional portrait of an elegant Egyptian businessman in his late 30s with groomed facial hair, tailored charcoal blazer, sunlit minimalist architectural marble background, warm natural lighting, captured with high dynamic range." id="avatarImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXGWtsQtBpFt1JqGMm__RpAVaW6zO-1Lq91iJYV6f5Zo5WKkWgbZ8MOcNmiSSlLzQ905n6p697QouTmBq7pKRjp9_uIQ1lSphYo92sT0qeUnc-mKpWvgQeliKH_Rsd8oEw4f48fICjo_TMI9yd5HTCt7ul3ubO1nbP7QZL7exluLzWGf-wHlQtrfZnJ7VW2w6vvFTHNcMc0n7Ctw8BCXC5Uytxozyc-UaxUCEgjkJx"/>
+</div>
+<button aria-label="Upload new profile photo" class="absolute bottom-0 right-0 w-9 h-9 rounded-full bg-primary-container text-on-primary shadow-md flex items-center justify-center transition-transform active:scale-90 hover:opacity-95" onclick="document.getElementById('photoInput').click()" type="button">
+<span class="material-symbols-outlined text-[19px]">photo_camera</span>
+</button>
+</div>
+<input accept="image/jpeg,image/png,image/webp" class="hidden" id="photoInput" onchange="previewUserPhoto(event)" type="file"/>
+<!-- Photo Actions -->
+<div class="flex items-center gap-space-sm mt-space-md w-full max-w-xs">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low text-primary-container font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-all" onclick="document.getElementById('photoInput').click()" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">add_photo_alternate</span>
+<span>Change Photo</span>
+</button>
+<button class="py-2.5 px-space-md rounded-lg bg-surface-container-low/60 text-outline hover:text-error font-label-md text-label-md flex items-center justify-center gap-1 transition-colors" onclick="resetUserPhoto()" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-space-sm max-w-xs">
+        JPG, PNG or WEBP under 5MB. Recommended square 800×800px.
+      </p>
+</div>
+<!-- 2. Personal Information Section (Grouped Card) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<!-- Section Header -->
+<div class="flex items-center gap-space-sm pb-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-primary-container">Personal Information</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Legal names for property contracts &amp; deeds</span>
+</div>
+</div>
+<!-- Names Grid (Single-col on compact, fluid) -->
+<div class="grid grid-cols-1 gap-space-md">
+<!-- First Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary-container flex items-center justify-between" for="firstName">
+<span>First Name <span class="text-error">*</span></span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full h-12 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-lg text-body-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner transition-all pr-10" id="firstName" name="firstName" required="" type="text" value="Youssef"/>
+<span class="material-symbols-outlined absolute right-3 text-secondary text-[20px] pointer-events-none">check_circle</span>
+</div>
+</div>
+<!-- Last Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary-container" for="lastName">
+            Last Name <span class="text-error">*</span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full h-12 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-lg text-body-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner transition-all pr-10" id="lastName" name="lastName" required="" type="text" value="Mansour"/>
+<span class="material-symbols-outlined absolute right-3 text-secondary text-[20px] pointer-events-none">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Date of Birth Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary-container" for="dob">
+          Date of Birth <span class="text-outline font-normal">(Optional)</span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full h-12 pl-space-md pr-11 rounded-lg bg-surface-container-low text-on-surface font-body-lg text-body-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner transition-all" id="dob" name="dob" placeholder="DD / MM / YYYY" type="text" value="14 / 08 / 1984"/>
+<span class="material-symbols-outlined absolute right-3.5 text-outline text-[20px] pointer-events-none">calendar_today</span>
+</div>
+</div>
+<!-- Gender Selector Segmented Control -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary-container">Gender</span>
+<div aria-label="Gender selection" class="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-surface-container-low" role="radiogroup">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="gender" type="radio" value="Male"/>
+<div class="h-10 rounded-lg flex items-center justify-center font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:shadow-sm transition-all text-center px-1 truncate">
+              Male
+            </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="gender" type="radio" value="Female"/>
+<div class="h-10 rounded-lg flex items-center justify-center font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:shadow-sm transition-all text-center px-1 truncate">
+              Female
+            </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="gender" type="radio" value="Unspecified"/>
+<div class="h-10 rounded-lg flex items-center justify-center font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:shadow-sm transition-all text-center px-1 truncate">
+              Prefer not to say
+            </div>
+</label>
+</div>
+</div>
+<!-- City of Residence -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary-container" for="residenceCity">City of Primary Residence</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-secondary text-[20px] pointer-events-none">location_on</span>
+<select class="w-full h-12 pl-11 pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner appearance-none transition-all" id="residenceCity" name="residenceCity">
+<option selected="" value="Cairo (New Cairo)">Cairo (New Cairo)</option>
+<option value="Cairo (Sheikh Zayed)">Cairo (Sheikh Zayed &amp; October)</option>
+<option value="Cairo (Zamalek / Maadi)">Cairo (Zamalek &amp; Maadi)</option>
+<option value="New Administrative Capital">New Administrative Capital</option>
+<option value="Alexandria">Alexandria</option>
+<option value="Red Sea (El Gouna)">Red Sea (El Gouna)</option>
+<option value="North Coast (Sahel)">North Coast (Sahel)</option>
+<option value="International / Expatriate">International / Overseas Expatriate</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 text-outline text-[20px] pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- 3. Contact Details & Identity Verification Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<!-- Section Header -->
+<div class="flex items-center gap-space-sm pb-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-primary-container">Contact &amp; Verification</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Linked to your investor portfolio</span>
+</div>
+</div>
+<!-- Email Address Field with Verification Pill -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-primary-container" for="emailAddress">Email Address</label>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-container/10 text-on-tertiary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+            Verified
+          </span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full h-12 pl-space-md pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner transition-all" id="emailAddress" name="emailAddress" required="" type="email" value="y.mansour@investments.eg"/>
+<span class="material-symbols-outlined absolute right-3.5 text-secondary text-[20px] pointer-events-none">mail</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline flex items-start gap-1.5 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-secondary flex-shrink-0 mt-0.5">info</span>
+<span>Changing your email requires re-verifying via secure link sent to your new address.</span>
+</p>
+</div>
+<!-- Mobile Phone Field with Verification Pill -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-primary-container" for="phoneNumber">Mobile Phone Number</label>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-container/10 text-on-tertiary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            Verified
+          </span>
+</div>
+<div class="flex items-center gap-2">
+<!-- Country Dialing Code (Locked for primary Egyptian market) -->
+<div class="h-12 px-3 rounded-lg bg-surface-container flex items-center gap-1.5 text-primary-container font-label-md text-label-md flex-shrink-0 shadow-inner">
+<span class="text-base leading-none">🇪🇬</span>
+<span>+20</span>
+</div>
+<!-- Phone Number Input -->
+<div class="relative flex-1 flex items-center">
+<input class="w-full h-12 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-lg text-body-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner transition-all" id="phoneNumber" name="phoneNumber" required="" type="tel" value="100 234 5678"/>
+<span class="material-symbols-outlined absolute right-3.5 text-outline text-[20px] pointer-events-none">phone_iphone</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-outline flex items-start gap-1.5 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-secondary flex-shrink-0 mt-0.5">lock</span>
+<span>Used for SMS OTP transaction authorizations and agent call connects.</span>
+</p>
+</div>
+</div>
+<!-- 4. App Preferences Section (Grouped Card) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<!-- Section Header -->
+<div class="flex items-center gap-space-sm pb-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-primary-container">Preferences</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Localization and unit standards</span>
+</div>
+</div>
+<!-- Preferred Language Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary-container" for="appLanguage">Preferred Language</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-secondary text-[20px] pointer-events-none">language</span>
+<select class="w-full h-12 pl-11 pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/50 shadow-inner appearance-none transition-all" id="appLanguage" name="appLanguage">
+<option selected="" value="en-UK">English (UK)</option>
+<option value="en-US">English (US)</option>
+<option value="ar-EG">العربية (Egypt - Arabic)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 text-outline text-[20px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Default Currency Readout / Display -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary-container">Default Currency Display</span>
+<div class="h-12 px-space-md rounded-lg bg-surface-container flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-2.5">
+<span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-fixed-variant flex items-center justify-center font-label-sm text-label-sm font-bold">ج.م</span>
+<span class="font-body-md text-body-md font-semibold">Egyptian Pound (EGP ج.م)</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">lock</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Base currency is bound to your primary property territory (Egypt).</span>
+</div>
+</div>
+<!-- 5. Form Actions & Save Controls -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- Primary Save CTA -->
+<button class="w-full h-[52px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-98 transition-all hover:opacity-95" id="saveProfileBtn" type="submit">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>Save Changes</span>
+</button>
+<!-- Secondary Action Row -->
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="h-11 rounded-xl bg-surface-container-lowest text-primary-container font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-all" onclick="resetFormToBaseline()" type="button">
+<span class="material-symbols-outlined text-[17px] text-outline">restart_alt</span>
+<span>Reset Changes</span>
+</button>
+<button class="h-11 rounded-xl bg-surface-container-low text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1 active:scale-98 transition-all hover:bg-surface-container" onclick="history.back()" type="button">
+<span>Cancel</span>
+</button>
+</div>
+<!-- Security / Encryption Footnote -->
+<div class="mt-space-md py-space-xs flex items-center justify-center gap-1.5 text-center text-outline">
+<span class="material-symbols-outlined text-[15px] text-secondary">encrypted</span>
+<span class="font-body-sm text-body-sm">256-Bit Encrypted Data • Identity records protected by AQARI Security Standards</span>
+</div>
+</div>
+</form>
+<!-- Interactive Save Notification Toast (Hidden by default) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-primary-container text-on-primary p-space-md rounded-xl shadow-2xl flex items-center gap-3 transition-all duration-300 transform translate-y-24 opacity-0 pointer-events-none z-50" id="saveToast">
+<div class="w-8 h-8 rounded-full bg-on-tertiary-container flex items-center justify-center text-on-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<p class="font-label-md text-label-md font-bold">Profile Updated</p>
+<p class="font-body-sm text-body-sm text-on-primary-container truncate">Your investor details have been verified &amp; saved.</p>
+</div>
+</div>
+</div>
+<script>
+  function previewUserPhoto(event) {
+    const file = event.target.files && event.target.files[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const avatar = document.getElementById('avatarImage');
+        if (avatar) avatar.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+  }
+
+  function resetUserPhoto() {
+    const avatar = document.getElementById('avatarImage');
+    const input = document.getElementById('photoInput');
+    if (avatar) {
+      avatar.src = "placeholder";
+    }
+    if (input) {
+      input.value = "";
+    }
+  }
+
+  function resetFormToBaseline() {
+    const form = document.getElementById('editProfileForm');
+    if (form) {
+      form.reset();
+      resetUserPhoto();
+      showToastNotification("Changes Reverted", "Inputs restored to initial portfolio records.");
+    }
+  }
+
+  function triggerSaveFeedback() {
+    const btn = document.getElementById('saveProfileBtn');
+    if (!btn) return;
+
+    btn.disabled = true;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = `
+      <span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span>
+      <span>Securing Updates...</span>
+    `;
+
+    setTimeout(() => {
+      btn.disabled = false;
+      btn.innerHTML = originalText;
+      showToastNotification("Profile Updated", "Your investor details have been saved.");
+    }, 600);
+  }
+
+  function showToastNotification(title, message) {
+    const toast = document.getElementById('saveToast');
+    if (!toast) return;
+
+    const titleEl = toast.querySelector('p.font-label-md');
+    const msgEl = toast.querySelector('p.font-body-sm');
+    if (titleEl) titleEl.textContent = title;
+    if (msgEl) msgEl.textContent = message;
+
+    toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    setTimeout(() => {
+      toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      toast.classList.remove('translate-y-0', 'opacity-100');
+    }, 3200);
+  }
+</script></main></body></html>
